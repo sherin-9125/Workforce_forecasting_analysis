@@ -1,0 +1,1801 @@
+Employee_ID,Department,Role,Region,Gender,Age,Employment_Type,Join_Date,Exit_Date,Status,Attrition_Reason,Tenure_Months,Performance_Rating,Monthly_Salary
+EMP1001,Sales,Sales Executive,North,Female,23,Full-Time,2023-08-02,2024-03-28,Exited,Retirement,7.9,3,5669
+EMP1002,Engineering,Engineering Manager,North,Female,36,Full-Time,2026-03-25,2026-05-23,Exited,Termination,1.9,2,6758
+EMP1003,Engineering,Software Engineer,Central,Male,27,Full-Time,2024-11-26,,Active,N/A,20.7,2,4632
+EMP1004,Marketing,Content Strategist,West,Female,27,Full-Time,2023-07-01,2024-06-21,Exited,Retirement,11.7,2,3809
+EMP1005,Sales,Sales Manager,East,Male,26,Contract,2024-11-16,,Active,N/A,21.1,3,4209
+EMP1006,Marketing,Marketing Executive,West,Male,31,Full-Time,2023-08-28,,Active,N/A,35.7,2,4621
+EMP1007,HR,HR Executive,West,Female,23,Contract,2024-10-27,,Active,N/A,21.7,3,4867
+EMP1008,Sales,Sales Manager,Central,Female,22,Full-Time,2024-11-22,2025-03-03,Exited,Resignation,3.3,2,4718
+EMP1009,Operations,Operations Executive,East,Other,32,Contract,2025-12-25,,Active,N/A,7.8,4,4094
+EMP1010,Sales,Business Development,East,Male,28,Full-Time,2024-02-02,2025-03-01,Exited,Resignation,12.9,2,5310
+EMP1011,Engineering,QA Engineer,North,Female,23,Full-Time,2025-08-07,,Active,N/A,12.4,3,5615
+EMP1012,Engineering,Senior Engineer,West,Male,35,Contract,2025-08-20,,Active,N/A,12.0,4,7123
+EMP1013,Finance,Accountant,East,Female,29,Full-Time,2023-05-14,,Active,N/A,39.2,2,5685
+EMP1014,Sales,Sales Executive,East,Male,37,Full-Time,2023-01-05,,Active,N/A,43.4,2,3760
+EMP1015,HR,HR Manager,South,Female,36,Full-Time,2024-10-03,,Active,N/A,22.5,3,4568
+EMP1016,Finance,Auditor,South,Male,26,Full-Time,2025-01-02,,Active,N/A,19.5,3,6687
+EMP1017,Marketing,SEO Specialist,Central,Male,28,Full-Time,2023-04-27,,Active,N/A,39.8,3,4896
+EMP1018,Sales,Account Manager,Central,Male,28,Full-Time,2024-11-10,,Active,N/A,21.3,3,4828
+EMP1019,Sales,Account Manager,South,Female,25,Full-Time,2023-02-11,2025-05-02,Exited,Termination,26.6,4,4027
+EMP1020,Operations,Logistics Coordinator,Central,Male,27,Full-Time,2025-08-13,,Active,N/A,12.2,4,4372
+EMP1021,Finance,Financial Analyst,Central,Female,40,Full-Time,2025-11-19,,Active,N/A,9.0,3,4846
+EMP1022,Engineering,QA Engineer,West,Male,28,Full-Time,2024-08-15,,Active,N/A,24.1,3,6494
+EMP1023,Engineering,QA Engineer,Central,Female,21,Full-Time,2023-11-22,2025-09-22,Exited,Resignation,22.0,3,5928
+EMP1024,Operations,Operations Manager,Central,Female,25,Full-Time,2024-04-12,,Active,N/A,28.2,5,4275
+EMP1025,Sales,Sales Executive,Central,Male,30,Full-Time,2024-03-14,,Active,N/A,29.2,1,4624
+EMP1026,Engineering,QA Engineer,South,Male,48,Contract,2024-02-13,,Active,N/A,30.2,3,6532
+EMP1027,Engineering,Software Engineer,West,Female,33,Contract,2023-12-22,,Active,N/A,31.9,3,7321
+EMP1028,Engineering,Senior Engineer,South,Female,36,Contract,2025-06-03,,Active,N/A,14.5,4,4935
+EMP1029,Marketing,Marketing Manager,South,Female,24,Full-Time,2025-09-09,,Active,N/A,11.3,3,4115
+EMP1030,Engineering,QA Engineer,West,Other,27,Full-Time,2025-01-30,,Active,N/A,18.6,2,6314
+EMP1031,Marketing,Marketing Manager,North,Male,34,Full-Time,2024-06-29,2026-02-16,Exited,Resignation,19.6,2,4265
+EMP1032,Operations,Operations Executive,North,Male,28,Full-Time,2025-10-26,,Active,N/A,9.8,4,3397
+EMP1033,Finance,Financial Analyst,East,Male,40,Full-Time,2023-12-22,,Active,N/A,31.9,5,5627
+EMP1034,Sales,Account Manager,Central,Male,36,Contract,2024-05-15,,Active,N/A,27.1,3,4787
+EMP1035,Operations,Logistics Coordinator,South,Female,35,Full-Time,2023-03-01,2023-10-15,Exited,Retirement,7.5,4,4349
+EMP1036,Engineering,QA Engineer,West,Male,25,Contract,2023-08-11,2024-03-29,Exited,Resignation,7.6,5,6694
+EMP1037,Marketing,SEO Specialist,North,Male,36,Full-Time,2023-12-15,,Active,N/A,32.1,2,5673
+EMP1038,Marketing,Marketing Manager,South,Male,25,Full-Time,2025-09-24,,Active,N/A,10.8,4,6208
+EMP1039,Engineering,DevOps Engineer,Central,Male,21,Full-Time,2023-12-25,,Active,N/A,31.8,2,6177
+EMP1040,Operations,Operations Executive,North,Female,33,Full-Time,2025-03-09,2025-12-12,Exited,Termination,9.1,3,5075
+EMP1041,Marketing,Marketing Manager,North,Male,21,Full-Time,2025-05-29,,Active,N/A,14.7,3,4056
+EMP1042,Operations,Logistics Coordinator,East,Male,34,Contract,2026-02-18,,Active,N/A,6.0,3,4612
+EMP1043,Engineering,Engineering Manager,West,Male,30,Full-Time,2026-03-17,,Active,N/A,5.1,4,5456
+EMP1044,Finance,Financial Analyst,East,Male,21,Full-Time,2024-04-04,,Active,N/A,28.5,3,4404
+EMP1045,Operations,Operations Manager,South,Male,35,Full-Time,2023-04-02,,Active,N/A,40.6,4,4203
+EMP1046,Finance,Financial Analyst,Central,Male,22,Contract,2025-06-14,,Active,N/A,14.2,4,6272
+EMP1047,Sales,Account Manager,Central,Female,37,Full-Time,2025-08-15,,Active,N/A,12.1,2,4937
+EMP1048,Finance,Finance Manager,East,Male,57,Full-Time,2025-03-26,,Active,N/A,16.8,4,5945
+EMP1049,Operations,Logistics Coordinator,South,Female,22,Full-Time,2023-03-25,,Active,N/A,40.8,2,3863
+EMP1050,Sales,Sales Executive,North,Male,31,Contract,2024-12-14,,Active,N/A,20.1,4,3474
+EMP1051,Engineering,Software Engineer,Central,Male,24,Full-Time,2024-11-24,,Active,N/A,20.8,3,5579
+EMP1052,Marketing,Marketing Executive,South,Male,35,Full-Time,2023-03-04,,Active,N/A,41.5,3,4360
+EMP1053,Marketing,SEO Specialist,Central,Other,40,Full-Time,2026-04-09,,Active,N/A,4.3,4,3365
+EMP1054,Finance,Finance Manager,North,Female,32,Full-Time,2024-02-02,2024-06-20,Exited,Better Opportunity,4.6,2,5323
+EMP1055,Engineering,Senior Engineer,East,Male,25,Full-Time,2023-09-02,,Active,N/A,35.5,4,5804
+EMP1056,Marketing,SEO Specialist,Central,Male,26,Contract,2025-05-22,,Active,N/A,14.9,2,5498
+EMP1057,Operations,Operations Executive,West,Female,33,Full-Time,2025-02-19,,Active,N/A,17.9,4,3217
+EMP1058,Sales,Account Manager,East,Male,27,Full-Time,2025-06-28,,Active,N/A,13.7,3,5115
+EMP1059,Sales,Sales Executive,North,Male,30,Contract,2024-10-04,,Active,N/A,22.5,2,4409
+EMP1060,Sales,Sales Executive,East,Female,22,Full-Time,2025-02-23,2026-02-03,Exited,Resignation,11.3,3,4673
+EMP1061,Sales,Sales Executive,East,Male,31,Full-Time,2025-10-02,2026-08-14,Exited,Better Opportunity,10.4,5,3908
+EMP1062,Engineering,DevOps Engineer,Central,Female,34,Contract,2025-03-19,,Active,N/A,17.0,3,5888
+EMP1063,Operations,Operations Executive,South,Female,21,Full-Time,2025-03-20,,Active,N/A,17.0,4,5499
+EMP1064,Operations,Logistics Coordinator,West,Female,21,Contract,2024-06-28,,Active,N/A,25.7,3,3777
+EMP1065,Engineering,QA Engineer,South,Female,37,Full-Time,2022-08-12,,Active,N/A,48.2,2,5697
+EMP1066,Engineering,DevOps Engineer,South,Male,36,Contract,2025-05-07,,Active,N/A,15.4,4,6538
+EMP1067,HR,Recruiter,South,Male,26,Full-Time,2023-09-09,,Active,N/A,35.3,4,4819
+EMP1068,Operations,Operations Executive,East,Male,35,Full-Time,2024-07-29,,Active,N/A,24.7,4,3796
+EMP1069,Sales,Sales Manager,North,Male,41,Contract,2025-06-26,2025-12-08,Exited,Resignation,5.4,3,5480
+EMP1070,Sales,Business Development,East,Female,31,Full-Time,2025-11-18,,Active,N/A,9.0,3,4493
+EMP1071,Operations,Operations Manager,North,Male,44,Full-Time,2024-09-07,,Active,N/A,23.4,4,3537
+EMP1072,HR,L&D Specialist,North,Male,22,Full-Time,2025-06-24,,Active,N/A,13.8,3,4741
+EMP1073,Engineering,Senior Engineer,East,Male,26,Contract,2024-12-21,,Active,N/A,19.9,3,7164
+EMP1074,Sales,Sales Manager,North,Female,29,Full-Time,2023-05-17,,Active,N/A,39.1,3,4195
+EMP1075,Marketing,Marketing Manager,East,Male,27,Full-Time,2025-08-27,2026-04-29,Exited,Retirement,8.0,3,4491
+EMP1076,Engineering,DevOps Engineer,South,Female,32,Full-Time,2026-05-13,,Active,N/A,3.2,2,4930
+EMP1077,Finance,Financial Analyst,East,Male,26,Full-Time,2023-02-28,,Active,N/A,41.7,4,5669
+EMP1078,Sales,Sales Manager,West,Male,41,Full-Time,2025-12-03,,Active,N/A,8.5,3,3894
+EMP1079,Engineering,Senior Engineer,North,Male,26,Full-Time,2023-05-20,,Active,N/A,39.0,3,6552
+EMP1080,HR,HR Executive,South,Female,25,Full-Time,2025-01-23,,Active,N/A,18.8,3,4594
+EMP1081,Engineering,Software Engineer,North,Male,28,Full-Time,2026-03-09,,Active,N/A,5.4,3,6460
+EMP1082,Engineering,Software Engineer,West,Male,31,Full-Time,2024-12-25,,Active,N/A,19.8,3,6716
+EMP1083,Marketing,Marketing Manager,West,Male,27,Full-Time,2025-03-06,,Active,N/A,17.4,5,5465
+EMP1084,Engineering,Software Engineer,West,Male,32,Full-Time,2024-02-16,,Active,N/A,30.1,5,5492
+EMP1085,Engineering,DevOps Engineer,North,Female,29,Contract,2024-05-20,2024-11-02,Exited,Better Opportunity,5.5,2,5538
+EMP1086,Operations,Operations Manager,Central,Other,32,Full-Time,2026-05-11,,Active,N/A,3.3,3,5339
+EMP1087,Sales,Business Development,Central,Female,34,Contract,2023-08-14,,Active,N/A,36.2,4,3675
+EMP1088,Operations,Operations Manager,West,Female,43,Full-Time,2025-10-13,,Active,N/A,10.2,4,3873
+EMP1089,Operations,Logistics Coordinator,South,Female,33,Full-Time,2024-06-22,,Active,N/A,25.9,2,4095
+EMP1090,Sales,Business Development,South,Male,39,Full-Time,2024-02-05,2024-12-09,Exited,Resignation,10.1,3,4615
+EMP1091,Finance,Financial Analyst,South,Male,28,Full-Time,2023-06-11,,Active,N/A,38.3,1,5514
+EMP1092,Engineering,Senior Engineer,North,Male,34,Full-Time,2025-04-15,,Active,N/A,16.1,2,7447
+EMP1093,Engineering,Software Engineer,South,Female,32,Full-Time,2025-07-11,,Active,N/A,13.3,5,7355
+EMP1094,Marketing,Marketing Executive,Central,Male,31,Full-Time,2025-01-01,,Active,N/A,19.5,3,5537
+EMP1095,Engineering,DevOps Engineer,West,Female,41,Full-Time,2023-11-07,,Active,N/A,33.4,4,7242
+EMP1096,Sales,Account Manager,West,Male,21,Full-Time,2024-08-26,2025-09-04,Exited,Retirement,12.3,3,5076
+EMP1097,Sales,Business Development,South,Female,27,Contract,2025-03-01,,Active,N/A,17.6,4,3412
+EMP1098,Sales,Sales Executive,West,Female,30,Full-Time,2026-04-21,2026-07-14,Exited,Resignation,2.8,1,4522
+EMP1099,Marketing,Marketing Manager,South,Male,30,Full-Time,2023-06-10,2025-05-09,Exited,Resignation,23.0,3,5099
+EMP1100,Engineering,DevOps Engineer,East,Female,24,Full-Time,2024-05-11,,Active,N/A,27.3,3,7145
+EMP1101,HR,HR Executive,West,Male,27,Full-Time,2022-10-24,,Active,N/A,45.8,2,3988
+EMP1102,Engineering,QA Engineer,South,Female,25,Full-Time,2023-03-13,,Active,N/A,41.2,3,5279
+EMP1103,Engineering,Software Engineer,South,Male,31,Full-Time,2025-05-01,2025-08-03,Exited,Termination,3.1,1,5594
+EMP1104,Finance,Financial Analyst,Central,Female,32,Full-Time,2025-12-24,,Active,N/A,7.8,3,5237
+EMP1105,Finance,Finance Manager,South,Female,25,Contract,2023-11-02,,Active,N/A,33.5,3,5193
+EMP1106,Marketing,Content Strategist,East,Male,21,Full-Time,2024-06-08,,Active,N/A,26.3,4,4652
+EMP1107,Engineering,DevOps Engineer,West,Female,36,Full-Time,2025-11-18,,Active,N/A,9.0,2,9136
+EMP1108,Engineering,Senior Engineer,North,Female,38,Full-Time,2024-09-06,,Active,N/A,23.4,1,6440
+EMP1109,Engineering,Software Engineer,Central,Female,29,Full-Time,2024-04-11,,Active,N/A,28.3,3,5643
+EMP1110,Engineering,QA Engineer,North,Male,23,Full-Time,2025-11-12,,Active,N/A,9.2,4,7076
+EMP1111,Finance,Auditor,North,Male,24,Full-Time,2024-12-09,,Active,N/A,20.3,3,6654
+EMP1112,Sales,Business Development,South,Male,34,Full-Time,2023-06-08,,Active,N/A,38.4,2,3632
+EMP1113,Marketing,SEO Specialist,Central,Female,21,Full-Time,2026-05-12,,Active,N/A,3.3,4,3819
+EMP1114,Engineering,DevOps Engineer,Central,Male,34,Contract,2023-07-27,,Active,N/A,36.8,2,5793
+EMP1115,Engineering,Software Engineer,East,Female,25,Full-Time,2025-11-20,,Active,N/A,8.9,2,6295
+EMP1116,Sales,Business Development,East,Male,25,Contract,2026-04-28,2026-06-24,Exited,Resignation,1.9,3,3959
+EMP1117,Operations,Logistics Coordinator,East,Male,32,Full-Time,2024-01-14,,Active,N/A,31.1,3,4479
+EMP1118,Operations,Operations Manager,North,Male,24,Full-Time,2024-12-28,,Active,N/A,19.7,1,4506
+EMP1119,Finance,Auditor,West,Female,27,Full-Time,2024-08-13,,Active,N/A,24.2,2,4094
+EMP1120,Engineering,DevOps Engineer,West,Female,31,Full-Time,2025-02-18,,Active,N/A,18.0,3,4692
+EMP1121,Engineering,Senior Engineer,East,Female,50,Full-Time,2022-11-30,,Active,N/A,44.6,1,5443
+EMP1122,Engineering,QA Engineer,West,Other,28,Full-Time,2026-05-26,,Active,N/A,2.8,4,5709
+EMP1123,Engineering,DevOps Engineer,East,Male,38,Full-Time,2025-02-04,,Active,N/A,18.4,4,3932
+EMP1124,Sales,Sales Manager,North,Female,25,Contract,2026-01-06,,Active,N/A,7.4,3,4168
+EMP1125,Operations,Operations Executive,South,Female,34,Full-Time,2025-09-16,,Active,N/A,11.1,4,4377
+EMP1126,Engineering,Engineering Manager,Central,Male,28,Full-Time,2023-08-16,,Active,N/A,36.1,3,5855
+EMP1127,HR,Recruiter,East,Male,21,Full-Time,2025-10-26,,Active,N/A,9.8,3,5114
+EMP1128,Sales,Sales Manager,North,Female,28,Full-Time,2024-06-18,,Active,N/A,26.0,1,4341
+EMP1129,HR,Recruiter,West,Male,21,Full-Time,2025-11-24,,Active,N/A,8.8,3,4872
+EMP1130,Operations,Logistics Coordinator,West,Male,21,Contract,2025-03-03,,Active,N/A,17.5,2,4881
+EMP1131,Engineering,DevOps Engineer,North,Female,34,Full-Time,2024-12-05,2025-02-27,Exited,Resignation,2.8,4,6420
+EMP1132,Engineering,Engineering Manager,East,Male,32,Full-Time,2024-03-28,,Active,N/A,28.7,4,5447
+EMP1133,Engineering,DevOps Engineer,Central,Female,41,Full-Time,2025-10-26,,Active,N/A,9.8,3,7222
+EMP1134,Engineering,DevOps Engineer,West,Female,27,Full-Time,2025-09-21,,Active,N/A,10.9,3,5332
+EMP1135,Finance,Auditor,East,Female,28,Full-Time,2025-05-29,,Active,N/A,14.7,2,6123
+EMP1136,HR,HR Executive,South,Female,40,Full-Time,2024-12-14,2025-09-15,Exited,Resignation,9.0,2,3524
+EMP1137,Engineering,Software Engineer,South,Male,32,Full-Time,2024-07-16,,Active,N/A,25.1,4,6863
+EMP1138,Engineering,QA Engineer,North,Male,30,Full-Time,2025-01-26,,Active,N/A,18.7,5,6371
+EMP1139,Engineering,DevOps Engineer,North,Female,43,Contract,2025-12-26,,Active,N/A,7.8,3,5508
+EMP1140,Marketing,Content Strategist,West,Male,34,Full-Time,2025-02-14,2025-12-13,Exited,Better Opportunity,9.9,4,4462
+EMP1141,Operations,Operations Executive,North,Male,30,Full-Time,2023-05-08,,Active,N/A,39.4,4,4201
+EMP1142,Marketing,SEO Specialist,West,Male,38,Full-Time,2024-07-14,,Active,N/A,25.2,3,4523
+EMP1143,Finance,Finance Manager,Central,Female,36,Full-Time,2025-12-22,,Active,N/A,7.9,1,4368
+EMP1144,HR,L&D Specialist,East,Female,21,Full-Time,2024-09-11,,Active,N/A,23.2,3,3356
+EMP1145,Engineering,Engineering Manager,Central,Female,30,Contract,2024-08-05,,Active,N/A,24.4,2,6033
+EMP1146,Marketing,SEO Specialist,Central,Male,35,Full-Time,2025-03-10,,Active,N/A,17.3,3,4031
+EMP1147,Engineering,DevOps Engineer,East,Male,31,Full-Time,2025-02-03,,Active,N/A,18.5,3,6263
+EMP1148,Engineering,DevOps Engineer,North,Male,30,Full-Time,2025-11-22,,Active,N/A,8.9,2,5737
+EMP1149,Engineering,Software Engineer,South,Male,48,Full-Time,2023-01-11,,Active,N/A,43.2,2,6010
+EMP1150,Marketing,Marketing Manager,Central,Male,41,Full-Time,2024-08-30,,Active,N/A,23.6,4,3330
+EMP1151,Engineering,Software Engineer,West,Female,33,Full-Time,2026-02-03,2026-07-21,Exited,Termination,5.5,3,4930
+EMP1152,Marketing,Marketing Executive,South,Male,25,Full-Time,2024-07-25,,Active,N/A,24.8,4,5755
+EMP1153,Engineering,DevOps Engineer,North,Male,26,Full-Time,2025-04-15,,Active,N/A,16.1,2,5758
+EMP1154,Marketing,Marketing Manager,West,Male,34,Contract,2023-12-16,,Active,N/A,32.1,3,4561
+EMP1155,HR,Recruiter,South,Male,32,Full-Time,2024-07-11,,Active,N/A,25.3,3,3630
+EMP1156,Engineering,Senior Engineer,North,Male,35,Full-Time,2025-11-19,,Active,N/A,9.0,3,5077
+EMP1157,Sales,Business Development,East,Male,22,Full-Time,2024-06-21,,Active,N/A,25.9,2,3513
+EMP1158,Marketing,Marketing Manager,South,Male,35,Full-Time,2024-07-26,2026-04-30,Exited,Termination,21.1,1,6063
+EMP1159,Engineering,Senior Engineer,North,Male,37,Full-Time,2025-08-05,,Active,N/A,12.5,3,5909
+EMP1160,Engineering,Engineering Manager,East,Female,30,Full-Time,2024-12-13,,Active,N/A,20.2,2,6946
+EMP1161,Engineering,Engineering Manager,Central,Other,21,Full-Time,2024-02-04,2025-09-07,Exited,Termination,19.1,3,6433
+EMP1162,Engineering,QA Engineer,Central,Female,24,Full-Time,2024-12-26,,Active,N/A,19.7,4,6693
+EMP1163,Engineering,Senior Engineer,South,Female,42,Full-Time,2025-04-09,,Active,N/A,16.3,4,4524
+EMP1164,Sales,Sales Executive,East,Female,22,Full-Time,2022-11-14,,Active,N/A,45.1,3,4084
+EMP1165,Engineering,DevOps Engineer,South,Male,21,Full-Time,2024-07-02,,Active,N/A,25.6,3,5384
+EMP1166,HR,HR Manager,North,Female,21,Full-Time,2024-03-09,,Active,N/A,29.3,2,6044
+EMP1167,HR,L&D Specialist,North,Female,31,Full-Time,2023-11-10,,Active,N/A,33.3,3,3959
+EMP1168,Sales,Account Manager,North,Male,31,Contract,2025-02-05,,Active,N/A,18.4,4,4099
+EMP1169,Engineering,DevOps Engineer,North,Female,32,Contract,2024-10-27,,Active,N/A,21.7,3,5662
+EMP1170,Engineering,DevOps Engineer,East,Female,43,Contract,2025-08-24,,Active,N/A,11.8,3,7161
+EMP1171,Engineering,Engineering Manager,North,Female,21,Full-Time,2023-03-20,,Active,N/A,41.0,4,6180
+EMP1172,Engineering,QA Engineer,South,Female,35,Full-Time,2024-12-14,2025-04-25,Exited,Resignation,4.3,3,6822
+EMP1173,Finance,Finance Manager,North,Male,40,Full-Time,2025-09-24,,Active,N/A,10.8,4,5359
+EMP1174,Engineering,QA Engineer,West,Male,21,Full-Time,2026-05-17,,Active,N/A,3.1,3,6444
+EMP1175,Engineering,Senior Engineer,South,Male,36,Full-Time,2022-09-27,,Active,N/A,46.7,3,5236
+EMP1176,Operations,Operations Manager,South,Male,38,Full-Time,2026-03-28,,Active,N/A,4.7,3,4592
+EMP1177,Finance,Finance Manager,West,Male,27,Full-Time,2025-09-03,,Active,N/A,11.5,4,5494
+EMP1178,Engineering,QA Engineer,Central,Male,27,Full-Time,2023-05-24,,Active,N/A,38.9,3,5801
+EMP1179,Sales,Sales Manager,West,Female,29,Full-Time,2024-04-02,,Active,N/A,28.5,3,5578
+EMP1180,Sales,Business Development,West,Male,32,Full-Time,2025-03-04,,Active,N/A,17.5,3,5194
+EMP1181,Engineering,QA Engineer,East,Male,35,Full-Time,2025-08-04,,Active,N/A,12.5,3,5765
+EMP1182,Sales,Sales Executive,Central,Female,40,Full-Time,2025-03-06,,Active,N/A,17.4,2,5582
+EMP1183,Sales,Business Development,East,Female,24,Full-Time,2023-05-02,,Active,N/A,39.6,4,3659
+EMP1184,Engineering,Senior Engineer,South,Female,24,Full-Time,2023-12-09,,Active,N/A,32.3,3,6469
+EMP1185,Sales,Account Manager,North,Female,23,Full-Time,2026-02-10,,Active,N/A,6.2,4,5260
+EMP1186,Operations,Logistics Coordinator,North,Female,29,Full-Time,2024-09-28,2025-08-26,Exited,Resignation,10.9,2,4405
+EMP1187,Operations,Logistics Coordinator,South,Male,39,Full-Time,2024-11-14,,Active,N/A,21.1,4,3768
+EMP1188,Engineering,QA Engineer,Central,Male,27,Full-Time,2023-09-25,,Active,N/A,34.8,2,7364
+EMP1189,Engineering,DevOps Engineer,East,Female,28,Full-Time,2025-06-29,2025-09-05,Exited,Resignation,2.2,2,5469
+EMP1190,Finance,Accountant,West,Female,34,Full-Time,2023-11-25,,Active,N/A,32.8,3,4185
+EMP1191,Marketing,Marketing Manager,North,Male,25,Full-Time,2025-10-27,,Active,N/A,9.7,3,4389
+EMP1192,Operations,Operations Manager,East,Female,28,Full-Time,2026-02-21,,Active,N/A,5.9,3,4375
+EMP1193,Marketing,Marketing Executive,South,Male,25,Full-Time,2024-07-24,,Active,N/A,24.8,3,3833
+EMP1194,HR,HR Manager,Central,Male,25,Full-Time,2024-10-28,,Active,N/A,21.7,2,4478
+EMP1195,Finance,Finance Manager,West,Male,21,Full-Time,2025-02-01,2026-07-20,Exited,Resignation,17.5,2,5018
+EMP1196,HR,Recruiter,Central,Male,38,Full-Time,2025-01-06,,Active,N/A,19.4,3,4099
+EMP1197,Finance,Auditor,Central,Female,37,Full-Time,2025-10-14,,Active,N/A,10.2,3,6083
+EMP1198,HR,HR Executive,West,Female,34,Contract,2025-04-22,,Active,N/A,15.9,4,4754
+EMP1199,Engineering,QA Engineer,South,Male,28,Contract,2025-06-16,,Active,N/A,14.1,2,6595
+EMP1200,Finance,Financial Analyst,East,Female,28,Contract,2024-11-09,,Active,N/A,21.3,3,5454
+EMP1201,Marketing,Marketing Manager,East,Male,36,Full-Time,2024-12-12,,Active,N/A,20.2,2,4610
+EMP1202,Finance,Auditor,North,Female,32,Full-Time,2024-12-13,,Active,N/A,20.2,3,5643
+EMP1203,Marketing,Marketing Executive,North,Female,32,Full-Time,2023-01-17,2026-04-17,Exited,Resignation,39.0,3,5611
+EMP1204,Engineering,Engineering Manager,South,Female,23,Full-Time,2025-01-22,,Active,N/A,18.9,4,4822
+EMP1205,Engineering,Senior Engineer,Central,Male,33,Contract,2022-08-18,2023-06-10,Exited,Termination,9.7,2,7717
+EMP1206,HR,Recruiter,North,Female,30,Full-Time,2024-09-04,2025-06-04,Exited,Termination,9.0,2,3000
+EMP1207,Engineering,Software Engineer,South,Male,35,Full-Time,2023-11-20,,Active,N/A,33.0,4,6478
+EMP1208,Marketing,Marketing Executive,North,Male,27,Full-Time,2024-02-05,,Active,N/A,30.4,3,4761
+EMP1209,Sales,Sales Executive,West,Male,22,Contract,2024-02-06,2026-05-18,Exited,Better Opportunity,27.3,4,4551
+EMP1210,Operations,Operations Manager,Central,Male,32,Full-Time,2023-12-04,2025-05-07,Exited,Better Opportunity,17.1,2,5069
+EMP1211,Finance,Auditor,North,Male,34,Contract,2023-09-23,2024-04-05,Exited,Resignation,6.4,3,5695
+EMP1212,Finance,Accountant,North,Male,34,Full-Time,2025-09-19,,Active,N/A,11.0,3,6496
+EMP1213,Engineering,QA Engineer,West,Other,39,Full-Time,2024-10-13,,Active,N/A,22.2,3,5615
+EMP1214,Engineering,Engineering Manager,West,Male,43,Full-Time,2024-10-23,,Active,N/A,21.8,3,5611
+EMP1215,Engineering,Engineering Manager,South,Male,26,Contract,2024-09-15,,Active,N/A,23.1,4,5825
+EMP1216,Marketing,Marketing Manager,West,Male,21,Full-Time,2024-03-01,,Active,N/A,29.6,4,5141
+EMP1217,Finance,Finance Manager,East,Female,30,Full-Time,2023-04-20,,Active,N/A,40.0,2,5413
+EMP1218,Marketing,Marketing Executive,North,Male,22,Full-Time,2025-05-12,,Active,N/A,15.2,3,4852
+EMP1219,Sales,Account Manager,Central,Male,24,Contract,2024-05-17,,Active,N/A,27.1,3,3894
+EMP1220,Marketing,Marketing Executive,West,Male,29,Full-Time,2025-04-30,,Active,N/A,15.6,2,5248
+EMP1221,Engineering,Software Engineer,East,Female,32,Full-Time,2025-05-15,,Active,N/A,15.1,2,6305
+EMP1222,HR,Recruiter,South,Female,26,Full-Time,2025-10-19,2026-05-25,Exited,Resignation,7.2,4,4746
+EMP1223,Sales,Sales Manager,Central,Male,31,Full-Time,2025-08-22,,Active,N/A,11.9,4,6010
+EMP1224,Marketing,Marketing Executive,Central,Female,26,Full-Time,2025-06-06,,Active,N/A,14.4,2,4482
+EMP1225,Finance,Accountant,East,Female,23,Full-Time,2025-07-27,,Active,N/A,12.7,2,5396
+EMP1226,Marketing,Marketing Executive,South,Female,45,Full-Time,2025-05-26,,Active,N/A,14.8,3,4920
+EMP1227,Engineering,Senior Engineer,North,Male,27,Full-Time,2022-09-14,,Active,N/A,47.1,3,6008
+EMP1228,Finance,Auditor,East,Male,21,Full-Time,2025-06-02,,Active,N/A,14.6,2,6695
+EMP1229,Sales,Sales Executive,North,Male,21,Full-Time,2025-06-01,2025-08-11,Exited,Resignation,2.3,5,5324
+EMP1230,Operations,Operations Manager,West,Male,30,Full-Time,2024-08-09,,Active,N/A,24.3,3,3181
+EMP1231,Operations,Operations Manager,North,Male,34,Full-Time,2025-03-09,,Active,N/A,17.3,2,3775
+EMP1232,HR,L&D Specialist,Central,Female,33,Full-Time,2025-12-06,,Active,N/A,8.4,2,3896
+EMP1233,Operations,Operations Manager,North,Male,33,Full-Time,2024-10-24,,Active,N/A,21.8,3,4506
+EMP1234,Sales,Account Manager,East,Male,28,Full-Time,2024-11-16,,Active,N/A,21.1,4,3387
+EMP1235,Engineering,DevOps Engineer,South,Male,33,Full-Time,2024-01-15,,Active,N/A,31.1,3,5036
+EMP1236,Finance,Finance Manager,North,Male,39,Full-Time,2023-06-14,,Active,N/A,38.2,3,5804
+EMP1237,Engineering,DevOps Engineer,North,Female,21,Full-Time,2025-09-03,,Active,N/A,11.5,3,4790
+EMP1238,Marketing,Marketing Manager,East,Male,28,Full-Time,2025-05-16,,Active,N/A,15.1,3,4580
+EMP1239,Engineering,Engineering Manager,West,Female,36,Contract,2024-10-05,2025-02-20,Exited,Resignation,4.5,4,6608
+EMP1240,Marketing,Marketing Manager,Central,Male,34,Contract,2025-10-16,,Active,N/A,10.1,3,4690
+EMP1241,Engineering,Senior Engineer,East,Female,31,Full-Time,2026-01-18,,Active,N/A,7.0,2,6936
+EMP1242,Sales,Account Manager,East,Male,30,Contract,2024-11-08,,Active,N/A,21.3,4,4821
+EMP1243,Sales,Account Manager,South,Male,21,Full-Time,2025-04-10,2025-07-27,Exited,Better Opportunity,3.5,5,5345
+EMP1244,Engineering,Software Engineer,South,Female,23,Full-Time,2025-04-16,,Active,N/A,16.1,2,8044
+EMP1245,Finance,Auditor,Central,Female,34,Contract,2025-09-12,,Active,N/A,11.2,2,5538
+EMP1246,Sales,Sales Manager,South,Male,33,Full-Time,2025-02-25,,Active,N/A,17.7,3,5305
+EMP1247,Engineering,QA Engineer,Central,Male,32,Full-Time,2025-04-19,,Active,N/A,16.0,3,6848
+EMP1248,Sales,Business Development,North,Male,22,Full-Time,2025-03-27,2026-07-12,Exited,Relocation,15.5,3,4064
+EMP1249,Operations,Operations Executive,Central,Female,38,Full-Time,2025-07-20,,Active,N/A,13.0,3,5175
+EMP1250,Finance,Financial Analyst,West,Female,34,Full-Time,2024-07-19,,Active,N/A,25.0,4,4419
+EMP1251,Finance,Auditor,Central,Male,36,Full-Time,2024-08-24,2025-09-09,Exited,Relocation,12.5,3,5294
+EMP1252,Marketing,Marketing Executive,Central,Female,31,Full-Time,2022-04-22,,Active,N/A,51.9,2,3789
+EMP1253,Sales,Business Development,Central,Female,24,Full-Time,2024-09-07,,Active,N/A,23.4,4,4144
+EMP1254,Engineering,QA Engineer,West,Male,21,Full-Time,2023-02-01,,Active,N/A,42.5,4,7196
+EMP1255,Marketing,SEO Specialist,North,Male,21,Full-Time,2025-10-10,,Active,N/A,10.3,2,3021
+EMP1256,Engineering,QA Engineer,Central,Female,47,Full-Time,2024-05-05,,Active,N/A,27.5,2,4707
+EMP1257,Marketing,Content Strategist,East,Male,47,Full-Time,2025-07-05,,Active,N/A,13.5,4,5264
+EMP1258,Operations,Operations Executive,Central,Female,36,Full-Time,2022-07-17,,Active,N/A,49.1,4,4342
+EMP1259,Engineering,QA Engineer,South,Female,29,Full-Time,2023-04-12,,Active,N/A,40.2,3,4662
+EMP1260,Engineering,Engineering Manager,North,Female,30,Full-Time,2024-03-22,,Active,N/A,28.9,3,7555
+EMP1261,Sales,Sales Manager,East,Male,41,Full-Time,2024-02-04,,Active,N/A,30.5,4,3907
+EMP1262,Engineering,DevOps Engineer,South,Male,29,Full-Time,2025-04-23,2026-07-29,Exited,Better Opportunity,15.2,3,4999
+EMP1263,HR,HR Executive,East,Female,32,Full-Time,2024-01-12,,Active,N/A,31.2,2,4320
+EMP1264,Finance,Accountant,South,Male,34,Full-Time,2024-12-22,,Active,N/A,19.9,3,5067
+EMP1265,Operations,Operations Executive,West,Male,39,Full-Time,2025-11-04,,Active,N/A,9.5,3,3727
+EMP1266,Marketing,Marketing Manager,Central,Male,26,Full-Time,2024-07-27,,Active,N/A,24.7,2,4330
+EMP1267,Finance,Accountant,East,Female,36,Full-Time,2024-08-11,,Active,N/A,24.2,2,4869
+EMP1268,Marketing,Content Strategist,East,Female,32,Full-Time,2024-09-11,,Active,N/A,23.2,2,5057
+EMP1269,HR,HR Manager,West,Male,28,Full-Time,2023-03-30,,Active,N/A,40.7,3,4361
+EMP1270,Marketing,Content Strategist,Central,Male,29,Full-Time,2024-12-18,,Active,N/A,20.0,2,3840
+EMP1271,Marketing,SEO Specialist,Central,Female,33,Full-Time,2023-06-25,,Active,N/A,37.8,3,4250
+EMP1272,Sales,Sales Executive,East,Male,42,Full-Time,2025-05-25,,Active,N/A,14.8,3,5702
+EMP1273,Engineering,Engineering Manager,South,Female,23,Full-Time,2024-05-22,,Active,N/A,26.9,2,6281
+EMP1274,Engineering,DevOps Engineer,East,Female,25,Full-Time,2025-08-06,,Active,N/A,12.4,3,4791
+EMP1275,Operations,Logistics Coordinator,South,Male,34,Full-Time,2024-04-14,,Active,N/A,28.2,5,4933
+EMP1276,Operations,Logistics Coordinator,North,Female,22,Full-Time,2025-04-06,,Active,N/A,16.4,4,4428
+EMP1277,Sales,Account Manager,North,Male,31,Full-Time,2026-02-25,,Active,N/A,5.7,2,4953
+EMP1278,Engineering,Senior Engineer,West,Male,24,Full-Time,2024-12-07,2025-09-25,Exited,Resignation,9.6,3,5402
+EMP1279,HR,Recruiter,Central,Female,40,Full-Time,2025-08-01,,Active,N/A,12.6,2,3623
+EMP1280,Operations,Logistics Coordinator,South,Male,28,Full-Time,2026-01-02,,Active,N/A,7.5,4,4255
+EMP1281,Marketing,Marketing Manager,North,Male,25,Contract,2025-06-26,,Active,N/A,13.8,3,4930
+EMP1282,Finance,Financial Analyst,Central,Female,29,Full-Time,2025-05-17,,Active,N/A,15.1,2,4335
+EMP1283,Engineering,Software Engineer,Central,Male,31,Full-Time,2024-03-20,,Active,N/A,29.0,4,5215
+EMP1284,Marketing,Marketing Executive,Central,Female,21,Full-Time,2024-11-17,,Active,N/A,21.0,3,5441
+EMP1285,Operations,Operations Manager,Central,Female,28,Full-Time,2026-01-08,,Active,N/A,7.3,3,4217
+EMP1286,Sales,Business Development,East,Male,30,Full-Time,2025-10-27,,Active,N/A,9.7,3,4804
+EMP1287,Finance,Finance Manager,South,Female,27,Full-Time,2024-07-18,,Active,N/A,25.0,3,5852
+EMP1288,Sales,Sales Manager,South,Male,24,Full-Time,2026-04-08,,Active,N/A,4.4,4,4909
+EMP1289,Engineering,Senior Engineer,West,Other,48,Full-Time,2025-07-04,,Active,N/A,13.5,3,6259
+EMP1290,Sales,Account Manager,North,Female,21,Contract,2023-07-15,2024-09-29,Exited,Resignation,14.5,2,4454
+EMP1291,Engineering,Senior Engineer,North,Male,34,Full-Time,2024-08-21,,Active,N/A,23.9,3,6310
+EMP1292,Sales,Business Development,East,Male,21,Full-Time,2023-04-22,2023-08-27,Exited,Better Opportunity,4.2,2,4995
+EMP1293,Marketing,SEO Specialist,East,Male,24,Full-Time,2022-12-29,,Active,N/A,43.7,3,4678
+EMP1294,Engineering,DevOps Engineer,West,Male,41,Full-Time,2026-06-19,,Active,N/A,2.0,3,5933
+EMP1295,Operations,Logistics Coordinator,Central,Male,27,Full-Time,2023-05-26,,Active,N/A,38.8,3,3783
+EMP1296,HR,L&D Specialist,Central,Other,28,Full-Time,2023-01-01,,Active,N/A,43.6,3,4335
+EMP1297,Finance,Financial Analyst,North,Male,21,Full-Time,2025-03-02,,Active,N/A,17.6,4,3341
+EMP1298,Engineering,DevOps Engineer,South,Female,37,Full-Time,2025-11-07,2026-06-05,Exited,Retirement,6.9,2,6039
+EMP1299,Sales,Business Development,East,Female,39,Full-Time,2025-06-08,2026-06-16,Exited,Retirement,12.3,3,4186
+EMP1300,Engineering,QA Engineer,Central,Female,21,Full-Time,2024-01-17,,Active,N/A,31.0,2,6617
+EMP1301,Marketing,Content Strategist,Central,Female,24,Full-Time,2024-12-20,2025-09-17,Exited,Better Opportunity,8.9,3,5700
+EMP1302,Engineering,QA Engineer,East,Male,29,Full-Time,2024-10-20,,Active,N/A,21.9,3,5420
+EMP1303,HR,L&D Specialist,East,Male,21,Full-Time,2024-07-08,,Active,N/A,25.4,2,5289
+EMP1304,Operations,Operations Manager,East,Male,29,Full-Time,2026-02-21,,Active,N/A,5.9,2,4816
+EMP1305,HR,HR Executive,North,Female,21,Full-Time,2025-09-15,,Active,N/A,11.1,3,5735
+EMP1306,Marketing,Marketing Executive,East,Female,26,Full-Time,2025-11-18,2026-05-23,Exited,Resignation,6.1,4,5965
+EMP1307,Engineering,DevOps Engineer,South,Male,22,Contract,2025-06-11,,Active,N/A,14.3,3,8137
+EMP1308,Engineering,DevOps Engineer,North,Female,31,Contract,2023-03-03,,Active,N/A,41.6,3,6423
+EMP1309,Engineering,QA Engineer,North,Female,25,Full-Time,2024-03-08,,Active,N/A,29.4,4,7375
+EMP1310,HR,Recruiter,South,Female,26,Full-Time,2023-09-23,2024-12-07,Exited,Better Opportunity,14.5,4,4800
+EMP1311,Engineering,Senior Engineer,West,Male,35,Full-Time,2024-06-24,,Active,N/A,25.8,4,5947
+EMP1312,Marketing,Content Strategist,Central,Female,29,Full-Time,2025-07-13,,Active,N/A,13.2,3,6402
+EMP1313,Engineering,DevOps Engineer,Central,Male,41,Full-Time,2025-06-20,,Active,N/A,14.0,5,6754
+EMP1314,Engineering,Senior Engineer,East,Female,38,Full-Time,2024-05-01,,Active,N/A,27.6,2,4406
+EMP1315,Sales,Sales Manager,South,Female,35,Full-Time,2023-12-20,,Active,N/A,32.0,3,4431
+EMP1316,Operations,Operations Executive,South,Male,29,Contract,2025-03-22,2025-06-23,Exited,Termination,3.1,4,3802
+EMP1317,Finance,Finance Manager,South,Male,36,Contract,2024-09-20,,Active,N/A,22.9,2,5815
+EMP1318,Finance,Finance Manager,North,Male,36,Full-Time,2025-04-01,,Active,N/A,16.6,3,4362
+EMP1319,Operations,Operations Executive,East,Female,30,Full-Time,2025-06-01,,Active,N/A,14.6,3,3836
+EMP1320,Sales,Account Manager,South,Female,35,Full-Time,2025-09-15,,Active,N/A,11.1,3,5753
+EMP1321,Marketing,Marketing Executive,North,Male,21,Contract,2025-01-05,,Active,N/A,19.4,3,5379
+EMP1322,Marketing,SEO Specialist,South,Female,33,Full-Time,2025-07-01,,Active,N/A,13.6,3,3945
+EMP1323,Engineering,DevOps Engineer,Central,Male,36,Contract,2026-06-03,,Active,N/A,2.5,2,6054
+EMP1324,Finance,Auditor,East,Male,25,Full-Time,2023-10-24,,Active,N/A,33.8,4,5737
+EMP1325,Marketing,Marketing Manager,West,Male,27,Full-Time,2025-07-21,2026-01-30,Exited,Better Opportunity,6.3,2,4736
+EMP1326,Finance,Finance Manager,West,Male,31,Full-Time,2022-10-03,,Active,N/A,46.5,2,5943
+EMP1327,Operations,Logistics Coordinator,South,Male,21,Full-Time,2023-07-20,,Active,N/A,37.0,2,4618
+EMP1328,Operations,Operations Executive,North,Male,28,Full-Time,2024-06-07,,Active,N/A,26.4,4,3916
+EMP1329,Operations,Operations Executive,South,Female,21,Contract,2024-07-29,,Active,N/A,24.7,4,3213
+EMP1330,Finance,Accountant,South,Male,39,Full-Time,2023-03-23,,Active,N/A,40.9,2,7495
+EMP1331,Marketing,SEO Specialist,West,Male,31,Contract,2025-01-02,,Active,N/A,19.5,2,6327
+EMP1332,HR,Recruiter,South,Female,39,Full-Time,2025-08-10,,Active,N/A,12.3,4,3975
+EMP1333,Sales,Business Development,East,Female,38,Full-Time,2025-05-16,,Active,N/A,15.1,2,4644
+EMP1334,Sales,Sales Manager,East,Female,41,Full-Time,2023-07-17,,Active,N/A,37.1,2,3300
+EMP1335,Engineering,Engineering Manager,Central,Male,34,Full-Time,2025-06-10,2026-03-25,Exited,Termination,9.5,2,5289
+EMP1336,Marketing,SEO Specialist,Central,Female,43,Full-Time,2025-07-23,,Active,N/A,12.9,3,4137
+EMP1337,Finance,Auditor,East,Female,39,Full-Time,2025-01-27,,Active,N/A,18.7,1,5019
+EMP1338,Sales,Account Manager,South,Female,23,Full-Time,2022-08-26,2022-12-13,Exited,Resignation,3.6,3,3367
+EMP1339,Engineering,QA Engineer,West,Male,38,Full-Time,2025-09-16,,Active,N/A,11.1,3,6731
+EMP1340,Sales,Account Manager,East,Female,27,Full-Time,2024-10-14,,Active,N/A,22.1,3,5801
+EMP1341,Sales,Sales Manager,Central,Male,37,Full-Time,2023-08-07,,Active,N/A,36.4,4,3896
+EMP1342,HR,HR Manager,West,Female,33,Full-Time,2025-04-01,,Active,N/A,16.6,3,4200
+EMP1343,Engineering,DevOps Engineer,Central,Male,33,Contract,2024-01-02,,Active,N/A,31.5,3,7106
+EMP1344,Sales,Sales Executive,Central,Male,25,Contract,2025-07-15,,Active,N/A,13.1,3,4069
+EMP1345,Engineering,Engineering Manager,Central,Male,31,Full-Time,2024-07-27,,Active,N/A,24.7,2,6940
+EMP1346,Engineering,Engineering Manager,Central,Female,29,Full-Time,2025-04-08,,Active,N/A,16.4,3,6733
+EMP1347,Operations,Operations Executive,North,Female,30,Full-Time,2024-01-17,2025-05-12,Exited,Resignation,15.8,2,4663
+EMP1348,Engineering,Senior Engineer,West,Female,22,Full-Time,2025-01-06,,Active,N/A,19.4,3,6216
+EMP1349,Marketing,Marketing Manager,North,Female,25,Full-Time,2023-07-24,,Active,N/A,36.9,3,4300
+EMP1350,Finance,Auditor,Central,Male,25,Contract,2025-01-02,,Active,N/A,19.5,2,5466
+EMP1351,Finance,Finance Manager,Central,Male,28,Full-Time,2025-05-17,,Active,N/A,15.1,3,4744
+EMP1352,Sales,Sales Manager,Central,Male,31,Contract,2024-10-16,2025-09-16,Exited,Resignation,11.0,3,5204
+EMP1353,Sales,Sales Manager,East,Female,43,Full-Time,2024-12-17,,Active,N/A,20.0,2,4597
+EMP1354,Finance,Auditor,East,Female,25,Contract,2024-09-19,,Active,N/A,23.0,2,4767
+EMP1355,Engineering,QA Engineer,North,Female,39,Full-Time,2024-11-21,,Active,N/A,20.9,2,6552
+EMP1356,Finance,Auditor,East,Female,29,Full-Time,2025-10-18,,Active,N/A,10.0,3,4146
+EMP1357,Operations,Logistics Coordinator,North,Male,30,Full-Time,2025-12-07,,Active,N/A,8.4,2,4053
+EMP1358,Engineering,DevOps Engineer,South,Male,53,Full-Time,2025-04-01,,Active,N/A,16.6,3,7326
+EMP1359,Finance,Finance Manager,South,Male,21,Full-Time,2025-07-30,,Active,N/A,12.6,3,6938
+EMP1360,Finance,Financial Analyst,Central,Male,38,Full-Time,2024-07-10,2025-07-13,Exited,Better Opportunity,12.1,3,6109
+EMP1361,Engineering,Software Engineer,South,Male,37,Full-Time,2024-04-04,,Active,N/A,28.5,3,5936
+EMP1362,Engineering,DevOps Engineer,West,Male,28,Full-Time,2025-11-16,,Active,N/A,9.1,2,6647
+EMP1363,Sales,Sales Manager,East,Female,25,Contract,2025-11-02,2026-03-30,Exited,Termination,4.9,3,4599
+EMP1364,Operations,Operations Manager,North,Female,40,Full-Time,2024-08-04,,Active,N/A,24.5,2,4434
+EMP1365,Operations,Operations Executive,North,Other,22,Full-Time,2022-06-14,,Active,N/A,50.2,3,4908
+EMP1366,HR,HR Manager,North,Male,49,Full-Time,2025-11-11,2026-08-19,Exited,Resignation,9.2,3,4103
+EMP1367,Engineering,DevOps Engineer,Central,Female,32,Contract,2024-12-12,2026-06-11,Exited,Termination,17.9,3,5306
+EMP1368,Sales,Account Manager,North,Male,38,Full-Time,2025-08-26,,Active,N/A,11.8,1,4165
+EMP1369,Sales,Account Manager,North,Female,27,Full-Time,2023-09-03,,Active,N/A,35.5,4,5161
+EMP1370,Engineering,Senior Engineer,South,Female,34,Full-Time,2023-12-19,,Active,N/A,32.0,3,5385
+EMP1371,Sales,Business Development,Central,Male,36,Full-Time,2025-02-27,2026-08-13,Exited,Resignation,17.5,4,5269
+EMP1372,Sales,Sales Manager,South,Male,27,Full-Time,2026-04-18,,Active,N/A,4.0,2,4806
+EMP1373,HR,HR Manager,East,Male,39,Full-Time,2023-01-22,2025-02-26,Exited,Retirement,25.2,2,4517
+EMP1374,Engineering,Software Engineer,North,Male,29,Full-Time,2025-09-11,,Active,N/A,11.2,4,4988
+EMP1375,HR,HR Manager,North,Female,21,Contract,2023-11-07,,Active,N/A,33.4,3,4667
+EMP1376,Finance,Accountant,South,Female,32,Full-Time,2025-07-06,,Active,N/A,13.4,3,6318
+EMP1377,Engineering,Engineering Manager,East,Male,32,Full-Time,2025-01-01,,Active,N/A,19.5,3,6125
+EMP1378,Sales,Account Manager,South,Female,24,Full-Time,2025-10-11,,Active,N/A,10.2,1,5165
+EMP1379,Operations,Operations Manager,West,Female,29,Full-Time,2022-10-28,,Active,N/A,45.7,2,4374
+EMP1380,Engineering,Software Engineer,North,Female,32,Contract,2025-10-04,,Active,N/A,10.5,3,6006
+EMP1381,HR,Recruiter,South,Male,37,Full-Time,2024-02-17,2024-10-14,Exited,Better Opportunity,7.9,2,4572
+EMP1382,Engineering,DevOps Engineer,North,Female,43,Full-Time,2023-12-22,2024-06-04,Exited,Termination,5.4,3,5965
+EMP1383,Sales,Business Development,Central,Male,21,Full-Time,2024-03-13,,Active,N/A,29.2,4,5236
+EMP1384,Operations,Operations Manager,North,Male,42,Full-Time,2023-09-23,,Active,N/A,34.9,3,4061
+EMP1385,Finance,Financial Analyst,North,Male,31,Full-Time,2026-06-22,,Active,N/A,1.9,2,5473
+EMP1386,Engineering,Software Engineer,North,Other,39,Full-Time,2025-09-05,,Active,N/A,11.4,2,6473
+EMP1387,Engineering,Senior Engineer,South,Female,32,Contract,2025-09-03,,Active,N/A,11.5,3,6427
+EMP1388,Sales,Business Development,East,Other,38,Full-Time,2024-08-18,,Active,N/A,24.0,2,3324
+EMP1389,Finance,Auditor,West,Male,37,Contract,2024-09-02,,Active,N/A,23.5,3,6726
+EMP1390,Marketing,Content Strategist,East,Male,40,Contract,2025-05-12,,Active,N/A,15.2,3,3671
+EMP1391,Engineering,Senior Engineer,South,Female,29,Full-Time,2025-03-28,,Active,N/A,16.7,1,6365
+EMP1392,HR,L&D Specialist,Central,Male,34,Full-Time,2024-11-07,,Active,N/A,21.4,2,4459
+EMP1393,Engineering,DevOps Engineer,East,Male,27,Full-Time,2022-11-09,,Active,N/A,45.3,1,5847
+EMP1394,Operations,Operations Executive,North,Female,26,Full-Time,2024-04-22,,Active,N/A,27.9,2,4114
+EMP1395,Marketing,Marketing Executive,South,Male,24,Full-Time,2024-11-18,2025-02-05,Exited,Resignation,2.6,2,4609
+EMP1396,Finance,Financial Analyst,West,Male,25,Full-Time,2025-01-12,,Active,N/A,19.2,1,5510
+EMP1397,Operations,Operations Executive,South,Male,25,Full-Time,2025-02-24,,Active,N/A,17.8,3,3967
+EMP1398,Sales,Sales Manager,Central,Female,25,Full-Time,2025-10-23,,Active,N/A,9.9,5,4541
+EMP1399,Operations,Logistics Coordinator,South,Other,28,Full-Time,2024-07-08,,Active,N/A,25.4,2,3039
+EMP1400,Operations,Logistics Coordinator,North,Female,21,Full-Time,2025-05-22,,Active,N/A,14.9,1,4726
+EMP1401,Finance,Accountant,West,Female,32,Full-Time,2025-04-28,,Active,N/A,15.7,2,5198
+EMP1402,Sales,Business Development,Central,Male,24,Full-Time,2024-06-08,2025-07-28,Exited,Resignation,13.6,3,3904
+EMP1403,HR,L&D Specialist,South,Female,34,Full-Time,2025-04-12,,Active,N/A,16.2,3,3624
+EMP1404,Marketing,Marketing Manager,North,Female,40,Contract,2022-05-28,,Active,N/A,50.7,4,5002
+EMP1405,Marketing,Content Strategist,West,Male,33,Full-Time,2023-05-24,,Active,N/A,38.9,3,4004
+EMP1406,Engineering,DevOps Engineer,East,Male,31,Full-Time,2024-08-09,,Active,N/A,24.3,3,4485
+EMP1407,Marketing,SEO Specialist,West,Female,21,Full-Time,2025-06-04,,Active,N/A,14.5,4,5536
+EMP1408,HR,Recruiter,Central,Female,33,Full-Time,2024-08-18,,Active,N/A,24.0,2,4930
+EMP1409,Sales,Sales Manager,East,Female,29,Full-Time,2025-08-04,,Active,N/A,12.5,4,4781
+EMP1410,Operations,Operations Manager,North,Female,32,Full-Time,2024-08-19,,Active,N/A,24.0,4,3073
+EMP1411,Sales,Account Manager,West,Female,42,Full-Time,2025-04-30,,Active,N/A,15.6,4,3833
+EMP1412,Sales,Business Development,West,Female,28,Full-Time,2023-07-07,2026-06-21,Exited,Better Opportunity,35.5,3,5119
+EMP1413,Engineering,DevOps Engineer,North,Female,31,Full-Time,2025-03-14,,Active,N/A,17.2,3,5722
+EMP1414,Sales,Sales Manager,South,Male,29,Full-Time,2024-03-27,,Active,N/A,28.7,4,5694
+EMP1415,Sales,Account Manager,South,Male,44,Full-Time,2023-07-04,,Active,N/A,37.5,2,4257
+EMP1416,Sales,Business Development,East,Male,30,Full-Time,2026-03-11,,Active,N/A,5.3,3,4507
+EMP1417,Engineering,Senior Engineer,West,Female,23,Contract,2022-08-12,,Active,N/A,48.2,3,6007
+EMP1418,Engineering,DevOps Engineer,West,Male,42,Full-Time,2025-11-24,,Active,N/A,8.8,4,5937
+EMP1419,Marketing,Content Strategist,Central,Male,21,Contract,2024-05-04,,Active,N/A,27.5,2,3967
+EMP1420,Marketing,Marketing Executive,Central,Male,32,Full-Time,2024-12-13,,Active,N/A,20.2,3,5196
+EMP1421,Sales,Sales Executive,North,Male,23,Full-Time,2023-10-09,2025-11-01,Exited,Resignation,24.8,2,4467
+EMP1422,Engineering,Senior Engineer,Central,Male,27,Full-Time,2026-03-17,,Active,N/A,5.1,1,6951
+EMP1423,Marketing,Marketing Manager,West,Male,29,Full-Time,2025-03-04,,Active,N/A,17.5,2,3000
+EMP1424,Operations,Operations Executive,Central,Female,28,Full-Time,2025-10-30,,Active,N/A,9.6,4,5390
+EMP1425,Marketing,Marketing Manager,South,Male,27,Full-Time,2022-10-18,2023-12-15,Exited,Retirement,13.9,2,6750
+EMP1426,Engineering,QA Engineer,East,Male,21,Full-Time,2026-03-11,,Active,N/A,5.3,3,6688
+EMP1427,Marketing,Marketing Manager,West,Female,28,Contract,2025-07-31,,Active,N/A,12.6,3,5283
+EMP1428,Operations,Operations Manager,North,Female,28,Contract,2023-07-19,,Active,N/A,37.0,3,4148
+EMP1429,Sales,Sales Executive,West,Male,32,Full-Time,2024-06-16,2024-07-25,Exited,Better Opportunity,1.3,4,3960
+EMP1430,Finance,Financial Analyst,West,Female,26,Full-Time,2024-06-29,,Active,N/A,25.7,1,7966
+EMP1431,Marketing,Marketing Executive,Central,Female,39,Full-Time,2025-07-04,,Active,N/A,13.5,3,5236
+EMP1432,Engineering,Engineering Manager,West,Male,31,Contract,2023-04-30,,Active,N/A,39.7,3,7312
+EMP1433,Finance,Finance Manager,Central,Female,30,Full-Time,2024-11-12,,Active,N/A,21.2,4,5949
+EMP1434,Engineering,QA Engineer,North,Female,32,Full-Time,2024-10-08,,Active,N/A,22.3,4,7138
+EMP1435,HR,L&D Specialist,North,Male,28,Full-Time,2024-05-27,,Active,N/A,26.7,2,3925
+EMP1436,Engineering,DevOps Engineer,Central,Male,37,Full-Time,2026-02-25,2026-04-16,Exited,Termination,1.6,4,6731
+EMP1437,Engineering,QA Engineer,North,Male,34,Full-Time,2023-07-08,2025-10-27,Exited,Relocation,27.7,4,7000
+EMP1438,Marketing,SEO Specialist,North,Female,36,Full-Time,2025-07-06,,Active,N/A,13.4,3,5609
+EMP1439,Engineering,Senior Engineer,East,Female,25,Full-Time,2024-07-23,,Active,N/A,24.9,3,5617
+EMP1440,Sales,Business Development,North,Female,29,Full-Time,2023-05-03,2023-10-30,Exited,Resignation,5.9,1,4729
+EMP1441,Engineering,Senior Engineer,West,Female,41,Full-Time,2025-05-16,,Active,N/A,15.1,3,4742
+EMP1442,Engineering,QA Engineer,East,Male,25,Full-Time,2024-02-16,,Active,N/A,30.1,4,6068
+EMP1443,Sales,Sales Manager,East,Male,21,Full-Time,2025-03-17,,Active,N/A,17.1,3,4624
+EMP1444,Sales,Business Development,North,Male,32,Full-Time,2025-03-24,2026-02-23,Exited,Better Opportunity,11.0,1,4709
+EMP1445,Marketing,Marketing Manager,North,Male,26,Full-Time,2025-04-24,2026-03-06,Exited,Better Opportunity,10.4,3,5418
+EMP1446,Finance,Accountant,Central,Female,24,Full-Time,2025-08-09,,Active,N/A,12.3,4,7658
+EMP1447,Engineering,QA Engineer,East,Male,25,Full-Time,2024-10-29,,Active,N/A,21.6,4,5598
+EMP1448,Marketing,SEO Specialist,West,Male,28,Full-Time,2022-12-08,,Active,N/A,44.3,2,5646
+EMP1449,Engineering,Senior Engineer,West,Female,26,Full-Time,2024-02-09,2025-01-15,Exited,Resignation,11.2,3,5942
+EMP1450,Finance,Auditor,East,Female,32,Full-Time,2022-04-01,,Active,N/A,52.6,4,4712
+EMP1451,Sales,Business Development,East,Male,29,Full-Time,2024-02-01,,Active,N/A,30.6,2,4255
+EMP1452,Finance,Accountant,East,Male,37,Contract,2025-11-13,,Active,N/A,9.2,4,5305
+EMP1453,Sales,Sales Manager,South,Female,30,Contract,2024-06-30,2026-07-11,Exited,Retirement,24.3,5,5561
+EMP1454,Engineering,Engineering Manager,South,Male,37,Full-Time,2023-08-22,,Active,N/A,35.9,4,7408
+EMP1455,Operations,Logistics Coordinator,North,Female,23,Full-Time,2023-04-21,,Active,N/A,39.9,4,4551
+EMP1456,Engineering,Senior Engineer,Central,Male,39,Full-Time,2024-05-28,,Active,N/A,26.7,3,6813
+EMP1457,Sales,Account Manager,West,Female,21,Full-Time,2024-06-08,2025-08-30,Exited,Retirement,14.7,3,4233
+EMP1458,Finance,Accountant,East,Male,29,Full-Time,2024-08-03,,Active,N/A,24.5,3,5660
+EMP1459,Engineering,DevOps Engineer,North,Male,28,Full-Time,2025-10-30,,Active,N/A,9.6,5,6878
+EMP1460,Marketing,Marketing Manager,Central,Male,23,Contract,2024-03-06,,Active,N/A,29.4,3,4179
+EMP1461,HR,HR Executive,North,Female,38,Full-Time,2024-07-09,,Active,N/A,25.3,2,3747
+EMP1462,Operations,Operations Manager,Central,Male,35,Contract,2024-02-25,,Active,N/A,29.8,2,4064
+EMP1463,Engineering,DevOps Engineer,East,Female,21,Full-Time,2025-09-10,2026-02-19,Exited,Resignation,5.3,3,6035
+EMP1464,Sales,Account Manager,West,Male,24,Full-Time,2024-07-20,,Active,N/A,25.0,5,5122
+EMP1465,Engineering,Engineering Manager,South,Male,34,Full-Time,2024-11-21,2026-02-19,Exited,Relocation,14.9,3,5142
+EMP1466,Finance,Financial Analyst,North,Female,38,Full-Time,2025-07-12,,Active,N/A,13.2,3,5432
+EMP1467,Engineering,QA Engineer,West,Female,29,Full-Time,2024-01-25,,Active,N/A,30.8,3,6345
+EMP1468,Sales,Sales Executive,West,Female,41,Full-Time,2024-06-11,2024-08-25,Exited,Better Opportunity,2.5,3,4618
+EMP1469,Finance,Financial Analyst,North,Female,35,Full-Time,2024-09-18,,Active,N/A,23.0,4,4115
+EMP1470,Engineering,Senior Engineer,South,Male,25,Full-Time,2023-12-01,,Active,N/A,32.6,3,4709
+EMP1471,HR,L&D Specialist,West,Male,26,Full-Time,2026-02-26,,Active,N/A,5.7,3,4346
+EMP1472,Operations,Operations Manager,West,Male,32,Full-Time,2023-02-07,,Active,N/A,42.3,2,3781
+EMP1473,Engineering,DevOps Engineer,Central,Male,33,Full-Time,2025-07-19,,Active,N/A,13.0,2,5208
+EMP1474,Finance,Finance Manager,North,Female,32,Full-Time,2025-03-13,,Active,N/A,17.2,4,4591
+EMP1475,Engineering,QA Engineer,East,Male,35,Full-Time,2024-02-29,,Active,N/A,29.6,3,7175
+EMP1476,HR,L&D Specialist,Central,Female,30,Full-Time,2023-01-01,,Active,N/A,43.6,2,5691
+EMP1477,Engineering,DevOps Engineer,Central,Male,31,Full-Time,2023-12-22,,Active,N/A,31.9,3,8147
+EMP1478,Engineering,Senior Engineer,East,Female,31,Full-Time,2024-02-07,,Active,N/A,30.4,3,7537
+EMP1479,Marketing,SEO Specialist,North,Male,27,Full-Time,2023-08-20,,Active,N/A,36.0,3,3800
+EMP1480,Engineering,Senior Engineer,Central,Male,29,Full-Time,2025-09-18,,Active,N/A,11.0,3,6801
+EMP1481,Operations,Logistics Coordinator,South,Male,31,Full-Time,2024-01-17,,Active,N/A,31.0,3,5431
+EMP1482,Engineering,Senior Engineer,Central,Male,21,Full-Time,2025-03-01,,Active,N/A,17.6,3,6267
+EMP1483,HR,L&D Specialist,Central,Male,30,Full-Time,2025-05-26,2025-09-02,Exited,Resignation,3.3,2,4801
+EMP1484,HR,L&D Specialist,Central,Male,21,Full-Time,2023-08-14,,Active,N/A,36.2,4,4564
+EMP1485,Sales,Business Development,West,Male,35,Full-Time,2023-12-02,2026-02-18,Exited,Resignation,26.6,3,3723
+EMP1486,Sales,Sales Executive,East,Male,35,Full-Time,2025-09-23,,Active,N/A,10.8,2,4766
+EMP1487,Sales,Business Development,Central,Male,30,Full-Time,2025-04-06,2026-02-08,Exited,Better Opportunity,10.1,2,4336
+EMP1488,Sales,Sales Manager,Central,Female,26,Full-Time,2025-12-22,,Active,N/A,7.9,2,5491
+EMP1489,Sales,Account Manager,West,Male,32,Full-Time,2026-02-12,,Active,N/A,6.2,3,3300
+EMP1490,Finance,Finance Manager,North,Male,38,Full-Time,2024-01-04,,Active,N/A,31.5,1,6141
+EMP1491,Marketing,Marketing Manager,North,Female,26,Full-Time,2025-12-20,,Active,N/A,8.0,2,4843
+EMP1492,Engineering,Engineering Manager,East,Female,24,Full-Time,2022-10-16,,Active,N/A,46.1,3,6893
+EMP1493,Operations,Operations Manager,South,Female,21,Full-Time,2025-01-20,,Active,N/A,18.9,5,5177
+EMP1494,Engineering,Engineering Manager,East,Female,31,Full-Time,2024-05-20,,Active,N/A,27.0,3,7114
+EMP1495,Finance,Finance Manager,East,Female,28,Contract,2023-10-25,,Active,N/A,33.8,1,4399
+EMP1496,Sales,Sales Executive,South,Female,33,Full-Time,2025-10-01,,Active,N/A,10.6,1,4720
+EMP1497,Finance,Finance Manager,South,Female,27,Full-Time,2025-05-04,,Active,N/A,15.5,4,5969
+EMP1498,Engineering,QA Engineer,South,Female,39,Full-Time,2025-10-25,,Active,N/A,9.8,1,6549
+EMP1499,Sales,Sales Manager,West,Male,35,Full-Time,2022-12-09,,Active,N/A,44.3,1,3835
+EMP1500,Engineering,Software Engineer,West,Male,23,Full-Time,2022-02-26,,Active,N/A,53.7,4,5173
+EMP1501,HR,HR Manager,West,Female,29,Full-Time,2024-03-17,2026-06-17,Exited,Better Opportunity,27.0,4,5109
+EMP1502,Finance,Financial Analyst,West,Female,24,Full-Time,2023-09-17,,Active,N/A,35.1,4,5212
+EMP1503,Finance,Auditor,South,Female,41,Full-Time,2025-04-05,,Active,N/A,16.5,1,5485
+EMP1504,HR,HR Manager,East,Male,25,Full-Time,2023-08-23,,Active,N/A,35.9,3,5244
+EMP1505,Operations,Logistics Coordinator,East,Female,21,Full-Time,2025-05-22,2026-05-07,Exited,Better Opportunity,11.5,4,3926
+EMP1506,Sales,Business Development,North,Male,32,Contract,2024-11-10,,Active,N/A,21.3,3,4457
+EMP1507,Finance,Financial Analyst,West,Male,38,Full-Time,2024-09-22,,Active,N/A,22.9,4,5603
+EMP1508,HR,HR Manager,South,Female,34,Contract,2025-10-08,2026-05-10,Exited,Resignation,7.0,4,3932
+EMP1509,Engineering,QA Engineer,South,Male,21,Full-Time,2026-04-17,,Active,N/A,4.1,2,6662
+EMP1510,HR,Recruiter,West,Female,36,Full-Time,2025-01-02,2026-06-04,Exited,Resignation,17.0,3,4768
+EMP1511,Sales,Account Manager,Central,Female,34,Full-Time,2025-06-09,,Active,N/A,14.3,2,4381
+EMP1512,Finance,Financial Analyst,West,Female,30,Full-Time,2022-06-06,,Active,N/A,50.4,2,5126
+EMP1513,HR,HR Executive,North,Male,32,Full-Time,2026-03-18,,Active,N/A,5.1,4,4337
+EMP1514,HR,L&D Specialist,South,Female,26,Full-Time,2025-10-09,2025-11-12,Exited,Retirement,1.1,3,3991
+EMP1515,Marketing,Content Strategist,West,Male,24,Full-Time,2025-10-12,,Active,N/A,10.2,3,4486
+EMP1516,Engineering,DevOps Engineer,Central,Female,24,Contract,2025-10-19,2026-01-08,Exited,Resignation,2.7,4,6828
+EMP1517,Engineering,Software Engineer,Central,Female,38,Full-Time,2025-09-07,,Active,N/A,11.4,5,5903
+EMP1518,Marketing,Content Strategist,South,Male,32,Full-Time,2024-02-25,,Active,N/A,29.8,2,3852
+EMP1519,Marketing,SEO Specialist,North,Female,39,Full-Time,2024-07-20,,Active,N/A,25.0,2,4444
+EMP1520,HR,Recruiter,West,Male,21,Full-Time,2024-04-24,,Active,N/A,27.8,3,3976
+EMP1521,Operations,Operations Executive,West,Male,40,Full-Time,2025-03-10,,Active,N/A,17.3,4,3941
+EMP1522,HR,HR Executive,Central,Female,21,Full-Time,2023-04-12,,Active,N/A,40.2,2,3711
+EMP1523,Sales,Sales Manager,South,Male,21,Full-Time,2026-03-27,,Active,N/A,4.8,3,4424
+EMP1524,HR,Recruiter,West,Female,24,Full-Time,2025-05-14,2025-07-17,Exited,Resignation,2.1,1,3729
+EMP1525,Sales,Account Manager,North,Female,25,Contract,2024-10-14,,Active,N/A,22.1,2,3949
+EMP1526,Marketing,SEO Specialist,Central,Female,23,Full-Time,2026-03-22,,Active,N/A,4.9,2,4961
+EMP1527,Engineering,Engineering Manager,Central,Female,30,Full-Time,2023-03-21,,Active,N/A,41.0,3,7818
+EMP1528,Marketing,Content Strategist,South,Female,40,Full-Time,2024-01-28,,Active,N/A,30.7,4,4000
+EMP1529,HR,HR Executive,East,Female,21,Full-Time,2024-02-02,,Active,N/A,30.5,4,4994
+EMP1530,Operations,Operations Executive,South,Male,32,Full-Time,2023-04-22,,Active,N/A,39.9,3,4379
+EMP1531,Engineering,Engineering Manager,North,Male,42,Full-Time,2025-04-22,,Active,N/A,15.9,4,6034
+EMP1532,Marketing,Marketing Executive,North,Female,30,Full-Time,2024-01-07,2025-01-26,Exited,Termination,12.6,3,4788
+EMP1533,Sales,Sales Manager,South,Male,28,Full-Time,2025-04-15,,Active,N/A,16.1,3,4567
+EMP1534,Engineering,Software Engineer,North,Male,29,Full-Time,2025-06-20,,Active,N/A,14.0,3,7024
+EMP1535,Engineering,QA Engineer,Central,Female,42,Full-Time,2022-05-20,,Active,N/A,51.0,2,7890
+EMP1536,Marketing,Marketing Executive,West,Female,40,Full-Time,2023-12-22,2026-03-22,Exited,Resignation,27.0,2,5024
+EMP1537,Engineering,Engineering Manager,North,Male,33,Full-Time,2022-06-21,2022-08-15,Exited,Resignation,1.8,3,5515
+EMP1538,Engineering,DevOps Engineer,East,Male,26,Full-Time,2023-12-30,,Active,N/A,31.6,3,5578
+EMP1539,HR,HR Executive,Central,Female,42,Full-Time,2023-02-22,,Active,N/A,41.9,4,4658
+EMP1540,Operations,Operations Executive,East,Male,34,Contract,2024-12-16,,Active,N/A,20.1,3,3393
+EMP1541,HR,HR Executive,Central,Male,32,Full-Time,2023-01-19,,Active,N/A,43.0,4,4777
+EMP1542,Marketing,Content Strategist,South,Female,29,Contract,2024-12-10,,Active,N/A,20.3,2,3832
+EMP1543,Operations,Operations Executive,West,Female,38,Full-Time,2024-09-14,,Active,N/A,23.1,3,3330
+EMP1544,HR,HR Executive,Central,Male,35,Full-Time,2024-08-15,,Active,N/A,24.1,5,3835
+EMP1545,Operations,Logistics Coordinator,Central,Male,27,Full-Time,2022-08-05,,Active,N/A,48.5,1,4182
+EMP1546,Engineering,Senior Engineer,Central,Female,21,Full-Time,2024-10-23,2026-01-15,Exited,Resignation,14.8,2,7603
+EMP1547,Marketing,SEO Specialist,North,Female,26,Full-Time,2023-08-10,,Active,N/A,36.3,2,5406
+EMP1548,Finance,Finance Manager,North,Male,33,Contract,2025-04-27,,Active,N/A,15.7,3,4919
+EMP1549,Sales,Sales Executive,South,Female,31,Full-Time,2024-12-07,,Active,N/A,20.4,1,3654
+EMP1550,Finance,Auditor,East,Male,21,Full-Time,2025-07-26,,Active,N/A,12.8,3,5209
+EMP1551,Operations,Operations Manager,South,Female,22,Full-Time,2024-11-07,,Active,N/A,21.4,2,4023
+EMP1552,Marketing,Marketing Executive,West,Female,25,Full-Time,2024-11-04,,Active,N/A,21.5,3,4606
+EMP1553,HR,HR Manager,West,Female,32,Full-Time,2025-06-20,,Active,N/A,14.0,3,5670
+EMP1554,Engineering,QA Engineer,South,Male,23,Full-Time,2025-04-16,,Active,N/A,16.1,3,5388
+EMP1555,Engineering,Engineering Manager,North,Male,31,Full-Time,2023-08-12,,Active,N/A,36.2,4,5584
+EMP1556,Engineering,DevOps Engineer,North,Female,22,Contract,2023-11-22,,Active,N/A,32.9,5,6655
+EMP1557,Engineering,QA Engineer,West,Male,29,Full-Time,2023-12-10,2025-12-11,Exited,Resignation,24.0,2,7207
+EMP1558,Sales,Sales Executive,South,Female,45,Full-Time,2024-08-17,2025-05-28,Exited,Relocation,9.3,5,4851
+EMP1559,HR,L&D Specialist,Central,Male,31,Full-Time,2024-07-28,,Active,N/A,24.7,2,4546
+EMP1560,Marketing,Content Strategist,North,Female,37,Contract,2023-05-13,,Active,N/A,39.2,2,5018
+EMP1561,Sales,Account Manager,North,Male,34,Full-Time,2023-10-28,2023-12-09,Exited,Resignation,1.4,2,5173
+EMP1562,Engineering,Senior Engineer,South,Male,29,Full-Time,2024-11-09,,Active,N/A,21.3,3,6202
+EMP1563,Finance,Financial Analyst,Central,Female,30,Contract,2025-01-01,2025-04-07,Exited,Resignation,3.2,2,6606
+EMP1564,Engineering,DevOps Engineer,South,Male,37,Full-Time,2022-05-27,,Active,N/A,50.8,3,7898
+EMP1565,Finance,Financial Analyst,North,Female,33,Full-Time,2024-10-16,,Active,N/A,22.1,3,6307
+EMP1566,Sales,Business Development,West,Male,26,Full-Time,2023-09-20,,Active,N/A,35.0,2,4539
+EMP1567,Sales,Sales Manager,South,Female,29,Full-Time,2024-12-13,,Active,N/A,20.2,4,4166
+EMP1568,Sales,Account Manager,North,Female,32,Full-Time,2025-08-09,,Active,N/A,12.3,1,5009
+EMP1569,Engineering,DevOps Engineer,West,Female,22,Full-Time,2023-01-19,2025-04-12,Exited,Resignation,26.7,2,5683
+EMP1570,HR,Recruiter,Central,Male,21,Contract,2025-04-01,,Active,N/A,16.6,3,3593
+EMP1571,Sales,Sales Executive,West,Female,32,Full-Time,2023-01-13,,Active,N/A,43.2,4,4897
+EMP1572,Finance,Auditor,East,Female,41,Full-Time,2025-06-23,,Active,N/A,13.9,3,6562
+EMP1573,Engineering,Senior Engineer,North,Male,38,Full-Time,2025-06-15,,Active,N/A,14.1,4,5834
+EMP1574,Operations,Logistics Coordinator,North,Female,27,Full-Time,2025-06-22,,Active,N/A,13.9,3,4361
+EMP1575,Marketing,Content Strategist,South,Male,36,Full-Time,2025-01-19,,Active,N/A,19.0,3,4084
+EMP1576,Sales,Sales Executive,South,Female,33,Contract,2025-05-24,,Active,N/A,14.8,2,4135
+EMP1577,Sales,Account Manager,South,Male,25,Full-Time,2024-08-12,,Active,N/A,24.2,2,4594
+EMP1578,Engineering,QA Engineer,Central,Male,37,Full-Time,2023-02-11,,Active,N/A,42.2,2,7674
+EMP1579,Finance,Accountant,Central,Female,38,Full-Time,2024-02-03,,Active,N/A,30.5,3,4529
+EMP1580,Operations,Logistics Coordinator,Central,Male,37,Full-Time,2025-03-14,2025-08-10,Exited,Retirement,4.9,2,3607
+EMP1581,Engineering,Software Engineer,Central,Male,23,Full-Time,2025-02-03,,Active,N/A,18.5,4,7045
+EMP1582,Finance,Accountant,East,Female,22,Contract,2025-07-16,,Active,N/A,13.1,2,5889
+EMP1583,Engineering,QA Engineer,North,Male,24,Full-Time,2024-08-20,,Active,N/A,23.9,4,6577
+EMP1584,Engineering,Software Engineer,Central,Female,21,Contract,2025-04-10,,Active,N/A,16.3,4,5966
+EMP1585,Operations,Operations Manager,West,Female,35,Full-Time,2026-06-27,,Active,N/A,1.7,3,4376
+EMP1586,Engineering,Senior Engineer,West,Female,33,Contract,2025-01-17,,Active,N/A,19.0,4,6824
+EMP1587,Finance,Accountant,Central,Female,30,Contract,2023-06-13,,Active,N/A,38.2,2,5384
+EMP1588,Finance,Accountant,Central,Female,30,Full-Time,2025-01-06,,Active,N/A,19.4,4,4350
+EMP1589,Engineering,QA Engineer,South,Male,40,Full-Time,2022-10-16,,Active,N/A,46.1,3,6612
+EMP1590,Marketing,Marketing Manager,Central,Male,38,Full-Time,2025-03-03,,Active,N/A,17.5,3,5591
+EMP1591,Marketing,Content Strategist,Central,Male,43,Full-Time,2024-07-02,,Active,N/A,25.6,2,5195
+EMP1592,Operations,Operations Executive,South,Male,21,Full-Time,2026-01-05,,Active,N/A,7.4,3,3000
+EMP1593,Engineering,Software Engineer,East,Male,38,Full-Time,2025-05-23,,Active,N/A,14.9,3,5694
+EMP1594,Sales,Sales Executive,East,Male,31,Full-Time,2025-04-17,2025-11-30,Exited,Resignation,7.5,2,5601
+EMP1595,Operations,Logistics Coordinator,South,Female,31,Full-Time,2025-05-02,,Active,N/A,15.6,2,4798
+EMP1596,Engineering,Engineering Manager,West,Male,40,Full-Time,2023-08-02,,Active,N/A,36.6,4,7829
+EMP1597,Engineering,Senior Engineer,South,Male,28,Full-Time,2025-04-11,2025-05-21,Exited,Resignation,1.3,5,5935
+EMP1598,Engineering,Software Engineer,North,Male,33,Contract,2025-07-17,,Active,N/A,13.1,4,7050
+EMP1599,Finance,Financial Analyst,Central,Female,24,Contract,2024-07-17,,Active,N/A,25.1,5,5612
+EMP1600,Engineering,Engineering Manager,West,Female,22,Full-Time,2025-12-24,,Active,N/A,7.8,4,7724
+EMP1601,Sales,Business Development,South,Male,25,Full-Time,2025-02-14,,Active,N/A,18.1,3,3806
+EMP1602,Finance,Auditor,Central,Female,35,Full-Time,2025-11-06,,Active,N/A,9.4,3,4763
+EMP1603,Engineering,QA Engineer,East,Male,33,Full-Time,2024-09-25,,Active,N/A,22.8,3,5765
+EMP1604,Operations,Logistics Coordinator,South,Male,29,Full-Time,2025-08-22,2026-08-07,Exited,Retirement,11.5,3,3700
+EMP1605,Engineering,Senior Engineer,North,Male,26,Full-Time,2024-09-30,,Active,N/A,22.6,2,5789
+EMP1606,Engineering,Software Engineer,West,Female,29,Full-Time,2023-07-17,,Active,N/A,37.1,3,6699
+EMP1607,Engineering,DevOps Engineer,East,Male,26,Full-Time,2024-03-12,,Active,N/A,29.2,4,5793
+EMP1608,Engineering,DevOps Engineer,East,Male,28,Full-Time,2024-05-22,,Active,N/A,26.9,2,6420
+EMP1609,Engineering,QA Engineer,South,Female,28,Full-Time,2024-05-07,2026-05-20,Exited,Retirement,24.4,3,6220
+EMP1610,Sales,Sales Executive,East,Female,25,Full-Time,2025-01-04,,Active,N/A,19.4,3,4790
+EMP1611,Marketing,Content Strategist,Central,Male,22,Full-Time,2025-03-02,,Active,N/A,17.6,3,4764
+EMP1612,Engineering,Engineering Manager,West,Female,21,Full-Time,2024-09-19,,Active,N/A,23.0,4,5734
+EMP1613,Engineering,DevOps Engineer,North,Male,22,Contract,2025-05-31,,Active,N/A,14.6,1,7968
+EMP1614,Finance,Accountant,North,Female,36,Full-Time,2025-10-09,,Active,N/A,10.3,3,3850
+EMP1615,Finance,Accountant,South,Female,22,Full-Time,2024-10-21,,Active,N/A,21.9,2,5374
+EMP1616,Sales,Business Development,South,Other,42,Full-Time,2025-09-12,,Active,N/A,11.2,4,4331
+EMP1617,Sales,Sales Manager,East,Female,27,Contract,2025-07-02,2026-02-15,Exited,Termination,7.5,1,4416
+EMP1618,Operations,Operations Manager,East,Female,28,Full-Time,2023-09-06,,Active,N/A,35.4,5,5182
+EMP1619,Sales,Sales Executive,Central,Female,22,Full-Time,2024-12-24,2025-06-25,Exited,Resignation,6.0,3,5598
+EMP1620,Engineering,Engineering Manager,Central,Female,22,Contract,2025-01-11,,Active,N/A,19.2,2,5465
+EMP1621,Engineering,Engineering Manager,North,Female,34,Contract,2024-02-22,,Active,N/A,29.9,3,5214
+EMP1622,Sales,Business Development,East,Male,32,Full-Time,2025-08-03,,Active,N/A,12.5,2,4424
+EMP1623,Marketing,Marketing Executive,South,Male,33,Full-Time,2023-09-05,,Active,N/A,35.4,3,4034
+EMP1624,Engineering,DevOps Engineer,North,Male,35,Contract,2025-10-22,,Active,N/A,9.9,2,5418
+EMP1625,Engineering,Software Engineer,West,Female,33,Contract,2025-03-05,2026-05-27,Exited,Better Opportunity,14.7,3,5652
+EMP1626,Sales,Sales Manager,East,Female,34,Contract,2024-05-17,,Active,N/A,27.1,3,3957
+EMP1627,Operations,Operations Executive,South,Male,26,Full-Time,2025-12-06,,Active,N/A,8.4,2,3000
+EMP1628,Finance,Finance Manager,East,Female,21,Full-Time,2023-07-30,2026-02-18,Exited,Resignation,30.7,1,5010
+EMP1629,Marketing,Marketing Manager,West,Female,39,Contract,2023-08-29,,Active,N/A,35.7,3,4935
+EMP1630,Marketing,Content Strategist,North,Male,21,Full-Time,2025-12-09,2026-08-13,Exited,Termination,8.1,3,7679
+EMP1631,Engineering,Engineering Manager,North,Male,31,Contract,2024-08-27,,Active,N/A,23.7,2,5980
+EMP1632,Engineering,Software Engineer,South,Male,33,Full-Time,2024-09-08,,Active,N/A,23.3,2,6558
+EMP1633,Marketing,Content Strategist,East,Male,25,Full-Time,2024-06-21,,Active,N/A,25.9,2,4507
+EMP1634,HR,HR Executive,North,Male,39,Full-Time,2023-06-03,,Active,N/A,38.5,2,4825
+EMP1635,HR,L&D Specialist,Central,Female,36,Full-Time,2024-06-30,,Active,N/A,25.6,3,4397
+EMP1636,Finance,Finance Manager,North,Male,40,Full-Time,2023-12-11,,Active,N/A,32.3,3,5364
+EMP1637,Operations,Operations Manager,South,Female,34,Full-Time,2024-01-25,,Active,N/A,30.8,3,5152
+EMP1638,Sales,Sales Manager,West,Male,37,Contract,2025-09-23,,Active,N/A,10.8,2,5240
+EMP1639,Engineering,Software Engineer,West,Female,37,Full-Time,2025-03-01,,Active,N/A,17.6,4,5683
+EMP1640,Sales,Sales Executive,South,Male,29,Full-Time,2024-01-19,,Active,N/A,31.0,4,4262
+EMP1641,Operations,Operations Manager,East,Male,27,Full-Time,2026-01-05,,Active,N/A,7.4,2,4369
+EMP1642,Engineering,QA Engineer,South,Male,22,Full-Time,2026-03-20,,Active,N/A,5.0,3,3445
+EMP1643,Engineering,DevOps Engineer,Central,Male,45,Full-Time,2025-06-23,,Active,N/A,13.9,3,6687
+EMP1644,Operations,Logistics Coordinator,Central,Female,41,Full-Time,2025-08-22,,Active,N/A,11.9,2,5258
+EMP1645,Sales,Sales Executive,West,Male,29,Contract,2025-05-02,,Active,N/A,15.6,3,4016
+EMP1646,Engineering,QA Engineer,East,Female,26,Contract,2024-05-06,,Active,N/A,27.4,4,6007
+EMP1647,Engineering,Senior Engineer,South,Male,32,Full-Time,2024-02-25,2026-06-25,Exited,Better Opportunity,28.0,4,4457
+EMP1648,Marketing,Marketing Manager,East,Female,30,Full-Time,2024-08-22,,Active,N/A,23.9,4,4910
+EMP1649,Sales,Sales Manager,East,Female,36,Full-Time,2026-01-09,,Active,N/A,7.3,4,4764
+EMP1650,Marketing,Content Strategist,East,Female,39,Full-Time,2025-11-22,,Active,N/A,8.9,1,4137
+EMP1651,Engineering,DevOps Engineer,East,Male,34,Full-Time,2023-04-19,,Active,N/A,40.0,3,5190
+EMP1652,Engineering,Engineering Manager,South,Male,47,Full-Time,2026-04-23,,Active,N/A,3.9,4,6814
+EMP1653,Engineering,Engineering Manager,South,Female,33,Contract,2023-04-16,,Active,N/A,40.1,5,6491
+EMP1654,Engineering,Senior Engineer,East,Male,22,Contract,2026-01-21,,Active,N/A,6.9,1,5443
+EMP1655,Engineering,QA Engineer,East,Male,31,Full-Time,2024-09-17,,Active,N/A,23.0,3,6771
+EMP1656,Engineering,DevOps Engineer,North,Female,21,Full-Time,2025-01-18,,Active,N/A,19.0,4,5808
+EMP1657,Finance,Financial Analyst,West,Female,21,Full-Time,2024-05-31,,Active,N/A,26.6,3,4942
+EMP1658,Engineering,DevOps Engineer,Central,Male,38,Full-Time,2023-03-03,,Active,N/A,41.6,2,3594
+EMP1659,Finance,Accountant,South,Male,27,Contract,2025-08-13,,Active,N/A,12.2,2,5082
+EMP1660,Sales,Business Development,South,Male,39,Full-Time,2024-03-17,,Active,N/A,29.1,3,4892
+EMP1661,Marketing,Marketing Manager,East,Female,30,Full-Time,2024-07-24,,Active,N/A,24.8,2,5162
+EMP1662,Operations,Operations Executive,West,Male,24,Full-Time,2025-01-03,2025-07-14,Exited,Termination,6.3,3,4273
+EMP1663,Sales,Sales Executive,South,Female,32,Full-Time,2026-01-21,,Active,N/A,6.9,2,4180
+EMP1664,Sales,Business Development,West,Male,32,Full-Time,2024-12-22,,Active,N/A,19.9,4,4352
+EMP1665,Finance,Financial Analyst,East,Female,21,Full-Time,2024-01-10,2024-02-13,Exited,Retirement,1.1,4,5182
+EMP1666,Sales,Account Manager,South,Female,25,Full-Time,2025-04-18,2025-11-30,Exited,Termination,7.4,2,4723
+EMP1667,Sales,Sales Manager,South,Male,28,Full-Time,2025-09-01,,Active,N/A,11.6,3,4519
+EMP1668,Engineering,DevOps Engineer,Central,Female,27,Full-Time,2025-10-29,,Active,N/A,9.7,2,6551
+EMP1669,Sales,Account Manager,East,Other,33,Full-Time,2026-01-14,,Active,N/A,7.1,3,4738
+EMP1670,Marketing,Content Strategist,West,Male,35,Full-Time,2024-07-18,,Active,N/A,25.0,3,6016
+EMP1671,HR,Recruiter,North,Female,42,Full-Time,2025-08-29,,Active,N/A,11.7,2,4485
+EMP1672,Marketing,Marketing Executive,West,Female,29,Full-Time,2025-09-19,,Active,N/A,11.0,1,4023
+EMP1673,Operations,Operations Executive,Central,Other,35,Full-Time,2024-10-15,,Active,N/A,22.1,2,3000
+EMP1674,Marketing,Marketing Executive,North,Female,32,Full-Time,2024-04-15,,Active,N/A,28.1,3,5137
+EMP1675,HR,HR Manager,West,Female,40,Full-Time,2025-08-11,,Active,N/A,12.3,2,4249
+EMP1676,Finance,Financial Analyst,East,Male,35,Full-Time,2024-01-26,,Active,N/A,30.7,4,6286
+EMP1677,HR,Recruiter,West,Female,34,Full-Time,2023-11-23,,Active,N/A,32.9,2,4626
+EMP1678,Sales,Sales Executive,East,Male,21,Full-Time,2023-08-10,2024-10-22,Exited,Better Opportunity,14.4,3,3751
+EMP1679,HR,Recruiter,East,Female,25,Full-Time,2022-07-08,2025-05-19,Exited,Better Opportunity,34.4,3,5014
+EMP1680,Engineering,DevOps Engineer,East,Male,42,Full-Time,2023-12-10,2024-05-01,Exited,Better Opportunity,4.7,3,5914
+EMP1681,Operations,Operations Manager,West,Male,26,Full-Time,2022-10-18,,Active,N/A,46.0,3,3000
+EMP1682,Engineering,Software Engineer,East,Female,40,Full-Time,2025-01-23,,Active,N/A,18.8,3,6214
+EMP1683,Marketing,SEO Specialist,West,Male,33,Full-Time,2024-12-16,,Active,N/A,20.1,3,5523
+EMP1684,Engineering,QA Engineer,East,Female,23,Full-Time,2025-11-30,,Active,N/A,8.6,4,4255
+EMP1685,Engineering,Software Engineer,North,Male,39,Full-Time,2025-08-11,,Active,N/A,12.3,3,5586
+EMP1686,Finance,Finance Manager,East,Female,26,Contract,2026-01-07,,Active,N/A,7.4,3,4688
+EMP1687,Sales,Sales Executive,East,Female,35,Full-Time,2022-11-28,,Active,N/A,44.7,2,3000
+EMP1688,Sales,Business Development,East,Female,28,Full-Time,2024-07-08,,Active,N/A,25.4,2,4658
+EMP1689,Marketing,Marketing Manager,South,Male,35,Full-Time,2023-07-29,2024-07-19,Exited,Resignation,11.7,4,4500
+EMP1690,Sales,Business Development,Central,Female,26,Full-Time,2024-07-24,,Active,N/A,24.8,3,4691
+EMP1691,Engineering,QA Engineer,Central,Male,41,Full-Time,2023-10-07,,Active,N/A,34.4,2,5015
+EMP1692,Operations,Operations Executive,West,Female,36,Full-Time,2025-11-18,,Active,N/A,9.0,2,3696
+EMP1693,Sales,Sales Executive,North,Male,36,Full-Time,2025-08-31,,Active,N/A,11.6,2,5255
+EMP1694,Sales,Account Manager,East,Male,34,Full-Time,2023-08-02,,Active,N/A,36.6,2,5498
+EMP1695,HR,L&D Specialist,South,Male,28,Full-Time,2026-06-07,,Active,N/A,2.4,3,4913
+EMP1696,Finance,Accountant,Central,Female,43,Full-Time,2024-02-27,2024-09-04,Exited,Termination,6.2,5,4914
+EMP1697,Sales,Business Development,West,Female,21,Full-Time,2025-01-05,,Active,N/A,19.4,2,4327
+EMP1698,Operations,Operations Executive,East,Female,34,Full-Time,2025-04-30,,Active,N/A,15.6,3,4965
+EMP1699,Finance,Auditor,West,Female,35,Full-Time,2024-01-07,,Active,N/A,31.4,2,6148
+EMP1700,Sales,Business Development,North,Female,34,Full-Time,2025-04-19,2026-01-28,Exited,Better Opportunity,9.3,4,5630
+EMP1701,HR,HR Executive,North,Male,21,Full-Time,2024-02-09,,Active,N/A,30.3,5,3855
+EMP1702,HR,HR Executive,Central,Female,36,Full-Time,2023-12-09,,Active,N/A,32.3,4,4785
+EMP1703,Engineering,Engineering Manager,South,Female,38,Full-Time,2022-11-07,,Active,N/A,45.4,3,5456
+EMP1704,Sales,Sales Executive,South,Female,39,Full-Time,2026-01-05,,Active,N/A,7.4,3,3190
+EMP1705,Engineering,Engineering Manager,West,Female,29,Full-Time,2022-09-02,,Active,N/A,47.5,3,5246
+EMP1706,Marketing,Marketing Executive,South,Male,44,Full-Time,2023-09-05,,Active,N/A,35.4,4,3923
+EMP1707,Operations,Logistics Coordinator,Central,Female,42,Full-Time,2024-11-01,2025-05-18,Exited,Termination,6.5,5,3123
+EMP1708,Operations,Operations Manager,West,Male,38,Full-Time,2024-07-22,2025-09-27,Exited,Resignation,14.2,3,3708
+EMP1709,Engineering,Senior Engineer,East,Male,44,Full-Time,2025-11-24,,Active,N/A,8.8,3,6848
+EMP1710,HR,HR Executive,West,Male,38,Full-Time,2026-02-03,,Active,N/A,6.5,2,3870
+EMP1711,HR,L&D Specialist,North,Female,39,Full-Time,2022-07-06,,Active,N/A,49.4,4,3745
+EMP1712,HR,L&D Specialist,Central,Female,39,Contract,2024-12-28,,Active,N/A,19.7,2,4087
+EMP1713,Engineering,Senior Engineer,South,Male,25,Full-Time,2024-07-17,,Active,N/A,25.1,3,7076
+EMP1714,Engineering,QA Engineer,Central,Female,36,Full-Time,2022-01-09,,Active,N/A,55.3,2,7520
+EMP1715,Engineering,Senior Engineer,East,Male,31,Full-Time,2025-09-26,,Active,N/A,10.7,3,6324
+EMP1716,Sales,Account Manager,South,Male,34,Full-Time,2023-03-04,,Active,N/A,41.5,1,5185
+EMP1717,Marketing,SEO Specialist,Central,Female,21,Full-Time,2023-03-28,,Active,N/A,40.7,2,4378
+EMP1718,Engineering,Senior Engineer,South,Male,28,Full-Time,2026-05-15,,Active,N/A,3.2,4,3917
+EMP1719,Finance,Accountant,South,Male,27,Full-Time,2024-03-20,,Active,N/A,29.0,4,6778
+EMP1720,HR,HR Executive,East,Female,24,Full-Time,2024-04-02,,Active,N/A,28.5,3,3723
+EMP1721,Engineering,DevOps Engineer,Central,Male,43,Full-Time,2025-05-10,,Active,N/A,15.3,4,6748
+EMP1722,Sales,Sales Executive,North,Male,33,Full-Time,2025-06-05,2025-11-18,Exited,Better Opportunity,5.5,2,4892
+EMP1723,Engineering,Senior Engineer,East,Female,27,Full-Time,2025-02-24,2026-01-22,Exited,Resignation,10.9,1,5911
+EMP1724,Engineering,Engineering Manager,North,Male,33,Full-Time,2026-03-10,,Active,N/A,5.3,3,5329
+EMP1725,Marketing,Content Strategist,Central,Male,25,Full-Time,2022-12-16,,Active,N/A,44.1,3,4975
+EMP1726,Marketing,SEO Specialist,North,Female,24,Full-Time,2023-12-10,,Active,N/A,32.3,4,5177
+EMP1727,Engineering,QA Engineer,Central,Male,44,Full-Time,2024-01-06,,Active,N/A,31.4,3,7106
+EMP1728,Operations,Logistics Coordinator,South,Female,21,Full-Time,2025-08-15,,Active,N/A,12.1,4,4525
+EMP1729,Sales,Account Manager,South,Male,27,Full-Time,2023-10-01,,Active,N/A,34.6,5,4928
+EMP1730,Sales,Account Manager,South,Female,43,Full-Time,2025-12-10,2026-03-21,Exited,Termination,3.3,2,5428
+EMP1731,HR,Recruiter,South,Female,40,Full-Time,2024-09-13,,Active,N/A,23.2,2,4774
+EMP1732,Engineering,Senior Engineer,North,Male,30,Full-Time,2023-05-24,2025-02-28,Exited,Termination,21.2,3,6322
+EMP1733,Sales,Sales Manager,North,Female,29,Full-Time,2024-11-07,2025-06-13,Exited,Termination,7.2,2,4898
+EMP1734,Operations,Operations Manager,South,Male,24,Full-Time,2024-09-11,2025-05-25,Exited,Better Opportunity,8.4,2,3112
+EMP1735,Engineering,QA Engineer,East,Male,29,Full-Time,2024-06-30,,Active,N/A,25.6,4,5585
+EMP1736,Marketing,Marketing Manager,Central,Female,44,Contract,2022-12-30,2025-01-06,Exited,Resignation,24.2,3,4928
+EMP1737,Engineering,Engineering Manager,Central,Male,48,Full-Time,2025-01-21,,Active,N/A,18.9,2,4672
+EMP1738,Engineering,DevOps Engineer,North,Male,23,Full-Time,2024-07-05,,Active,N/A,25.5,3,5567
+EMP1739,Engineering,Engineering Manager,East,Male,31,Full-Time,2025-02-03,,Active,N/A,18.5,2,6449
+EMP1740,Sales,Sales Manager,South,Male,38,Full-Time,2025-08-08,2026-06-09,Exited,Termination,10.0,2,4637
+EMP1741,Marketing,Marketing Executive,South,Female,29,Full-Time,2024-03-08,,Active,N/A,29.4,4,4779
+EMP1742,Sales,Business Development,North,Male,30,Full-Time,2025-02-04,,Active,N/A,18.4,3,5607
+EMP1743,Finance,Auditor,North,Female,30,Full-Time,2025-03-08,,Active,N/A,17.4,2,5815
+EMP1744,Engineering,QA Engineer,North,Male,34,Full-Time,2026-01-25,,Active,N/A,6.8,3,3876
+EMP1745,Marketing,Marketing Executive,Central,Female,32,Contract,2024-10-12,,Active,N/A,22.2,3,4344
+EMP1746,Sales,Business Development,West,Male,28,Full-Time,2025-03-21,,Active,N/A,17.0,2,4482
+EMP1747,Marketing,Marketing Executive,Central,Male,29,Full-Time,2023-11-13,2026-04-29,Exited,Resignation,29.5,4,4393
+EMP1748,Finance,Financial Analyst,East,Female,30,Full-Time,2025-08-31,2026-05-12,Exited,Resignation,8.3,1,6281
+EMP1749,Finance,Financial Analyst,West,Male,39,Full-Time,2025-03-09,,Active,N/A,17.3,3,5795
+EMP1750,Sales,Sales Manager,South,Male,40,Contract,2026-02-26,,Active,N/A,5.7,5,5194
+EMP1751,Engineering,QA Engineer,North,Female,38,Full-Time,2023-09-22,2023-11-01,Exited,Termination,1.3,5,6386
+EMP1752,Finance,Auditor,Central,Female,26,Full-Time,2024-11-25,,Active,N/A,20.8,4,4489
+EMP1753,Engineering,QA Engineer,South,Male,22,Full-Time,2023-09-21,,Active,N/A,34.9,3,5802
+EMP1754,Engineering,Senior Engineer,South,Male,22,Full-Time,2024-07-12,,Active,N/A,25.2,1,8174
+EMP1755,Sales,Account Manager,Central,Female,29,Contract,2024-11-07,,Active,N/A,21.4,3,5749
+EMP1756,Finance,Auditor,Central,Male,44,Full-Time,2024-12-29,,Active,N/A,19.6,3,4330
+EMP1757,Marketing,Content Strategist,Central,Male,27,Full-Time,2023-02-11,2024-07-05,Exited,Resignation,16.8,4,4767
+EMP1758,Engineering,Engineering Manager,North,Female,30,Full-Time,2024-11-20,,Active,N/A,20.9,2,5045
+EMP1759,Operations,Operations Manager,East,Female,33,Full-Time,2023-07-07,,Active,N/A,37.4,3,4777
+EMP1760,Engineering,QA Engineer,West,Male,21,Full-Time,2022-04-05,,Active,N/A,52.5,4,7549
+EMP1761,Sales,Business Development,East,Female,21,Full-Time,2022-08-15,,Active,N/A,48.1,3,3888
+EMP1762,Engineering,DevOps Engineer,West,Male,27,Full-Time,2026-02-24,,Active,N/A,5.8,4,6873
+EMP1763,Sales,Sales Executive,South,Female,21,Full-Time,2023-04-02,2024-02-12,Exited,Better Opportunity,10.4,2,4924
+EMP1764,HR,Recruiter,East,Female,27,Full-Time,2024-12-19,,Active,N/A,20.0,4,4302
+EMP1765,Engineering,Software Engineer,Central,Female,24,Full-Time,2025-07-20,,Active,N/A,13.0,2,6292
+EMP1766,Engineering,Engineering Manager,South,Female,31,Full-Time,2024-07-14,,Active,N/A,25.2,3,6192
+EMP1767,Engineering,Engineering Manager,West,Female,26,Full-Time,2025-06-05,,Active,N/A,14.5,4,7855
+EMP1768,Finance,Finance Manager,South,Male,21,Full-Time,2025-08-09,,Active,N/A,12.3,2,5761
+EMP1769,Sales,Sales Executive,South,Female,21,Full-Time,2024-11-21,,Active,N/A,20.9,4,3919
+EMP1770,Engineering,Senior Engineer,Central,Male,42,Full-Time,2023-08-07,,Active,N/A,36.4,2,5149
+EMP1771,HR,Recruiter,West,Female,21,Full-Time,2024-05-25,,Active,N/A,26.8,2,5306
+EMP1772,Engineering,Senior Engineer,North,Male,44,Full-Time,2024-10-02,,Active,N/A,22.5,5,7744
+EMP1773,Engineering,Engineering Manager,East,Male,39,Contract,2025-01-04,,Active,N/A,19.4,2,7074
+EMP1774,Marketing,Marketing Executive,East,Male,23,Contract,2025-08-02,,Active,N/A,12.5,4,5896
+EMP1775,Sales,Sales Manager,East,Female,28,Full-Time,2024-08-06,,Active,N/A,24.4,2,4821
+EMP1776,Engineering,DevOps Engineer,East,Female,48,Contract,2022-04-28,2023-10-25,Exited,Resignation,17.9,1,6219
+EMP1777,HR,Recruiter,Central,Male,31,Full-Time,2026-01-26,,Active,N/A,6.7,3,4259
+EMP1778,Engineering,DevOps Engineer,Central,Male,21,Contract,2025-03-04,,Active,N/A,17.5,1,7369
+EMP1779,Marketing,Content Strategist,North,Male,30,Full-Time,2022-08-08,2023-07-26,Exited,Resignation,11.6,3,4999
+EMP1780,Operations,Operations Manager,North,Female,38,Full-Time,2025-02-05,,Active,N/A,18.4,3,4986
+EMP1781,HR,HR Executive,West,Female,32,Full-Time,2023-09-15,,Active,N/A,35.1,4,3792
+EMP1782,Engineering,DevOps Engineer,North,Male,26,Full-Time,2024-03-21,,Active,N/A,28.9,5,7498
+EMP1783,Sales,Account Manager,Central,Male,25,Full-Time,2023-03-10,2024-09-18,Exited,Relocation,18.3,3,4632
+EMP1784,Engineering,Engineering Manager,West,Female,21,Full-Time,2024-02-19,2026-03-26,Exited,Better Opportunity,25.2,4,5878
+EMP1785,Engineering,QA Engineer,North,Male,40,Full-Time,2025-08-04,,Active,N/A,12.5,4,8409
+EMP1786,HR,L&D Specialist,South,Male,21,Full-Time,2025-04-21,,Active,N/A,15.9,2,4987
+EMP1787,Finance,Accountant,Central,Female,29,Full-Time,2023-11-19,,Active,N/A,33.0,3,7082
+EMP1788,Engineering,QA Engineer,West,Female,31,Full-Time,2025-06-29,,Active,N/A,13.7,2,7264
+EMP1789,Sales,Account Manager,North,Male,34,Full-Time,2024-03-17,,Active,N/A,29.1,3,5059
+EMP1790,HR,L&D Specialist,South,Female,36,Full-Time,2026-03-15,,Active,N/A,5.2,2,4148
+EMP1791,HR,HR Executive,Central,Male,34,Full-Time,2023-10-28,,Active,N/A,33.7,4,3047
+EMP1792,Sales,Account Manager,Central,Female,31,Full-Time,2025-03-22,,Active,N/A,16.9,2,5108
+EMP1793,Sales,Business Development,Central,Male,25,Contract,2025-07-21,,Active,N/A,12.9,2,4421
+EMP1794,HR,L&D Specialist,South,Female,36,Full-Time,2025-11-20,,Active,N/A,8.9,3,4573
+EMP1795,Operations,Logistics Coordinator,Central,Female,21,Contract,2023-01-01,,Active,N/A,43.6,2,3547
+EMP1796,Engineering,Engineering Manager,North,Male,30,Full-Time,2024-04-04,,Active,N/A,28.5,3,6449
+EMP1797,Sales,Sales Executive,East,Female,27,Full-Time,2025-05-01,2025-06-02,Exited,Better Opportunity,1.1,3,4686
+EMP1798,Sales,Sales Executive,Central,Female,33,Full-Time,2024-11-02,,Active,N/A,21.5,3,6104
+EMP1799,Engineering,Senior Engineer,East,Male,37,Full-Time,2025-10-08,,Active,N/A,10.3,2,7368
+EMP1800,HR,HR Manager,East,Female,22,Full-Time,2025-08-17,,Active,N/A,12.1,3,4553
+EMP1801,Finance,Finance Manager,West,Female,33,Full-Time,2025-06-15,,Active,N/A,14.1,2,4487
+EMP1802,Finance,Auditor,South,Male,36,Full-Time,2023-08-25,,Active,N/A,35.8,3,5294
+EMP1803,Sales,Sales Manager,Central,Male,28,Full-Time,2023-08-24,,Active,N/A,35.8,4,4706
+EMP1804,Engineering,Software Engineer,South,Male,39,Full-Time,2025-05-27,,Active,N/A,14.8,5,6498
+EMP1805,Sales,Account Manager,Central,Male,33,Full-Time,2025-05-18,,Active,N/A,15.0,3,5420
+EMP1806,Sales,Sales Executive,South,Male,38,Full-Time,2025-10-29,,Active,N/A,9.7,2,4812
+EMP1807,Sales,Account Manager,West,Female,31,Full-Time,2025-03-09,2025-07-30,Exited,Resignation,4.7,3,3953
+EMP1808,Operations,Operations Manager,North,Female,25,Contract,2024-03-10,,Active,N/A,29.3,2,5011
+EMP1809,Engineering,Engineering Manager,East,Female,31,Full-Time,2026-04-09,,Active,N/A,4.3,3,4903
+EMP1810,Sales,Account Manager,West,Male,21,Full-Time,2024-11-22,,Active,N/A,20.9,4,4474
+EMP1811,Sales,Sales Manager,South,Male,23,Full-Time,2026-04-29,,Active,N/A,3.7,3,4458
+EMP1812,HR,Recruiter,Central,Male,30,Full-Time,2025-02-03,,Active,N/A,18.5,1,3172
+EMP1813,Finance,Financial Analyst,South,Male,34,Full-Time,2025-03-25,,Active,N/A,16.8,2,4441
+EMP1814,Engineering,DevOps Engineer,West,Female,21,Full-Time,2025-06-24,,Active,N/A,13.8,1,6385
+EMP1815,Marketing,Marketing Executive,North,Female,30,Full-Time,2025-12-23,,Active,N/A,7.9,3,4501
+EMP1816,Engineering,Engineering Manager,East,Male,29,Full-Time,2024-08-05,,Active,N/A,24.4,2,6738
+EMP1817,Engineering,Senior Engineer,West,Female,32,Full-Time,2026-01-05,,Active,N/A,7.4,3,5317
+EMP1818,Sales,Business Development,Central,Male,29,Full-Time,2024-05-14,2024-10-10,Exited,Better Opportunity,4.9,4,3569
+EMP1819,HR,HR Manager,Central,Female,30,Full-Time,2025-08-08,,Active,N/A,12.4,2,3883
+EMP1820,HR,L&D Specialist,Central,Male,21,Full-Time,2024-11-10,,Active,N/A,21.3,3,4318
+EMP1821,Sales,Business Development,West,Female,32,Contract,2026-06-05,,Active,N/A,2.5,1,3912
+EMP1822,Engineering,QA Engineer,North,Male,40,Full-Time,2024-07-19,,Active,N/A,25.0,3,5731
+EMP1823,Sales,Account Manager,East,Male,23,Full-Time,2023-12-09,,Active,N/A,32.3,2,3365
+EMP1824,Sales,Sales Manager,South,Male,34,Full-Time,2024-06-18,,Active,N/A,26.0,1,4524
+EMP1825,Engineering,QA Engineer,North,Female,23,Full-Time,2024-04-08,,Active,N/A,28.4,2,6685
+EMP1826,Engineering,Senior Engineer,Central,Male,27,Contract,2025-03-12,,Active,N/A,17.2,3,7471
+EMP1827,Engineering,Senior Engineer,West,Female,29,Full-Time,2025-09-29,,Active,N/A,10.6,3,6257
+EMP1828,Finance,Finance Manager,South,Male,28,Full-Time,2026-01-15,,Active,N/A,7.1,3,5588
+EMP1829,Engineering,QA Engineer,South,Female,25,Full-Time,2024-07-07,2026-06-16,Exited,Termination,23.3,2,5108
+EMP1830,HR,HR Executive,Central,Female,32,Full-Time,2023-08-23,,Active,N/A,35.9,3,3053
+EMP1831,Finance,Finance Manager,West,Female,36,Contract,2023-08-01,,Active,N/A,36.6,4,4720
+EMP1832,Sales,Sales Manager,West,Male,31,Full-Time,2024-07-30,,Active,N/A,24.6,3,4498
+EMP1833,Engineering,DevOps Engineer,South,Female,34,Full-Time,2023-07-05,,Active,N/A,37.5,3,5875
+EMP1834,Operations,Logistics Coordinator,West,Female,32,Full-Time,2024-06-23,,Active,N/A,25.9,2,4898
+EMP1835,Marketing,Content Strategist,West,Female,28,Full-Time,2026-01-20,,Active,N/A,6.9,3,5690
+EMP1836,Engineering,Software Engineer,North,Female,34,Full-Time,2024-04-27,2025-06-01,Exited,Retirement,13.1,4,4915
+EMP1837,Sales,Sales Manager,South,Female,33,Full-Time,2025-08-19,,Active,N/A,12.0,2,3917
+EMP1838,Engineering,Engineering Manager,East,Male,28,Full-Time,2023-12-15,,Active,N/A,32.1,4,4963
+EMP1839,Marketing,SEO Specialist,East,Female,24,Full-Time,2025-08-29,2025-12-04,Exited,Relocation,3.2,4,4724
+EMP1840,Finance,Accountant,North,Female,21,Full-Time,2023-09-14,,Active,N/A,35.2,4,4517
+EMP1841,Engineering,DevOps Engineer,South,Male,23,Contract,2022-12-12,2023-01-30,Exited,Resignation,1.6,4,4941
+EMP1842,Sales,Business Development,South,Other,35,Full-Time,2023-02-20,,Active,N/A,41.9,2,4040
+EMP1843,Engineering,QA Engineer,West,Male,23,Full-Time,2024-03-23,,Active,N/A,28.9,3,6549
+EMP1844,Operations,Logistics Coordinator,North,Female,42,Full-Time,2024-12-25,,Active,N/A,19.8,2,4265
+EMP1845,Engineering,DevOps Engineer,North,Male,29,Full-Time,2024-06-12,,Active,N/A,26.2,3,5556
+EMP1846,Operations,Operations Manager,Central,Female,39,Full-Time,2025-06-12,2025-09-12,Exited,Resignation,3.0,4,4318
+EMP1847,Engineering,Engineering Manager,South,Female,29,Full-Time,2023-11-29,,Active,N/A,32.7,1,6532
+EMP1848,Sales,Sales Manager,East,Male,32,Full-Time,2024-05-06,,Active,N/A,27.4,3,4952
+EMP1849,Sales,Business Development,North,Male,35,Full-Time,2025-01-09,,Active,N/A,19.3,3,5059
+EMP1850,Sales,Account Manager,South,Female,35,Contract,2024-08-22,,Active,N/A,23.9,3,5271
+EMP1851,Finance,Auditor,North,Male,32,Full-Time,2025-06-15,,Active,N/A,14.1,3,5765
+EMP1852,Sales,Sales Manager,East,Female,33,Full-Time,2022-11-28,,Active,N/A,44.7,4,3935
+EMP1853,Sales,Sales Manager,Central,Female,25,Full-Time,2025-03-12,2026-06-22,Exited,Resignation,15.3,4,4986
+EMP1854,Marketing,Content Strategist,East,Female,25,Full-Time,2023-10-24,2024-05-11,Exited,Resignation,6.6,4,4220
+EMP1855,Sales,Sales Executive,North,Female,24,Full-Time,2025-11-21,2026-07-06,Exited,Resignation,7.5,1,5858
+EMP1856,Engineering,Software Engineer,North,Male,32,Full-Time,2024-09-05,,Active,N/A,23.4,3,5934
+EMP1857,Engineering,DevOps Engineer,East,Male,36,Full-Time,2025-09-13,,Active,N/A,11.2,2,5144
+EMP1858,HR,Recruiter,South,Female,32,Full-Time,2025-02-08,2026-03-10,Exited,Better Opportunity,13.0,4,4827
+EMP1859,Operations,Logistics Coordinator,West,Male,21,Contract,2025-03-25,,Active,N/A,16.8,4,3948
+EMP1860,Finance,Auditor,South,Female,25,Full-Time,2025-02-05,,Active,N/A,18.4,2,3474
+EMP1861,Finance,Auditor,Central,Male,36,Full-Time,2023-03-11,,Active,N/A,41.3,3,5853
+EMP1862,Engineering,QA Engineer,West,Female,33,Full-Time,2024-08-18,,Active,N/A,24.0,3,5467
+EMP1863,Marketing,SEO Specialist,West,Male,22,Full-Time,2023-11-05,2026-03-18,Exited,Better Opportunity,28.4,3,4765
+EMP1864,Marketing,Content Strategist,East,Male,29,Full-Time,2025-10-04,,Active,N/A,10.5,2,6203
+EMP1865,Operations,Logistics Coordinator,West,Male,33,Full-Time,2024-11-29,,Active,N/A,20.6,3,3786
+EMP1866,Sales,Account Manager,North,Female,33,Full-Time,2024-12-04,,Active,N/A,20.5,5,5470
+EMP1867,Engineering,DevOps Engineer,West,Male,41,Full-Time,2026-03-25,,Active,N/A,4.8,2,6583
+EMP1868,Finance,Auditor,South,Male,32,Full-Time,2025-01-31,,Active,N/A,18.6,3,4563
+EMP1869,Marketing,SEO Specialist,East,Female,29,Full-Time,2024-11-30,,Active,N/A,20.6,5,5009
+EMP1870,Engineering,Senior Engineer,North,Male,21,Full-Time,2025-08-10,,Active,N/A,12.3,5,5523
+EMP1871,Sales,Business Development,East,Female,34,Full-Time,2024-05-12,,Active,N/A,27.2,1,3163
+EMP1872,HR,Recruiter,North,Female,31,Full-Time,2022-10-08,,Active,N/A,46.4,1,4125
+EMP1873,Operations,Logistics Coordinator,East,Male,31,Full-Time,2025-06-14,2025-08-29,Exited,Resignation,2.5,3,3626
+EMP1874,Operations,Logistics Coordinator,South,Male,30,Full-Time,2024-11-20,,Active,N/A,20.9,2,4537
+EMP1875,Sales,Sales Manager,West,Female,25,Full-Time,2023-04-23,2024-03-17,Exited,Resignation,10.8,3,4247
+EMP1876,Engineering,DevOps Engineer,North,Female,35,Full-Time,2024-11-06,,Active,N/A,21.4,2,6436
+EMP1877,Engineering,QA Engineer,West,Female,39,Full-Time,2024-01-21,,Active,N/A,30.9,3,5764
+EMP1878,Sales,Account Manager,West,Female,30,Full-Time,2025-01-17,,Active,N/A,19.0,1,5122
+EMP1879,Sales,Sales Executive,South,Male,29,Full-Time,2023-04-07,,Active,N/A,40.4,2,5682
+EMP1880,Engineering,Senior Engineer,West,Male,36,Contract,2025-03-09,,Active,N/A,17.3,2,3588
+EMP1881,HR,Recruiter,North,Female,24,Full-Time,2025-12-29,2026-05-31,Exited,Retirement,5.0,2,4318
+EMP1882,Operations,Operations Executive,East,Female,26,Contract,2025-02-18,,Active,N/A,18.0,1,4353
+EMP1883,Sales,Sales Executive,South,Female,32,Full-Time,2024-11-16,2025-09-24,Exited,Termination,10.2,4,4511
+EMP1884,Marketing,Marketing Manager,South,Male,33,Full-Time,2023-02-18,,Active,N/A,42.0,3,4974
+EMP1885,Marketing,Marketing Manager,Central,Male,32,Full-Time,2025-07-06,,Active,N/A,13.4,2,5530
+EMP1886,Marketing,Marketing Manager,North,Female,29,Full-Time,2025-11-23,,Active,N/A,8.8,2,5064
+EMP1887,Sales,Sales Executive,North,Male,36,Full-Time,2024-03-14,,Active,N/A,29.2,4,4976
+EMP1888,Sales,Sales Executive,South,Male,26,Full-Time,2023-11-27,,Active,N/A,32.7,2,4661
+EMP1889,Sales,Sales Manager,West,Female,22,Full-Time,2026-05-06,,Active,N/A,3.4,3,4316
+EMP1890,Engineering,Senior Engineer,East,Female,28,Full-Time,2025-07-08,,Active,N/A,13.4,4,4457
+EMP1891,Engineering,QA Engineer,Central,Female,30,Full-Time,2025-08-21,,Active,N/A,11.9,2,7055
+EMP1892,Sales,Sales Manager,East,Female,31,Full-Time,2025-09-03,,Active,N/A,11.5,2,5559
+EMP1893,Operations,Operations Manager,South,Male,24,Full-Time,2025-05-10,,Active,N/A,15.3,2,4538
+EMP1894,HR,HR Manager,Central,Male,26,Full-Time,2023-01-05,,Active,N/A,43.4,2,3827
+EMP1895,Sales,Business Development,South,Female,39,Full-Time,2024-08-23,,Active,N/A,23.9,2,4445
+EMP1896,Operations,Operations Manager,South,Male,32,Full-Time,2023-11-16,,Active,N/A,33.1,4,3680
+EMP1897,Sales,Business Development,South,Female,23,Full-Time,2025-06-15,,Active,N/A,14.1,5,4416
+EMP1898,Engineering,Engineering Manager,East,Male,21,Full-Time,2024-05-22,2025-12-08,Exited,Retirement,18.6,2,6121
+EMP1899,Marketing,Marketing Executive,South,Male,42,Full-Time,2024-08-06,2025-03-20,Exited,Resignation,7.4,4,4300
+EMP1900,Sales,Business Development,West,Female,42,Full-Time,2022-05-06,2024-06-24,Exited,Resignation,25.6,4,5457
+EMP1901,Engineering,Software Engineer,North,Female,32,Full-Time,2024-08-07,,Active,N/A,24.4,3,7085
+EMP1902,HR,HR Executive,West,Female,31,Full-Time,2025-01-22,,Active,N/A,18.9,3,4535
+EMP1903,Sales,Business Development,East,Female,21,Full-Time,2026-03-17,,Active,N/A,5.1,2,4229
+EMP1904,Finance,Financial Analyst,North,Female,32,Full-Time,2024-10-12,,Active,N/A,22.2,3,4809
+EMP1905,Sales,Sales Executive,North,Female,29,Full-Time,2025-08-31,2026-06-26,Exited,Retirement,9.8,3,4136
+EMP1906,Operations,Operations Manager,South,Female,31,Full-Time,2024-11-14,,Active,N/A,21.1,3,3018
+EMP1907,Finance,Finance Manager,West,Female,24,Full-Time,2023-06-11,2024-07-14,Exited,Termination,13.1,2,6218
+EMP1908,Sales,Sales Manager,South,Female,26,Full-Time,2023-11-30,,Active,N/A,32.6,2,3919
+EMP1909,Operations,Logistics Coordinator,Central,Other,21,Full-Time,2025-11-13,,Active,N/A,9.2,3,5300
+EMP1910,Operations,Operations Manager,West,Female,28,Full-Time,2022-11-25,,Active,N/A,44.8,3,3848
+EMP1911,Engineering,Engineering Manager,South,Male,30,Full-Time,2025-02-13,,Active,N/A,18.1,2,5859
+EMP1912,Finance,Finance Manager,West,Male,30,Full-Time,2022-05-31,,Active,N/A,50.6,3,5630
+EMP1913,Sales,Sales Manager,Central,Male,21,Full-Time,2024-07-02,,Active,N/A,25.6,5,5337
+EMP1914,Operations,Operations Executive,East,Other,21,Full-Time,2026-03-07,,Active,N/A,5.4,1,4523
+EMP1915,Engineering,QA Engineer,Central,Male,21,Full-Time,2024-02-13,,Active,N/A,30.2,3,6353
+EMP1916,Engineering,Software Engineer,North,Male,26,Full-Time,2023-07-30,,Active,N/A,36.7,3,3573
+EMP1917,Engineering,Engineering Manager,South,Male,26,Full-Time,2024-03-17,2025-05-30,Exited,Termination,14.4,3,6997
+EMP1918,Operations,Operations Executive,North,Female,21,Full-Time,2022-04-26,2026-04-07,Exited,Better Opportunity,47.4,3,4515
+EMP1919,Engineering,Software Engineer,Central,Female,28,Full-Time,2025-05-04,,Active,N/A,15.5,1,6554
+EMP1920,Marketing,Marketing Manager,North,Female,21,Contract,2024-07-21,,Active,N/A,24.9,3,5687
+EMP1921,Marketing,Marketing Manager,West,Female,32,Full-Time,2025-05-05,,Active,N/A,15.5,2,5033
+EMP1922,Marketing,Marketing Executive,West,Male,31,Full-Time,2024-06-10,,Active,N/A,26.3,2,5199
+EMP1923,Sales,Account Manager,East,Male,25,Full-Time,2025-07-20,2026-03-08,Exited,Relocation,7.6,1,5582
+EMP1924,Marketing,Marketing Executive,South,Male,30,Full-Time,2024-05-06,2025-05-15,Exited,Resignation,12.3,2,5339
+EMP1925,Engineering,Engineering Manager,North,Female,21,Full-Time,2022-05-20,,Active,N/A,51.0,3,6404
+EMP1926,Sales,Business Development,South,Female,46,Full-Time,2026-03-18,2026-06-06,Exited,Retirement,2.6,4,4728
+EMP1927,Engineering,Senior Engineer,Central,Female,38,Full-Time,2025-01-23,,Active,N/A,18.8,3,5466
+EMP1928,Engineering,Software Engineer,East,Female,40,Full-Time,2024-09-17,,Active,N/A,23.0,4,5981
+EMP1929,Engineering,Software Engineer,North,Female,25,Full-Time,2025-11-18,,Active,N/A,9.0,2,6193
+EMP1930,Sales,Sales Manager,East,Female,34,Full-Time,2024-11-28,,Active,N/A,20.7,2,5222
+EMP1931,HR,HR Manager,Central,Female,21,Full-Time,2024-04-02,,Active,N/A,28.5,2,3019
+EMP1932,Engineering,DevOps Engineer,North,Female,30,Full-Time,2024-03-25,,Active,N/A,28.8,3,6591
+EMP1933,Sales,Account Manager,North,Male,33,Full-Time,2023-12-21,,Active,N/A,31.9,3,5380
+EMP1934,Marketing,Content Strategist,East,Male,37,Full-Time,2023-03-12,2025-10-18,Exited,Termination,31.2,2,4967
+EMP1935,Marketing,SEO Specialist,South,Female,25,Full-Time,2025-09-16,,Active,N/A,11.1,4,3757
+EMP1936,Engineering,QA Engineer,Central,Male,29,Full-Time,2026-02-17,2026-03-23,Exited,Resignation,1.1,4,4818
+EMP1937,Marketing,Marketing Executive,East,Male,28,Full-Time,2023-12-17,,Active,N/A,32.1,2,4526
+EMP1938,HR,HR Manager,North,Male,21,Contract,2023-11-14,2025-10-20,Exited,Resignation,23.2,2,3294
+EMP1939,Operations,Operations Manager,East,Female,23,Full-Time,2024-11-07,,Active,N/A,21.4,2,4475
+EMP1940,Finance,Auditor,South,Female,33,Full-Time,2024-05-28,,Active,N/A,26.7,2,6333
+EMP1941,Engineering,QA Engineer,West,Female,21,Full-Time,2025-05-04,,Active,N/A,15.5,2,5535
+EMP1942,Finance,Auditor,Central,Female,38,Full-Time,2024-03-04,,Active,N/A,29.5,4,5090
+EMP1943,HR,HR Manager,East,Male,38,Full-Time,2025-12-15,2026-07-08,Exited,Resignation,6.7,4,4640
+EMP1944,Marketing,SEO Specialist,South,Other,26,Contract,2024-02-07,,Active,N/A,30.4,1,4603
+EMP1945,Marketing,Marketing Executive,East,Female,32,Contract,2025-03-09,,Active,N/A,17.3,4,4359
+EMP1946,Engineering,Software Engineer,Central,Female,31,Full-Time,2024-10-24,,Active,N/A,21.8,2,5724
+EMP1947,Sales,Business Development,South,Male,22,Full-Time,2024-09-24,,Active,N/A,22.8,2,4861
+EMP1948,Engineering,Engineering Manager,South,Male,36,Full-Time,2025-07-14,,Active,N/A,13.2,3,6887
+EMP1949,Engineering,QA Engineer,Central,Male,38,Full-Time,2025-01-17,,Active,N/A,19.0,3,5690
+EMP1950,Marketing,Content Strategist,Central,Female,45,Full-Time,2022-09-29,,Active,N/A,46.6,2,4995
+EMP1951,Sales,Sales Manager,Central,Female,33,Full-Time,2023-06-19,,Active,N/A,38.0,1,5267
+EMP1952,Engineering,Senior Engineer,Central,Female,35,Full-Time,2023-04-18,,Active,N/A,40.0,1,8164
+EMP1953,Engineering,Software Engineer,South,Male,37,Contract,2025-09-02,,Active,N/A,11.5,3,5624
+EMP1954,Engineering,QA Engineer,West,Female,32,Full-Time,2022-11-22,,Active,N/A,44.9,2,5870
+EMP1955,Engineering,QA Engineer,South,Female,35,Full-Time,2025-02-18,,Active,N/A,18.0,3,6732
+EMP1956,Engineering,Engineering Manager,Central,Male,36,Full-Time,2025-06-10,,Active,N/A,14.3,4,4977
+EMP1957,Sales,Account Manager,South,Female,33,Full-Time,2022-08-18,,Active,N/A,48.0,3,5325
+EMP1958,Finance,Auditor,South,Male,37,Full-Time,2026-04-05,,Active,N/A,4.5,3,6287
+EMP1959,Marketing,SEO Specialist,South,Female,33,Full-Time,2026-04-29,2026-06-22,Exited,Resignation,1.8,2,4742
+EMP1960,Engineering,DevOps Engineer,North,Female,36,Contract,2024-05-31,,Active,N/A,26.6,3,7071
+EMP1961,Sales,Account Manager,South,Male,30,Contract,2024-09-29,,Active,N/A,22.6,2,4721
+EMP1962,Sales,Business Development,East,Female,35,Contract,2024-11-27,,Active,N/A,20.7,3,3058
+EMP1963,Sales,Sales Executive,Central,Female,38,Full-Time,2025-05-23,,Active,N/A,14.9,4,3964
+EMP1964,Engineering,Engineering Manager,Central,Female,23,Full-Time,2025-03-31,,Active,N/A,16.6,3,5797
+EMP1965,Finance,Financial Analyst,Central,Male,30,Full-Time,2024-09-19,,Active,N/A,23.0,4,5600
+EMP1966,Finance,Accountant,Central,Female,27,Contract,2023-12-26,2025-02-24,Exited,Termination,14.0,4,5195
+EMP1967,Finance,Financial Analyst,South,Male,33,Full-Time,2023-10-05,,Active,N/A,34.5,1,5865
+EMP1968,Engineering,QA Engineer,West,Male,35,Full-Time,2025-09-18,,Active,N/A,11.0,1,5536
+EMP1969,Marketing,Content Strategist,West,Female,32,Full-Time,2025-01-22,,Active,N/A,18.9,3,4474
+EMP1970,Engineering,Software Engineer,South,Female,27,Contract,2022-12-16,,Active,N/A,44.1,4,6528
+EMP1971,Engineering,Senior Engineer,West,Male,31,Full-Time,2025-08-24,,Active,N/A,11.8,2,5165
+EMP1972,Marketing,Content Strategist,West,Male,21,Full-Time,2024-02-06,,Active,N/A,30.4,4,6174
+EMP1973,HR,Recruiter,North,Male,23,Full-Time,2024-05-19,,Active,N/A,27.0,3,4885
+EMP1974,Operations,Operations Executive,Central,Female,33,Full-Time,2025-03-06,,Active,N/A,17.4,3,4969
+EMP1975,Marketing,Content Strategist,West,Female,35,Full-Time,2025-09-08,2026-03-28,Exited,Termination,6.6,4,4498
+EMP1976,Marketing,Content Strategist,South,Female,36,Full-Time,2024-03-31,,Active,N/A,28.6,2,5040
+EMP1977,HR,L&D Specialist,East,Male,27,Full-Time,2024-10-26,,Active,N/A,21.7,2,4606
+EMP1978,Sales,Account Manager,North,Female,26,Contract,2025-12-10,2026-07-23,Exited,Resignation,7.4,3,3925
+EMP1979,Engineering,DevOps Engineer,West,Female,34,Full-Time,2025-02-02,2026-07-22,Exited,Resignation,17.6,2,5495
+EMP1980,Sales,Business Development,West,Male,38,Full-Time,2024-07-21,,Active,N/A,24.9,2,3653
+EMP1981,Marketing,Content Strategist,Central,Male,33,Full-Time,2024-01-25,,Active,N/A,30.8,3,5333
+EMP1982,Engineering,Senior Engineer,North,Male,32,Full-Time,2026-03-21,,Active,N/A,5.0,3,6184
+EMP1983,HR,Recruiter,North,Female,24,Full-Time,2024-03-18,,Active,N/A,29.0,2,4217
+EMP1984,Finance,Financial Analyst,North,Male,24,Contract,2023-07-05,,Active,N/A,37.5,3,4687
+EMP1985,Engineering,QA Engineer,Central,Female,40,Full-Time,2024-12-09,,Active,N/A,20.3,2,7356
+EMP1986,Marketing,Content Strategist,West,Female,39,Full-Time,2024-01-26,2026-04-21,Exited,Resignation,26.8,3,4433
+EMP1987,Operations,Logistics Coordinator,West,Female,39,Full-Time,2026-06-02,,Active,N/A,2.6,3,4479
+EMP1988,HR,HR Executive,East,Male,24,Full-Time,2026-04-21,,Active,N/A,3.9,4,3918
+EMP1989,Engineering,QA Engineer,Central,Male,31,Full-Time,2024-06-25,,Active,N/A,25.8,3,5274
+EMP1990,Sales,Sales Executive,North,Female,44,Contract,2024-03-26,,Active,N/A,28.8,3,4985
+EMP1991,Engineering,Software Engineer,West,Female,30,Full-Time,2025-12-11,,Active,N/A,8.2,3,7556
+EMP1992,Engineering,QA Engineer,West,Female,36,Full-Time,2025-05-27,,Active,N/A,14.8,3,5968
+EMP1993,Marketing,SEO Specialist,South,Female,32,Full-Time,2023-12-11,,Active,N/A,32.3,3,4057
+EMP1994,Marketing,Marketing Manager,West,Female,43,Contract,2023-04-26,,Active,N/A,39.8,4,4419
+EMP1995,Operations,Logistics Coordinator,South,Male,26,Full-Time,2025-04-07,,Active,N/A,16.4,2,5074
+EMP1996,Engineering,Software Engineer,South,Female,31,Contract,2026-04-14,,Active,N/A,4.2,2,5969
+EMP1997,Engineering,QA Engineer,East,Female,27,Full-Time,2023-03-12,2024-05-27,Exited,Retirement,14.5,4,5146
+EMP1998,Engineering,QA Engineer,North,Male,43,Full-Time,2026-05-11,,Active,N/A,3.3,2,7029
+EMP1999,Engineering,Software Engineer,North,Female,36,Full-Time,2024-10-29,,Active,N/A,21.6,3,6073
+EMP2000,HR,HR Executive,South,Male,39,Full-Time,2025-06-06,,Active,N/A,14.4,2,3631
+EMP2001,Marketing,Marketing Manager,West,Female,29,Full-Time,2024-12-06,,Active,N/A,20.4,2,4827
+EMP2002,Finance,Auditor,Central,Female,32,Full-Time,2024-08-20,,Active,N/A,23.9,3,6481
+EMP2003,Operations,Operations Manager,North,Female,43,Full-Time,2025-03-08,,Active,N/A,17.4,2,3484
+EMP2004,Engineering,QA Engineer,Central,Female,29,Full-Time,2022-07-09,,Active,N/A,49.3,3,6708
+EMP2005,Engineering,QA Engineer,North,Female,24,Full-Time,2024-11-07,2025-12-26,Exited,Retirement,13.6,4,7601
+EMP2006,Engineering,Senior Engineer,Central,Female,27,Full-Time,2022-05-16,2024-03-07,Exited,Better Opportunity,21.7,3,5959
+EMP2007,Sales,Sales Manager,North,Male,29,Full-Time,2024-08-10,,Active,N/A,24.3,3,4271
+EMP2008,HR,HR Manager,West,Female,43,Full-Time,2023-12-08,,Active,N/A,32.4,3,5153
+EMP2009,Engineering,Senior Engineer,North,Male,35,Full-Time,2025-09-04,,Active,N/A,11.5,2,4801
+EMP2010,Finance,Financial Analyst,West,Male,27,Full-Time,2025-04-13,,Active,N/A,16.2,2,3048
+EMP2011,Engineering,Senior Engineer,South,Male,21,Full-Time,2026-06-24,,Active,N/A,1.8,4,4358
+EMP2012,Marketing,SEO Specialist,East,Male,21,Contract,2025-12-18,,Active,N/A,8.0,3,5840
+EMP2013,HR,Recruiter,South,Female,29,Full-Time,2023-10-05,,Active,N/A,34.5,5,3282
+EMP2014,Operations,Operations Manager,North,Male,29,Contract,2024-04-28,,Active,N/A,27.7,3,4556
+EMP2015,Marketing,Marketing Executive,East,Male,23,Full-Time,2024-06-16,,Active,N/A,26.1,3,5011
+EMP2016,Sales,Sales Manager,North,Female,25,Full-Time,2025-07-16,,Active,N/A,13.1,2,4259
+EMP2017,Sales,Sales Manager,South,Male,32,Full-Time,2024-08-05,,Active,N/A,24.4,3,3994
+EMP2018,Operations,Logistics Coordinator,North,Male,31,Full-Time,2025-04-10,2026-03-24,Exited,Termination,11.4,3,3147
+EMP2019,Engineering,Software Engineer,South,Female,22,Full-Time,2025-05-25,,Active,N/A,14.8,4,6899
+EMP2020,Marketing,SEO Specialist,Central,Male,38,Full-Time,2025-11-14,,Active,N/A,9.1,3,4415
+EMP2021,Engineering,QA Engineer,Central,Male,37,Full-Time,2023-11-06,,Active,N/A,33.4,4,5503
+EMP2022,Sales,Sales Executive,North,Male,24,Full-Time,2023-12-10,,Active,N/A,32.3,3,4750
+EMP2023,Sales,Business Development,Central,Male,28,Full-Time,2023-08-09,2024-02-15,Exited,Relocation,6.2,3,4934
+EMP2024,Engineering,DevOps Engineer,Central,Male,39,Full-Time,2025-03-01,,Active,N/A,17.6,2,4895
+EMP2025,Finance,Auditor,North,Male,28,Full-Time,2026-02-05,,Active,N/A,6.4,4,6559
+EMP2026,Sales,Business Development,West,Male,27,Full-Time,2025-11-21,,Active,N/A,8.9,2,4990
+EMP2027,Finance,Finance Manager,East,Male,27,Full-Time,2026-02-15,,Active,N/A,6.1,4,7357
+EMP2028,Marketing,SEO Specialist,West,Male,39,Full-Time,2022-07-10,2025-04-15,Exited,Termination,33.2,4,4914
+EMP2029,HR,Recruiter,East,Female,21,Full-Time,2024-10-31,2025-03-15,Exited,Resignation,4.4,5,4470
+EMP2030,Sales,Sales Executive,East,Female,27,Full-Time,2025-07-05,,Active,N/A,13.5,2,4549
+EMP2031,Marketing,Marketing Manager,West,Female,31,Full-Time,2025-02-20,,Active,N/A,17.9,3,4259
+EMP2032,Marketing,Content Strategist,West,Male,31,Full-Time,2024-01-07,,Active,N/A,31.4,3,5192
+EMP2033,Operations,Operations Manager,West,Female,21,Full-Time,2025-06-25,,Active,N/A,13.8,3,4253
+EMP2034,Marketing,Content Strategist,South,Female,23,Full-Time,2023-03-15,,Active,N/A,41.2,4,4647
+EMP2035,Finance,Auditor,North,Female,35,Full-Time,2023-06-10,,Active,N/A,38.3,3,4982
+EMP2036,Marketing,Marketing Manager,South,Male,33,Full-Time,2024-05-23,,Active,N/A,26.9,2,5356
+EMP2037,Marketing,Marketing Manager,East,Male,36,Full-Time,2025-10-22,2026-01-31,Exited,Better Opportunity,3.3,2,4112
+EMP2038,Sales,Sales Executive,South,Female,32,Full-Time,2023-08-11,2026-03-13,Exited,Resignation,31.0,4,5131
+EMP2039,Engineering,QA Engineer,East,Female,40,Contract,2026-01-17,,Active,N/A,7.0,3,6855
+EMP2040,Marketing,Marketing Manager,East,Other,31,Full-Time,2024-07-08,,Active,N/A,25.4,3,5705
+EMP2041,Sales,Business Development,South,Female,39,Full-Time,2025-09-06,,Active,N/A,11.4,3,3420
+EMP2042,Sales,Sales Executive,North,Female,24,Full-Time,2025-01-13,,Active,N/A,19.2,4,4136
+EMP2043,Sales,Sales Manager,North,Male,25,Full-Time,2023-12-17,,Active,N/A,32.1,3,4504
+EMP2044,Engineering,QA Engineer,West,Male,32,Full-Time,2024-09-20,,Active,N/A,22.9,3,4422
+EMP2045,Marketing,Content Strategist,West,Male,25,Full-Time,2026-03-14,,Active,N/A,5.2,1,3821
+EMP2046,Engineering,QA Engineer,West,Male,26,Contract,2024-09-17,,Active,N/A,23.0,2,6861
+EMP2047,HR,Recruiter,North,Male,30,Full-Time,2025-07-14,,Active,N/A,13.2,3,4825
+EMP2048,Engineering,DevOps Engineer,West,Female,21,Full-Time,2025-06-15,2026-02-12,Exited,Better Opportunity,8.0,3,6017
+EMP2049,Sales,Business Development,Central,Male,24,Full-Time,2025-12-02,,Active,N/A,8.5,4,4474
+EMP2050,Sales,Business Development,West,Male,29,Full-Time,2023-02-24,,Active,N/A,41.8,3,4749
+EMP2051,Operations,Operations Manager,West,Female,21,Full-Time,2025-05-12,,Active,N/A,15.2,3,4709
+EMP2052,Engineering,DevOps Engineer,Central,Female,22,Full-Time,2023-05-09,2026-02-21,Exited,Better Opportunity,33.5,3,6831
+EMP2053,Sales,Sales Executive,Central,Male,25,Full-Time,2024-02-21,2026-04-09,Exited,Termination,25.6,2,5512
+EMP2054,Marketing,SEO Specialist,West,Male,26,Full-Time,2023-02-12,,Active,N/A,42.2,4,4730
+EMP2055,Marketing,Content Strategist,West,Female,29,Full-Time,2024-05-30,,Active,N/A,26.6,4,4425
+EMP2056,Sales,Sales Manager,Central,Male,34,Full-Time,2024-10-19,,Active,N/A,22.0,3,4685
+EMP2057,Marketing,Marketing Manager,West,Male,26,Full-Time,2023-01-03,,Active,N/A,43.5,3,5464
+EMP2058,Engineering,DevOps Engineer,East,Female,37,Full-Time,2025-09-10,,Active,N/A,11.3,2,5475
+EMP2059,Engineering,Software Engineer,Central,Female,21,Full-Time,2024-10-21,,Active,N/A,21.9,2,6428
+EMP2060,Engineering,Software Engineer,West,Female,30,Full-Time,2023-07-07,,Active,N/A,37.4,3,5760
+EMP2061,Engineering,QA Engineer,Central,Male,31,Full-Time,2024-11-29,2025-03-17,Exited,Better Opportunity,3.5,4,5083
+EMP2062,Engineering,QA Engineer,East,Male,32,Full-Time,2024-04-06,,Active,N/A,28.4,2,6655
+EMP2063,Engineering,Software Engineer,North,Female,35,Contract,2024-03-09,,Active,N/A,29.3,3,7181
+EMP2064,Finance,Auditor,East,Female,40,Full-Time,2026-01-19,,Active,N/A,7.0,2,5802
+EMP2065,Engineering,DevOps Engineer,South,Female,28,Contract,2023-01-30,,Active,N/A,42.6,3,5526
+EMP2066,Operations,Operations Executive,South,Female,42,Full-Time,2025-03-26,,Active,N/A,16.8,2,3404
+EMP2067,Sales,Business Development,West,Male,30,Full-Time,2023-05-30,,Active,N/A,38.7,2,3422
+EMP2068,Finance,Accountant,Central,Female,23,Full-Time,2025-08-08,,Active,N/A,12.4,3,4589
+EMP2069,Sales,Sales Executive,North,Male,33,Full-Time,2025-05-16,,Active,N/A,15.1,2,4241
+EMP2070,Engineering,Engineering Manager,South,Male,22,Full-Time,2025-03-06,,Active,N/A,17.4,2,7492
+EMP2071,Marketing,Content Strategist,Central,Female,31,Full-Time,2023-09-04,,Active,N/A,35.5,4,5603
+EMP2072,Marketing,Marketing Manager,West,Female,28,Contract,2025-03-27,,Active,N/A,16.8,4,5054
+EMP2073,HR,HR Executive,North,Female,23,Full-Time,2025-08-03,,Active,N/A,12.5,3,4041
+EMP2074,Sales,Business Development,Central,Female,32,Contract,2023-09-03,,Active,N/A,35.5,4,3076
+EMP2075,Marketing,SEO Specialist,North,Male,37,Full-Time,2023-11-11,,Active,N/A,33.2,3,4835
+EMP2076,Operations,Operations Manager,South,Female,39,Full-Time,2023-04-02,2025-03-23,Exited,Retirement,23.7,4,3291
+EMP2077,Sales,Account Manager,East,Female,46,Full-Time,2025-03-29,,Active,N/A,16.7,4,4074
+EMP2078,Finance,Financial Analyst,West,Male,21,Full-Time,2023-10-09,,Active,N/A,34.3,3,6434
+EMP2079,Finance,Accountant,East,Male,24,Full-Time,2025-01-09,,Active,N/A,19.3,4,5257
+EMP2080,Operations,Operations Executive,Central,Female,38,Full-Time,2024-09-11,,Active,N/A,23.2,3,3523
+EMP2081,Operations,Operations Manager,North,Female,36,Full-Time,2025-10-31,,Active,N/A,9.6,3,3756
+EMP2082,HR,Recruiter,West,Female,29,Contract,2024-03-28,,Active,N/A,28.7,3,5277
+EMP2083,Sales,Account Manager,North,Female,27,Full-Time,2024-09-01,,Active,N/A,23.6,4,3571
+EMP2084,Marketing,Marketing Executive,West,Female,21,Full-Time,2025-08-14,,Active,N/A,12.2,3,3223
+EMP2085,HR,HR Manager,East,Male,24,Full-Time,2026-01-12,,Active,N/A,7.2,2,4700
+EMP2086,Marketing,Marketing Manager,West,Male,42,Full-Time,2022-09-08,,Active,N/A,47.3,3,6567
+EMP2087,Marketing,SEO Specialist,South,Male,26,Full-Time,2023-10-06,,Active,N/A,34.4,3,4750
+EMP2088,Sales,Business Development,South,Female,34,Full-Time,2022-12-03,,Active,N/A,44.5,4,6723
+EMP2089,Engineering,DevOps Engineer,South,Female,26,Full-Time,2023-10-01,,Active,N/A,34.6,3,4566
+EMP2090,Engineering,QA Engineer,North,Male,28,Full-Time,2025-03-22,,Active,N/A,16.9,4,6707
+EMP2091,Sales,Business Development,North,Female,29,Full-Time,2026-04-21,,Active,N/A,3.9,3,5682
+EMP2092,Engineering,Software Engineer,West,Male,36,Full-Time,2024-11-20,,Active,N/A,20.9,3,5770
+EMP2093,Operations,Operations Manager,North,Male,31,Contract,2024-09-18,,Active,N/A,23.0,3,4263
+EMP2094,Engineering,DevOps Engineer,West,Female,33,Full-Time,2024-09-26,,Active,N/A,22.7,3,4750
+EMP2095,Sales,Account Manager,North,Male,21,Full-Time,2023-08-17,,Active,N/A,36.1,4,5468
+EMP2096,HR,HR Executive,Central,Female,31,Contract,2024-05-01,,Active,N/A,27.6,4,4683
+EMP2097,Operations,Logistics Coordinator,West,Male,32,Contract,2024-12-02,,Active,N/A,20.5,4,5532
+EMP2098,Marketing,SEO Specialist,Central,Female,26,Full-Time,2025-06-16,,Active,N/A,14.1,3,3606
+EMP2099,Engineering,QA Engineer,South,Male,41,Full-Time,2025-05-04,,Active,N/A,15.5,2,4305
+EMP2100,Sales,Account Manager,East,Female,30,Contract,2025-10-03,,Active,N/A,10.5,4,4824
+EMP2101,Engineering,QA Engineer,West,Male,28,Full-Time,2024-04-01,,Active,N/A,28.6,4,6915
+EMP2102,Engineering,Senior Engineer,North,Male,31,Full-Time,2024-05-19,,Active,N/A,27.0,3,7231
+EMP2103,Engineering,DevOps Engineer,West,Male,21,Full-Time,2025-12-16,,Active,N/A,8.1,2,6279
+EMP2104,Operations,Operations Manager,West,Female,42,Full-Time,2024-09-25,,Active,N/A,22.8,2,4029
+EMP2105,Operations,Logistics Coordinator,North,Male,25,Full-Time,2025-01-30,,Active,N/A,18.6,4,4292
+EMP2106,Operations,Operations Manager,West,Female,31,Contract,2024-11-17,,Active,N/A,21.0,3,5090
+EMP2107,Marketing,Content Strategist,North,Male,21,Full-Time,2022-08-01,,Active,N/A,48.6,3,5526
+EMP2108,Operations,Logistics Coordinator,Central,Male,47,Full-Time,2024-10-16,2025-05-10,Exited,Retirement,6.8,3,3720
+EMP2109,Finance,Finance Manager,North,Male,35,Full-Time,2023-10-03,,Active,N/A,34.5,3,4285
+EMP2110,Engineering,Software Engineer,North,Male,42,Full-Time,2024-05-13,,Active,N/A,27.2,4,5198
+EMP2111,Operations,Operations Executive,West,Male,36,Full-Time,2022-12-11,,Active,N/A,44.3,2,3687
+EMP2112,Operations,Logistics Coordinator,East,Male,31,Full-Time,2025-07-06,,Active,N/A,13.4,4,4480
+EMP2113,Marketing,SEO Specialist,South,Female,31,Full-Time,2023-05-17,,Active,N/A,39.1,4,4054
+EMP2114,Marketing,Marketing Executive,East,Male,31,Full-Time,2024-10-14,,Active,N/A,22.1,3,3815
+EMP2115,Operations,Operations Manager,South,Male,22,Contract,2025-05-23,2025-08-12,Exited,Better Opportunity,2.7,1,3177
+EMP2116,Sales,Business Development,South,Male,36,Full-Time,2023-11-15,2024-06-15,Exited,Relocation,7.0,3,4535
+EMP2117,Engineering,Engineering Manager,East,Male,26,Full-Time,2023-02-19,,Active,N/A,42.0,3,5993
+EMP2118,Engineering,Senior Engineer,South,Male,30,Full-Time,2025-08-13,,Active,N/A,12.2,3,6341
+EMP2119,Finance,Accountant,South,Female,28,Full-Time,2025-07-21,,Active,N/A,12.9,3,5735
+EMP2120,Sales,Business Development,Central,Female,34,Full-Time,2023-12-08,,Active,N/A,32.4,3,5084
+EMP2121,Operations,Logistics Coordinator,West,Male,27,Full-Time,2023-11-05,2025-05-30,Exited,Relocation,18.8,2,3807
+EMP2122,Engineering,Engineering Manager,East,Female,34,Contract,2026-07-17,,Active,N/A,1.1,4,5868
+EMP2123,Marketing,Marketing Manager,South,Male,36,Full-Time,2025-11-09,,Active,N/A,9.3,2,6483
+EMP2124,Engineering,DevOps Engineer,West,Male,25,Full-Time,2025-08-10,2026-08-05,Exited,Resignation,11.8,2,6239
+EMP2125,Marketing,Content Strategist,West,Male,22,Full-Time,2024-08-31,,Active,N/A,23.6,3,5031
+EMP2126,Marketing,Marketing Manager,North,Male,21,Full-Time,2022-05-15,,Active,N/A,51.1,4,5539
+EMP2127,Sales,Account Manager,North,Male,24,Full-Time,2025-01-17,,Active,N/A,19.0,2,4298
+EMP2128,HR,L&D Specialist,Central,Female,24,Full-Time,2025-01-01,,Active,N/A,19.5,2,3128
+EMP2129,Marketing,SEO Specialist,South,Female,34,Full-Time,2024-02-01,2026-03-27,Exited,Resignation,25.8,3,5587
+EMP2130,Operations,Operations Executive,West,Female,21,Full-Time,2026-01-27,,Active,N/A,6.7,3,4300
+EMP2131,HR,HR Executive,West,Male,25,Contract,2022-11-21,,Active,N/A,44.9,1,4694
+EMP2132,Sales,Business Development,East,Male,26,Full-Time,2024-03-15,,Active,N/A,29.1,4,4351
+EMP2133,HR,HR Manager,South,Male,26,Full-Time,2024-01-06,,Active,N/A,31.4,3,4430
+EMP2134,Marketing,SEO Specialist,South,Male,36,Full-Time,2025-02-04,,Active,N/A,18.4,4,4466
+EMP2135,Marketing,SEO Specialist,South,Female,36,Full-Time,2024-03-24,,Active,N/A,28.8,3,5094
+EMP2136,Engineering,Engineering Manager,South,Female,34,Full-Time,2022-10-07,,Active,N/A,46.4,3,5774
+EMP2137,Engineering,DevOps Engineer,Central,Male,31,Contract,2025-06-01,,Active,N/A,14.6,1,6039
+EMP2138,Sales,Business Development,East,Male,24,Full-Time,2024-12-12,,Active,N/A,20.2,3,4869
+EMP2139,Finance,Accountant,East,Male,34,Full-Time,2025-05-09,,Active,N/A,15.3,5,4558
+EMP2140,HR,Recruiter,Central,Female,29,Full-Time,2024-11-26,2026-04-21,Exited,Better Opportunity,16.8,2,5115
+EMP2141,Operations,Operations Manager,North,Male,25,Full-Time,2024-09-09,,Active,N/A,23.3,3,4635
+EMP2142,Sales,Sales Executive,West,Male,35,Full-Time,2025-11-17,,Active,N/A,9.0,2,3511
+EMP2143,Operations,Operations Manager,West,Female,33,Full-Time,2025-10-05,,Active,N/A,10.4,3,3563
+EMP2144,Engineering,Software Engineer,North,Male,27,Full-Time,2024-08-04,,Active,N/A,24.5,2,5187
+EMP2145,Engineering,Engineering Manager,Central,Male,35,Full-Time,2024-08-31,,Active,N/A,23.6,1,7424
+EMP2146,Operations,Operations Manager,West,Male,25,Contract,2025-06-28,,Active,N/A,13.7,4,3655
+EMP2147,Engineering,Software Engineer,North,Male,28,Full-Time,2025-08-13,,Active,N/A,12.2,2,4997
+EMP2148,Marketing,SEO Specialist,West,Female,36,Full-Time,2024-11-29,,Active,N/A,20.6,2,5340
+EMP2149,Finance,Accountant,North,Female,38,Full-Time,2022-07-05,,Active,N/A,49.5,2,4221
+EMP2150,Marketing,SEO Specialist,North,Male,22,Full-Time,2023-01-30,,Active,N/A,42.6,2,5311
+EMP2151,HR,HR Manager,East,Male,32,Full-Time,2025-06-14,2026-07-12,Exited,Better Opportunity,12.9,4,3542
+EMP2152,Finance,Accountant,East,Male,40,Full-Time,2024-03-05,,Active,N/A,29.5,4,5787
+EMP2153,Sales,Account Manager,South,Male,28,Contract,2025-08-23,,Active,N/A,11.9,1,4638
+EMP2154,HR,L&D Specialist,East,Male,36,Full-Time,2025-11-29,,Active,N/A,8.6,3,4130
+EMP2155,HR,HR Executive,West,Female,32,Full-Time,2024-08-01,,Active,N/A,24.6,3,4249
+EMP2156,Engineering,QA Engineer,West,Female,25,Full-Time,2024-03-01,,Active,N/A,29.6,3,7406
+EMP2157,Marketing,Marketing Executive,South,Female,29,Full-Time,2023-03-15,2024-04-14,Exited,Resignation,13.0,2,3738
+EMP2158,Operations,Operations Executive,North,Male,29,Full-Time,2024-05-09,2024-11-09,Exited,Better Opportunity,6.0,3,3417
+EMP2159,Operations,Operations Manager,North,Male,32,Contract,2025-10-08,,Active,N/A,10.3,2,4290
+EMP2160,HR,Recruiter,West,Male,30,Full-Time,2023-02-03,,Active,N/A,42.5,3,3197
+EMP2161,Sales,Sales Manager,South,Male,39,Contract,2025-01-12,2026-07-28,Exited,Retirement,18.5,3,4052
+EMP2162,Engineering,DevOps Engineer,Central,Male,27,Full-Time,2024-02-22,,Active,N/A,29.9,3,6972
+EMP2163,Engineering,Engineering Manager,Central,Female,33,Full-Time,2023-08-18,,Active,N/A,36.0,4,4654
+EMP2164,HR,Recruiter,East,Male,27,Full-Time,2024-09-13,,Active,N/A,23.2,3,3000
+EMP2165,Sales,Sales Manager,North,Male,38,Full-Time,2025-10-23,,Active,N/A,9.9,2,4698
+EMP2166,Finance,Accountant,Central,Male,39,Contract,2024-03-17,,Active,N/A,29.1,1,4681
+EMP2167,Sales,Account Manager,South,Male,26,Full-Time,2024-11-28,,Active,N/A,20.7,3,4452
+EMP2168,Sales,Account Manager,West,Male,21,Full-Time,2025-08-05,,Active,N/A,12.5,2,5675
+EMP2169,Sales,Sales Executive,East,Female,38,Full-Time,2022-12-01,,Active,N/A,44.6,2,3829
+EMP2170,Engineering,Senior Engineer,Central,Male,30,Contract,2026-01-11,,Active,N/A,7.2,3,6943
+EMP2171,Sales,Business Development,South,Female,34,Contract,2026-03-15,2026-07-07,Exited,Retirement,3.7,3,5001
+EMP2172,Engineering,QA Engineer,West,Female,27,Contract,2023-11-08,,Active,N/A,33.3,2,7829
+EMP2173,Operations,Operations Manager,South,Female,31,Full-Time,2025-12-20,,Active,N/A,8.0,2,5011
+EMP2174,Engineering,QA Engineer,North,Female,21,Contract,2026-03-20,2026-06-28,Exited,Resignation,3.3,2,4208
+EMP2175,Marketing,Marketing Executive,West,Female,38,Full-Time,2024-02-08,,Active,N/A,30.3,2,5007
+EMP2176,Engineering,QA Engineer,North,Female,36,Full-Time,2025-12-06,,Active,N/A,8.4,1,6542
+EMP2177,Sales,Sales Manager,South,Male,33,Full-Time,2026-02-26,,Active,N/A,5.7,2,3997
+EMP2178,Marketing,Marketing Executive,Central,Male,31,Full-Time,2024-05-04,,Active,N/A,27.5,3,5644
+EMP2179,Engineering,Engineering Manager,North,Female,35,Full-Time,2024-01-25,2026-07-17,Exited,Resignation,29.7,2,5584
+EMP2180,Sales,Business Development,East,Male,35,Full-Time,2024-09-26,,Active,N/A,22.7,2,3772
+EMP2181,Engineering,DevOps Engineer,Central,Male,21,Full-Time,2025-11-25,,Active,N/A,8.8,4,6083
+EMP2182,Sales,Business Development,West,Male,35,Full-Time,2025-11-19,,Active,N/A,9.0,2,3363
+EMP2183,Engineering,DevOps Engineer,West,Male,21,Full-Time,2022-12-02,2024-03-01,Exited,Resignation,14.9,4,6894
+EMP2184,Finance,Finance Manager,North,Female,26,Full-Time,2024-10-14,,Active,N/A,22.1,3,5367
+EMP2185,Engineering,Software Engineer,West,Female,26,Full-Time,2023-09-01,,Active,N/A,35.6,2,6958
+EMP2186,Marketing,Marketing Manager,Central,Female,29,Full-Time,2024-07-28,2025-09-21,Exited,Resignation,13.8,3,3813
+EMP2187,Marketing,Marketing Manager,North,Female,30,Full-Time,2025-03-25,,Active,N/A,16.8,2,5540
+EMP2188,Sales,Business Development,Central,Female,40,Full-Time,2023-03-24,,Active,N/A,40.9,2,4443
+EMP2189,Operations,Operations Executive,East,Male,21,Full-Time,2025-07-06,,Active,N/A,13.4,3,3000
+EMP2190,Finance,Financial Analyst,East,Male,30,Full-Time,2025-10-14,,Active,N/A,10.2,3,5518
+EMP2191,Marketing,Content Strategist,North,Male,27,Full-Time,2023-12-02,,Active,N/A,32.6,3,4710
+EMP2192,Sales,Sales Executive,Central,Female,42,Full-Time,2022-05-04,,Active,N/A,51.5,2,5338
+EMP2193,Marketing,SEO Specialist,West,Female,39,Full-Time,2026-02-22,,Active,N/A,5.8,4,3104
+EMP2194,Operations,Operations Manager,Central,Male,36,Full-Time,2025-03-19,,Active,N/A,17.0,2,3926
+EMP2195,Finance,Accountant,East,Male,40,Full-Time,2024-10-01,,Active,N/A,22.6,2,5766
+EMP2196,Engineering,Software Engineer,East,Male,22,Full-Time,2024-07-30,,Active,N/A,24.6,1,7749
+EMP2197,HR,HR Executive,East,Male,34,Full-Time,2022-10-16,2023-12-16,Exited,Better Opportunity,14.0,3,4440
+EMP2198,Operations,Operations Executive,North,Female,21,Full-Time,2025-09-09,,Active,N/A,11.3,2,4692
+EMP2199,Sales,Sales Manager,East,Male,22,Full-Time,2022-09-16,,Active,N/A,47.1,3,4427
+EMP2200,Operations,Operations Manager,Central,Male,30,Full-Time,2025-01-20,2025-12-04,Exited,Resignation,10.4,3,4328
+EMP2201,Sales,Business Development,West,Male,28,Contract,2023-09-25,2024-09-05,Exited,Termination,11.4,3,4930
+EMP2202,Sales,Account Manager,Central,Female,35,Full-Time,2024-06-17,,Active,N/A,26.1,2,4128
+EMP2203,Engineering,Engineering Manager,Central,Female,26,Full-Time,2023-10-03,,Active,N/A,34.5,4,7298
+EMP2204,Engineering,Software Engineer,North,Female,31,Contract,2023-02-15,,Active,N/A,42.1,4,5547
+EMP2205,Marketing,SEO Specialist,East,Male,34,Full-Time,2024-10-25,,Active,N/A,21.8,4,4067
+EMP2206,HR,HR Manager,South,Female,28,Full-Time,2024-02-20,,Active,N/A,29.9,4,5418
+EMP2207,Sales,Account Manager,South,Female,27,Full-Time,2024-09-07,2025-02-12,Exited,Resignation,5.2,4,5982
+EMP2208,Finance,Financial Analyst,West,Female,34,Full-Time,2024-07-09,2025-12-16,Exited,Better Opportunity,17.2,2,5747
+EMP2209,Operations,Operations Executive,South,Male,41,Full-Time,2022-07-28,,Active,N/A,48.7,2,4126
+EMP2210,Finance,Financial Analyst,West,Male,21,Full-Time,2024-11-29,2025-01-08,Exited,Better Opportunity,1.3,3,6046
+EMP2211,Sales,Sales Executive,Central,Male,32,Contract,2023-12-29,2025-01-21,Exited,Resignation,12.8,3,4604
+EMP2212,HR,Recruiter,East,Female,35,Full-Time,2025-07-17,,Active,N/A,13.1,3,3684
+EMP2213,Engineering,Engineering Manager,Central,Male,22,Full-Time,2023-09-19,2023-11-16,Exited,Termination,1.9,3,5331
+EMP2214,Marketing,Content Strategist,East,Male,21,Full-Time,2023-02-04,2023-09-24,Exited,Relocation,7.6,2,4844
+EMP2215,Marketing,Marketing Manager,East,Female,36,Full-Time,2025-06-12,,Active,N/A,14.2,5,5679
+EMP2216,Sales,Sales Executive,South,Female,25,Contract,2024-10-16,,Active,N/A,22.1,4,5642
+EMP2217,Sales,Account Manager,West,Male,32,Contract,2023-06-07,2024-02-17,Exited,Termination,8.4,3,5356
+EMP2218,Finance,Auditor,East,Female,21,Full-Time,2022-11-02,2024-10-03,Exited,Termination,23.0,3,5191
+EMP2219,Engineering,DevOps Engineer,East,Male,21,Full-Time,2023-01-15,,Active,N/A,43.1,4,6049
+EMP2220,HR,L&D Specialist,South,Female,37,Full-Time,2025-12-20,,Active,N/A,8.0,2,4087
+EMP2221,Sales,Account Manager,North,Female,32,Full-Time,2025-01-12,,Active,N/A,19.2,3,5297
+EMP2222,Sales,Sales Manager,South,Male,31,Full-Time,2024-10-13,,Active,N/A,22.2,3,4359
+EMP2223,Sales,Business Development,West,Female,30,Full-Time,2024-09-21,2025-11-29,Exited,Resignation,14.3,3,3937
+EMP2224,Sales,Sales Executive,South,Male,34,Contract,2025-06-12,,Active,N/A,14.2,3,5238
+EMP2225,HR,L&D Specialist,North,Male,33,Full-Time,2024-01-24,,Active,N/A,30.8,2,4431
+EMP2226,HR,HR Manager,West,Male,33,Full-Time,2023-11-17,,Active,N/A,33.0,5,3678
+EMP2227,Finance,Auditor,Central,Male,28,Full-Time,2025-08-28,2026-02-02,Exited,Termination,5.2,3,3114
+EMP2228,Sales,Account Manager,South,Male,40,Full-Time,2025-01-21,,Active,N/A,18.9,2,5661
+EMP2229,Marketing,Marketing Manager,North,Female,38,Full-Time,2022-11-30,,Active,N/A,44.6,4,4738
+EMP2230,Engineering,Senior Engineer,East,Female,38,Full-Time,2023-12-22,2026-02-28,Exited,Termination,26.2,4,6208
+EMP2231,Sales,Business Development,West,Male,28,Full-Time,2024-10-07,,Active,N/A,22.4,3,4588
+EMP2232,Engineering,QA Engineer,Central,Male,21,Contract,2024-07-26,,Active,N/A,24.8,4,6921
+EMP2233,Engineering,Software Engineer,West,Female,32,Full-Time,2024-06-21,,Active,N/A,25.9,4,8591
+EMP2234,Marketing,Marketing Manager,West,Male,31,Full-Time,2024-10-18,,Active,N/A,22.0,2,4847
+EMP2235,Finance,Finance Manager,South,Male,23,Full-Time,2025-07-06,,Active,N/A,13.4,3,4643
+EMP2236,Sales,Business Development,North,Female,28,Full-Time,2023-05-07,,Active,N/A,39.4,2,3556
+EMP2237,Sales,Business Development,West,Female,29,Full-Time,2023-08-29,2025-03-20,Exited,Termination,18.7,4,4630
+EMP2238,Engineering,DevOps Engineer,Central,Female,21,Full-Time,2025-02-19,,Active,N/A,17.9,4,6741
+EMP2239,Operations,Operations Executive,North,Female,27,Full-Time,2024-03-16,,Active,N/A,29.1,3,4101
+EMP2240,Engineering,Engineering Manager,North,Female,35,Full-Time,2024-09-01,,Active,N/A,23.6,3,5683
+EMP2241,Sales,Business Development,East,Other,47,Full-Time,2025-10-16,2026-03-20,Exited,Resignation,5.1,2,4051
+EMP2242,Finance,Finance Manager,Central,Male,44,Full-Time,2025-12-02,,Active,N/A,8.5,3,4574
+EMP2243,Engineering,Software Engineer,East,Male,31,Full-Time,2025-10-09,2026-06-12,Exited,Termination,8.1,3,6619
+EMP2244,Finance,Auditor,East,Male,28,Full-Time,2025-12-14,2026-04-04,Exited,Resignation,3.6,3,5203
+EMP2245,Sales,Business Development,East,Female,26,Full-Time,2022-11-03,2024-01-28,Exited,Resignation,14.8,3,4285
+EMP2246,Engineering,Engineering Manager,East,Male,43,Full-Time,2023-10-02,,Active,N/A,34.6,2,5111
+EMP2247,Sales,Account Manager,West,Female,21,Contract,2026-03-11,2026-06-03,Exited,Resignation,2.8,2,4483
+EMP2248,Sales,Sales Executive,East,Other,31,Full-Time,2025-10-24,2026-01-09,Exited,Better Opportunity,2.5,2,4390
+EMP2249,HR,HR Executive,Central,Male,40,Full-Time,2022-12-05,,Active,N/A,44.4,5,4553
+EMP2250,Engineering,DevOps Engineer,West,Male,24,Full-Time,2024-11-05,,Active,N/A,21.4,1,6593
+EMP2251,Operations,Logistics Coordinator,Central,Female,34,Full-Time,2023-02-13,,Active,N/A,42.1,4,4155
+EMP2252,Engineering,Senior Engineer,West,Male,24,Full-Time,2026-04-16,,Active,N/A,4.1,3,5093
+EMP2253,Sales,Account Manager,North,Female,24,Full-Time,2024-08-18,2026-02-10,Exited,Resignation,17.8,3,4975
+EMP2254,Engineering,DevOps Engineer,East,Female,28,Full-Time,2025-12-13,,Active,N/A,8.2,2,7049
+EMP2255,Finance,Auditor,Central,Female,21,Full-Time,2024-05-31,,Active,N/A,26.6,3,5503
+EMP2256,Sales,Business Development,South,Male,28,Full-Time,2026-02-08,,Active,N/A,6.3,3,3467
+EMP2257,Sales,Business Development,West,Male,28,Full-Time,2023-10-07,2024-06-01,Exited,Better Opportunity,7.8,3,5062
+EMP2258,Engineering,QA Engineer,East,Female,25,Full-Time,2025-01-14,,Active,N/A,19.1,3,5916
+EMP2259,Operations,Logistics Coordinator,South,Male,21,Full-Time,2023-12-10,,Active,N/A,32.3,3,4452
+EMP2260,Operations,Logistics Coordinator,West,Male,45,Contract,2024-07-10,,Active,N/A,25.3,3,5380
+EMP2261,Sales,Sales Executive,South,Male,28,Full-Time,2024-10-01,2025-08-11,Exited,Retirement,10.3,1,4787
+EMP2262,Sales,Account Manager,North,Female,31,Full-Time,2022-10-28,2023-05-17,Exited,Resignation,6.6,5,4405
+EMP2263,Engineering,QA Engineer,North,Female,33,Full-Time,2024-09-13,,Active,N/A,23.2,4,7353
+EMP2264,Sales,Sales Executive,West,Female,31,Full-Time,2024-06-13,2024-11-04,Exited,Termination,4.7,5,4424
+EMP2265,Engineering,Engineering Manager,North,Female,33,Full-Time,2025-03-11,,Active,N/A,17.3,4,6455
+EMP2266,Engineering,Engineering Manager,East,Male,25,Full-Time,2023-02-15,,Active,N/A,42.1,1,6891
+EMP2267,Marketing,SEO Specialist,East,Female,30,Full-Time,2023-09-05,,Active,N/A,35.4,2,4857
+EMP2268,HR,Recruiter,West,Male,32,Full-Time,2024-04-15,,Active,N/A,28.1,2,3244
+EMP2269,Marketing,SEO Specialist,West,Male,21,Contract,2022-12-30,2026-01-25,Exited,Resignation,36.9,3,4033
+EMP2270,Engineering,Software Engineer,East,Female,36,Full-Time,2025-05-02,,Active,N/A,15.6,1,7604
+EMP2271,Sales,Sales Manager,South,Male,35,Full-Time,2026-03-27,,Active,N/A,4.8,2,4829
+EMP2272,Sales,Sales Executive,Central,Male,22,Full-Time,2024-09-05,,Active,N/A,23.4,4,4208
+EMP2273,Sales,Sales Executive,South,Male,21,Full-Time,2023-09-17,,Active,N/A,35.1,3,4750
+EMP2274,Engineering,QA Engineer,North,Female,27,Full-Time,2025-05-01,,Active,N/A,15.6,2,4564
+EMP2275,Sales,Sales Executive,West,Female,25,Contract,2024-03-25,,Active,N/A,28.8,3,5438
+EMP2276,Engineering,Senior Engineer,East,Male,39,Contract,2024-09-20,,Active,N/A,22.9,2,5687
+EMP2277,Engineering,QA Engineer,West,Female,29,Full-Time,2023-11-30,2026-03-07,Exited,Relocation,27.2,3,5637
+EMP2278,Marketing,Marketing Manager,West,Female,28,Full-Time,2023-02-06,,Active,N/A,42.4,3,4173
+EMP2279,Sales,Sales Executive,South,Female,34,Full-Time,2024-01-11,,Active,N/A,31.2,4,4021
+EMP2280,Marketing,SEO Specialist,West,Female,33,Full-Time,2024-08-26,,Active,N/A,23.8,4,3745
+EMP2281,Finance,Accountant,West,Female,21,Full-Time,2024-01-13,,Active,N/A,31.2,2,3575
+EMP2282,Operations,Operations Manager,East,Male,28,Full-Time,2024-06-07,2025-12-17,Exited,Better Opportunity,18.3,2,3216
+EMP2283,Finance,Accountant,Central,Female,39,Full-Time,2024-04-26,,Active,N/A,27.8,4,5447
+EMP2284,Sales,Business Development,South,Male,38,Full-Time,2024-10-29,,Active,N/A,21.6,3,5312
+EMP2285,Sales,Sales Manager,South,Male,29,Full-Time,2024-10-28,,Active,N/A,21.7,2,5732
+EMP2286,Sales,Business Development,Central,Male,24,Contract,2026-03-05,,Active,N/A,5.5,4,4862
+EMP2287,Engineering,Engineering Manager,South,Female,21,Contract,2025-01-10,,Active,N/A,19.3,2,6855
+EMP2288,Marketing,Content Strategist,North,Male,23,Full-Time,2025-09-07,,Active,N/A,11.4,3,4892
+EMP2289,Sales,Sales Executive,East,Male,37,Full-Time,2026-01-08,2026-06-21,Exited,Resignation,5.4,1,5395
+EMP2290,Engineering,DevOps Engineer,West,Male,33,Full-Time,2023-12-18,,Active,N/A,32.0,3,4080
+EMP2291,Marketing,SEO Specialist,East,Female,25,Full-Time,2025-02-20,,Active,N/A,17.9,4,5735
+EMP2292,Marketing,Content Strategist,Central,Male,46,Full-Time,2024-01-16,,Active,N/A,31.1,3,3713
+EMP2293,Finance,Accountant,West,Male,37,Full-Time,2024-05-17,2025-03-11,Exited,Resignation,9.8,4,4062
+EMP2294,Engineering,DevOps Engineer,South,Male,21,Full-Time,2022-12-29,,Active,N/A,43.7,3,6273
+EMP2295,Engineering,Software Engineer,West,Male,35,Full-Time,2025-05-13,,Active,N/A,15.2,2,6134
+EMP2296,HR,Recruiter,West,Female,35,Full-Time,2024-09-25,,Active,N/A,22.8,2,5701
+EMP2297,Engineering,Software Engineer,Central,Male,53,Full-Time,2025-08-16,,Active,N/A,12.1,4,7047
+EMP2298,Engineering,QA Engineer,Central,Female,39,Contract,2025-05-28,,Active,N/A,14.7,4,6250
+EMP2299,Operations,Operations Manager,North,Male,30,Full-Time,2024-12-14,,Active,N/A,20.1,3,4446
+EMP2300,Engineering,DevOps Engineer,East,Male,26,Contract,2023-08-25,2024-09-25,Exited,Resignation,13.0,4,6834
+EMP2301,Operations,Operations Manager,West,Female,38,Contract,2024-07-08,2025-06-27,Exited,Better Opportunity,11.6,4,5411
+EMP2302,Sales,Business Development,South,Male,33,Full-Time,2025-06-05,,Active,N/A,14.5,2,4611
+EMP2303,Engineering,DevOps Engineer,East,Female,34,Contract,2025-11-17,,Active,N/A,9.0,4,5314
+EMP2304,Marketing,SEO Specialist,Central,Female,34,Contract,2025-11-30,,Active,N/A,8.6,4,3950
+EMP2305,Engineering,DevOps Engineer,South,Male,21,Contract,2023-11-05,,Active,N/A,33.4,4,5366
+EMP2306,Operations,Operations Executive,Central,Female,27,Full-Time,2024-07-11,,Active,N/A,25.3,3,3175
+EMP2307,Sales,Sales Executive,South,Male,38,Full-Time,2025-01-06,2025-10-29,Exited,Resignation,9.7,3,4912
+EMP2308,Sales,Business Development,West,Male,24,Contract,2025-03-27,,Active,N/A,16.8,3,5246
+EMP2309,Operations,Logistics Coordinator,East,Other,30,Full-Time,2025-02-11,,Active,N/A,18.2,4,3968
+EMP2310,Sales,Sales Executive,South,Male,31,Full-Time,2025-03-02,,Active,N/A,17.6,1,4179
+EMP2311,Sales,Account Manager,South,Female,25,Full-Time,2025-04-30,,Active,N/A,15.6,2,3602
+EMP2312,Sales,Account Manager,Central,Other,31,Full-Time,2025-01-31,,Active,N/A,18.6,4,5145
+EMP2313,HR,Recruiter,West,Female,29,Full-Time,2025-03-19,,Active,N/A,17.0,5,4404
+EMP2314,Finance,Financial Analyst,East,Male,28,Full-Time,2024-11-01,,Active,N/A,21.6,2,4717
+EMP2315,Marketing,Marketing Manager,East,Female,36,Contract,2024-05-06,,Active,N/A,27.4,3,5080
+EMP2316,Operations,Operations Executive,North,Male,41,Full-Time,2024-11-29,,Active,N/A,20.6,5,4540
+EMP2317,HR,L&D Specialist,East,Female,47,Full-Time,2024-10-14,,Active,N/A,22.1,3,4450
+EMP2318,HR,L&D Specialist,East,Female,29,Contract,2024-03-28,,Active,N/A,28.7,4,4010
+EMP2319,Engineering,Engineering Manager,South,Male,28,Full-Time,2025-02-01,,Active,N/A,18.5,3,6423
+EMP2320,Sales,Sales Manager,North,Female,34,Full-Time,2025-05-01,,Active,N/A,15.6,2,3967
+EMP2321,Operations,Operations Executive,West,Male,36,Full-Time,2024-05-22,,Active,N/A,26.9,4,5134
+EMP2322,Marketing,Marketing Manager,North,Male,33,Full-Time,2025-09-15,,Active,N/A,11.1,3,4591
+EMP2323,Engineering,DevOps Engineer,East,Female,25,Contract,2026-02-18,2026-06-04,Exited,Termination,3.5,3,6497
+EMP2324,Marketing,Marketing Manager,East,Female,30,Full-Time,2026-01-08,,Active,N/A,7.3,3,4201
+EMP2325,Operations,Operations Executive,East,Male,42,Full-Time,2023-07-05,,Active,N/A,37.5,5,4312
+EMP2326,Operations,Logistics Coordinator,East,Female,25,Full-Time,2023-10-31,,Active,N/A,33.6,2,4310
+EMP2327,Marketing,SEO Specialist,Central,Male,34,Full-Time,2024-03-14,2025-09-20,Exited,Resignation,18.2,2,6528
+EMP2328,Engineering,DevOps Engineer,South,Female,24,Full-Time,2025-06-15,,Active,N/A,14.1,4,5063
+EMP2329,Engineering,Engineering Manager,Central,Male,25,Full-Time,2024-08-13,2026-01-14,Exited,Resignation,17.0,3,7020
+EMP2330,Engineering,Senior Engineer,East,Female,25,Full-Time,2025-11-01,,Active,N/A,9.6,3,6388
+EMP2331,Marketing,Marketing Executive,Central,Male,29,Full-Time,2025-05-21,2026-01-23,Exited,Resignation,8.1,2,5682
+EMP2332,Engineering,DevOps Engineer,Central,Female,41,Full-Time,2024-06-19,,Active,N/A,26.0,3,5736
+EMP2333,Sales,Sales Executive,North,Female,23,Full-Time,2024-04-14,,Active,N/A,28.2,4,5332
+EMP2334,Operations,Logistics Coordinator,North,Male,27,Contract,2024-11-20,,Active,N/A,20.9,2,4137
+EMP2335,Finance,Auditor,West,Female,21,Full-Time,2025-12-29,,Active,N/A,7.7,3,5468
+EMP2336,Marketing,Content Strategist,South,Male,28,Full-Time,2023-11-17,,Active,N/A,33.0,5,4192
+EMP2337,HR,HR Executive,West,Female,27,Full-Time,2024-01-22,2024-08-14,Exited,Retirement,6.7,2,4804
+EMP2338,Engineering,DevOps Engineer,West,Female,34,Contract,2022-07-31,,Active,N/A,48.6,3,5389
+EMP2339,Engineering,DevOps Engineer,East,Female,21,Contract,2026-01-24,,Active,N/A,6.8,3,6384
+EMP2340,Sales,Business Development,East,Male,37,Full-Time,2024-06-23,2024-08-08,Exited,Retirement,1.5,4,4162
+EMP2341,Sales,Account Manager,North,Male,35,Full-Time,2023-03-28,,Active,N/A,40.7,1,4321
+EMP2342,Engineering,DevOps Engineer,Central,Male,21,Full-Time,2025-10-25,,Active,N/A,9.8,3,5115
+EMP2343,Marketing,Marketing Manager,West,Male,24,Full-Time,2025-10-17,2026-07-01,Exited,Relocation,8.4,4,3579
+EMP2344,Engineering,DevOps Engineer,North,Female,44,Full-Time,2024-09-25,,Active,N/A,22.8,3,7344
+EMP2345,Finance,Auditor,North,Male,23,Full-Time,2022-06-21,,Active,N/A,49.9,3,6296
+EMP2346,Finance,Auditor,West,Female,23,Full-Time,2024-03-07,,Active,N/A,29.4,1,5295
+EMP2347,Sales,Sales Manager,North,Male,27,Full-Time,2023-10-12,,Active,N/A,34.2,3,4203
+EMP2348,Sales,Business Development,South,Female,23,Full-Time,2022-05-15,,Active,N/A,51.1,5,5867
+EMP2349,Marketing,SEO Specialist,Central,Male,42,Contract,2022-11-06,,Active,N/A,45.4,2,4787
+EMP2350,Marketing,Marketing Manager,North,Male,26,Contract,2025-11-08,,Active,N/A,9.3,2,3887
+EMP2351,Sales,Business Development,North,Male,23,Full-Time,2024-11-05,,Active,N/A,21.4,3,4400
+EMP2352,Sales,Business Development,South,Male,40,Full-Time,2025-09-24,,Active,N/A,10.8,3,5875
+EMP2353,Engineering,Engineering Manager,West,Male,32,Full-Time,2023-11-20,,Active,N/A,33.0,4,7027
+EMP2354,Engineering,DevOps Engineer,East,Female,26,Full-Time,2026-06-04,,Active,N/A,2.5,3,5909
+EMP2355,Sales,Account Manager,East,Female,38,Full-Time,2024-07-30,,Active,N/A,24.6,3,4149
+EMP2356,Engineering,Senior Engineer,South,Male,31,Full-Time,2023-12-26,,Active,N/A,31.8,2,6587
+EMP2357,Engineering,DevOps Engineer,East,Male,43,Full-Time,2025-05-20,,Active,N/A,15.0,2,5682
+EMP2358,Finance,Finance Manager,East,Male,34,Full-Time,2025-07-08,,Active,N/A,13.4,1,6234
+EMP2359,Engineering,Engineering Manager,North,Female,31,Full-Time,2025-01-25,2025-10-14,Exited,Resignation,8.6,2,5887
+EMP2360,Sales,Account Manager,West,Male,21,Full-Time,2025-03-18,,Active,N/A,17.0,2,4355
+EMP2361,Marketing,Marketing Executive,Central,Male,32,Full-Time,2024-02-13,,Active,N/A,30.2,3,4398
+EMP2362,Operations,Operations Manager,Central,Female,31,Full-Time,2024-12-01,,Active,N/A,20.6,4,4475
+EMP2363,Engineering,DevOps Engineer,West,Female,25,Full-Time,2024-09-29,,Active,N/A,22.6,3,5871
+EMP2364,Engineering,Engineering Manager,Central,Female,31,Contract,2022-09-23,,Active,N/A,46.8,4,6077
+EMP2365,Operations,Operations Executive,Central,Male,23,Full-Time,2025-12-02,,Active,N/A,8.5,3,3410
+EMP2366,Operations,Logistics Coordinator,South,Female,31,Full-Time,2025-06-28,,Active,N/A,13.7,4,4803
+EMP2367,Engineering,DevOps Engineer,North,Male,35,Full-Time,2023-11-18,,Active,N/A,33.0,2,7608
+EMP2368,Finance,Financial Analyst,South,Male,28,Full-Time,2024-09-12,,Active,N/A,23.2,3,5771
+EMP2369,Marketing,Content Strategist,West,Male,25,Full-Time,2024-04-01,2025-05-17,Exited,Better Opportunity,13.5,2,4581
+EMP2370,Engineering,DevOps Engineer,East,Female,26,Full-Time,2024-09-15,,Active,N/A,23.1,4,7307
+EMP2371,Engineering,Engineering Manager,West,Female,31,Full-Time,2024-06-02,,Active,N/A,26.5,4,5490
+EMP2372,HR,L&D Specialist,West,Female,36,Full-Time,2022-10-19,,Active,N/A,46.0,3,5121
+EMP2373,Marketing,Marketing Executive,West,Male,35,Full-Time,2025-07-11,,Active,N/A,13.3,2,6518
+EMP2374,Sales,Sales Executive,North,Male,27,Full-Time,2025-11-16,,Active,N/A,9.1,4,4578
+EMP2375,Finance,Auditor,North,Male,21,Full-Time,2024-07-22,,Active,N/A,24.9,2,4996
+EMP2376,Marketing,Content Strategist,Central,Male,35,Full-Time,2025-08-11,,Active,N/A,12.3,4,3848
+EMP2377,Engineering,Engineering Manager,East,Male,32,Contract,2023-04-06,,Active,N/A,40.4,3,6897
+EMP2378,Sales,Sales Manager,East,Female,27,Full-Time,2026-04-02,2026-07-08,Exited,Retirement,3.2,2,4505
+EMP2379,HR,Recruiter,West,Male,37,Full-Time,2024-07-12,,Active,N/A,25.2,3,3573
+EMP2380,Sales,Business Development,East,Female,25,Full-Time,2024-12-23,,Active,N/A,19.8,2,5088
+EMP2381,Operations,Operations Executive,East,Male,30,Full-Time,2024-04-25,,Active,N/A,27.8,3,5507
+EMP2382,Sales,Account Manager,Central,Other,21,Full-Time,2024-08-01,2026-03-19,Exited,Resignation,19.5,4,5356
+EMP2383,Finance,Finance Manager,South,Male,35,Contract,2025-01-25,,Active,N/A,18.8,2,5216
+EMP2384,Sales,Sales Manager,South,Female,21,Full-Time,2023-07-06,,Active,N/A,37.5,3,4454
+EMP2385,HR,HR Executive,North,Female,33,Full-Time,2025-06-04,,Active,N/A,14.5,3,4221
+EMP2386,Marketing,Marketing Executive,North,Female,38,Contract,2026-04-10,,Active,N/A,4.3,4,4885
+EMP2387,Engineering,Engineering Manager,North,Male,29,Contract,2025-01-24,,Active,N/A,18.8,2,5767
+EMP2388,Finance,Accountant,East,Male,30,Full-Time,2025-02-12,,Active,N/A,18.2,3,4261
+EMP2389,HR,Recruiter,West,Male,30,Full-Time,2024-03-20,,Active,N/A,29.0,4,3299
+EMP2390,HR,Recruiter,East,Male,26,Full-Time,2023-12-22,,Active,N/A,31.9,3,3497
+EMP2391,Engineering,DevOps Engineer,North,Male,24,Full-Time,2025-03-31,2025-08-17,Exited,Resignation,4.6,3,5907
+EMP2392,Finance,Finance Manager,Central,Male,34,Full-Time,2025-02-16,,Active,N/A,18.0,3,5665
+EMP2393,HR,HR Manager,Central,Male,29,Full-Time,2026-03-11,,Active,N/A,5.3,2,3160
+EMP2394,Engineering,DevOps Engineer,West,Female,33,Full-Time,2025-05-13,2026-06-11,Exited,Termination,12.9,2,7633
+EMP2395,Operations,Operations Manager,Central,Female,29,Full-Time,2024-01-06,,Active,N/A,31.4,3,4980
+EMP2396,Engineering,DevOps Engineer,North,Female,31,Contract,2026-01-29,,Active,N/A,6.6,2,6727
+EMP2397,HR,HR Executive,Central,Female,21,Full-Time,2025-07-21,,Active,N/A,12.9,1,3924
+EMP2398,Sales,Sales Manager,North,Female,21,Full-Time,2024-06-01,,Active,N/A,26.6,3,4359
+EMP2399,Sales,Sales Manager,East,Male,34,Full-Time,2025-08-08,2026-07-05,Exited,Resignation,10.9,2,3277
+EMP2400,Marketing,SEO Specialist,East,Male,30,Full-Time,2024-02-26,,Active,N/A,29.7,4,4182
+EMP2401,Engineering,Software Engineer,Central,Male,27,Contract,2026-01-17,,Active,N/A,7.0,2,4138
+EMP2402,Finance,Finance Manager,Central,Male,33,Full-Time,2024-07-09,,Active,N/A,25.3,2,4913
+EMP2403,Sales,Account Manager,South,Male,38,Full-Time,2024-02-28,,Active,N/A,29.7,2,4103
+EMP2404,Engineering,DevOps Engineer,South,Female,31,Full-Time,2024-07-23,,Active,N/A,24.9,3,6811
+EMP2405,HR,L&D Specialist,West,Male,27,Full-Time,2022-12-21,,Active,N/A,43.9,3,3781
+EMP2406,Engineering,DevOps Engineer,East,Female,27,Contract,2025-07-01,,Active,N/A,13.6,3,5954
+EMP2407,Sales,Sales Manager,Central,Female,51,Full-Time,2024-03-30,2026-01-22,Exited,Termination,21.8,3,5296
+EMP2408,Finance,Financial Analyst,Central,Female,24,Full-Time,2023-10-05,,Active,N/A,34.5,4,3769
+EMP2409,Sales,Sales Executive,North,Female,32,Full-Time,2024-11-27,,Active,N/A,20.7,2,4426
+EMP2410,Finance,Finance Manager,South,Male,21,Full-Time,2025-01-30,,Active,N/A,18.6,3,4680
+EMP2411,HR,L&D Specialist,North,Female,34,Full-Time,2023-07-27,,Active,N/A,36.8,4,4981
+EMP2412,Engineering,Software Engineer,West,Female,39,Full-Time,2024-07-28,,Active,N/A,24.7,4,5115
+EMP2413,Engineering,DevOps Engineer,North,Female,36,Full-Time,2025-08-03,,Active,N/A,12.5,3,7248
+EMP2414,Engineering,Software Engineer,North,Female,29,Full-Time,2026-04-24,,Active,N/A,3.8,4,6710
+EMP2415,Engineering,Software Engineer,South,Male,34,Full-Time,2022-08-06,,Active,N/A,48.4,2,5103
+EMP2416,Marketing,SEO Specialist,South,Male,40,Full-Time,2025-05-06,,Active,N/A,15.4,2,4611
+EMP2417,Engineering,QA Engineer,South,Male,35,Full-Time,2025-06-15,,Active,N/A,14.1,5,3715
+EMP2418,Sales,Sales Executive,North,Male,33,Full-Time,2022-08-27,,Active,N/A,47.7,3,5138
+EMP2419,Marketing,Marketing Manager,Central,Female,29,Full-Time,2022-07-16,2022-12-17,Exited,Resignation,5.1,4,4847
+EMP2420,Operations,Operations Manager,West,Male,25,Full-Time,2025-05-04,,Active,N/A,15.5,3,4454
+EMP2421,Marketing,Marketing Executive,East,Female,29,Full-Time,2025-09-02,2026-07-13,Exited,Retirement,10.3,3,4336
+EMP2422,HR,Recruiter,East,Female,36,Full-Time,2023-11-10,,Active,N/A,33.3,2,3668
+EMP2423,Sales,Account Manager,South,Male,21,Contract,2024-02-01,,Active,N/A,30.6,4,4640
+EMP2424,Sales,Business Development,Central,Male,28,Full-Time,2024-03-11,,Active,N/A,29.3,3,4983
+EMP2425,Finance,Finance Manager,South,Male,23,Contract,2025-05-06,,Active,N/A,15.4,3,5188
+EMP2426,Engineering,Engineering Manager,East,Female,21,Full-Time,2025-08-30,,Active,N/A,11.6,3,7292
+EMP2427,HR,Recruiter,Central,Female,39,Full-Time,2024-08-20,,Active,N/A,23.9,3,4207
+EMP2428,Operations,Operations Manager,Central,Male,41,Full-Time,2024-10-18,,Active,N/A,22.0,4,4045
+EMP2429,Finance,Accountant,Central,Other,21,Contract,2024-09-28,,Active,N/A,22.7,3,7157
+EMP2430,Finance,Finance Manager,East,Female,27,Contract,2022-11-22,,Active,N/A,44.9,3,6355
+EMP2431,Engineering,QA Engineer,South,Female,22,Full-Time,2024-12-02,,Active,N/A,20.5,2,5980
+EMP2432,Engineering,Engineering Manager,East,Male,32,Full-Time,2024-09-13,,Active,N/A,23.2,4,6347
+EMP2433,Sales,Sales Executive,Central,Male,34,Contract,2023-05-08,,Active,N/A,39.4,4,4434
+EMP2434,Sales,Business Development,Central,Female,22,Full-Time,2025-06-16,,Active,N/A,14.1,1,5496
+EMP2435,Engineering,Engineering Manager,North,Female,33,Full-Time,2024-08-10,2024-10-10,Exited,Better Opportunity,2.0,2,5041
+EMP2436,HR,L&D Specialist,North,Male,31,Full-Time,2025-09-28,,Active,N/A,10.7,3,3227
+EMP2437,Operations,Logistics Coordinator,West,Male,37,Full-Time,2023-03-16,,Active,N/A,41.1,1,3674
+EMP2438,Operations,Operations Executive,North,Male,32,Contract,2025-05-23,,Active,N/A,14.9,4,4768
+EMP2439,Marketing,Content Strategist,North,Female,38,Full-Time,2026-02-24,,Active,N/A,5.8,3,5389
+EMP2440,Marketing,Content Strategist,North,Female,30,Full-Time,2024-12-10,,Active,N/A,20.3,2,4670
+EMP2441,Engineering,Senior Engineer,South,Other,31,Contract,2024-06-21,2025-12-07,Exited,Better Opportunity,17.5,1,6592
+EMP2442,Sales,Account Manager,North,Male,30,Full-Time,2024-09-11,,Active,N/A,23.2,3,5583
+EMP2443,Finance,Finance Manager,Central,Male,32,Full-Time,2024-01-08,,Active,N/A,31.3,2,5097
+EMP2444,Engineering,Engineering Manager,Central,Female,25,Full-Time,2026-05-10,2026-06-17,Exited,Resignation,1.2,2,5880
+EMP2445,Engineering,Engineering Manager,South,Female,26,Full-Time,2025-10-09,,Active,N/A,10.3,3,5877
+EMP2446,Marketing,Marketing Executive,Central,Female,30,Full-Time,2024-07-31,,Active,N/A,24.6,2,4347
+EMP2447,Marketing,Marketing Executive,West,Female,22,Contract,2025-04-30,2025-11-11,Exited,Resignation,6.4,3,5635
+EMP2448,Engineering,DevOps Engineer,East,Male,32,Full-Time,2025-07-23,,Active,N/A,12.9,2,6566
+EMP2449,HR,HR Executive,South,Male,35,Contract,2023-07-06,,Active,N/A,37.5,3,3508
+EMP2450,Operations,Logistics Coordinator,North,Male,41,Full-Time,2024-04-21,,Active,N/A,27.9,4,3772
+EMP2451,Operations,Operations Executive,South,Female,28,Full-Time,2024-11-22,2025-09-03,Exited,Resignation,9.4,1,3716
+EMP2452,Sales,Sales Manager,East,Male,24,Full-Time,2023-08-29,2026-02-28,Exited,Better Opportunity,30.0,3,5066
+EMP2453,Engineering,Engineering Manager,East,Female,40,Full-Time,2026-02-23,,Active,N/A,5.8,4,7127
+EMP2454,Engineering,QA Engineer,North,Female,36,Full-Time,2024-11-15,,Active,N/A,21.1,2,5734
+EMP2455,Finance,Financial Analyst,Central,Female,30,Full-Time,2026-01-21,,Active,N/A,6.9,2,5429
+EMP2456,Engineering,Engineering Manager,North,Male,32,Full-Time,2024-04-03,2025-03-19,Exited,Better Opportunity,11.5,1,5598
+EMP2457,Engineering,Software Engineer,South,Male,36,Full-Time,2024-02-25,2025-12-11,Exited,Retirement,21.5,3,6738
+EMP2458,HR,HR Executive,North,Female,23,Full-Time,2025-04-29,,Active,N/A,15.7,2,3797
+EMP2459,Operations,Logistics Coordinator,West,Male,30,Full-Time,2025-09-21,,Active,N/A,10.9,4,3000
+EMP2460,Engineering,Engineering Manager,Central,Male,21,Full-Time,2024-08-14,,Active,N/A,24.1,3,6280
+EMP2461,Sales,Sales Executive,East,Female,35,Full-Time,2025-03-13,2026-01-01,Exited,Resignation,9.7,4,5569
+EMP2462,Marketing,Content Strategist,North,Male,32,Full-Time,2024-04-13,2026-07-30,Exited,Better Opportunity,27.5,4,4774
+EMP2463,Marketing,Content Strategist,Central,Male,38,Full-Time,2025-04-03,,Active,N/A,16.5,3,5075
+EMP2464,Finance,Auditor,South,Male,21,Full-Time,2024-06-14,2025-05-29,Exited,Termination,11.5,2,5235
+EMP2465,Operations,Operations Manager,East,Male,32,Contract,2024-07-30,,Active,N/A,24.6,2,5217
+EMP2466,Engineering,Senior Engineer,West,Male,24,Full-Time,2025-02-02,,Active,N/A,18.5,3,6727
+EMP2467,Engineering,Software Engineer,Central,Female,33,Full-Time,2025-11-01,2026-08-17,Exited,Better Opportunity,9.5,4,9001
+EMP2468,Operations,Operations Manager,North,Male,23,Full-Time,2025-11-24,,Active,N/A,8.8,1,3920
+EMP2469,Sales,Account Manager,North,Male,21,Full-Time,2024-01-29,,Active,N/A,30.7,2,3927
+EMP2470,Sales,Business Development,Central,Female,34,Contract,2022-12-30,,Active,N/A,43.6,4,4056
+EMP2471,Operations,Logistics Coordinator,Central,Male,29,Full-Time,2024-10-01,2024-12-13,Exited,Termination,2.4,2,4382
+EMP2472,Sales,Sales Executive,South,Female,34,Full-Time,2025-04-14,2026-01-15,Exited,Better Opportunity,9.1,4,4448
+EMP2473,HR,HR Manager,West,Male,42,Full-Time,2024-05-13,,Active,N/A,27.2,5,5721
+EMP2474,Sales,Sales Manager,North,Male,32,Full-Time,2025-05-22,2025-11-16,Exited,Resignation,5.8,3,4606
+EMP2475,Sales,Sales Manager,North,Female,42,Full-Time,2024-01-03,2024-09-13,Exited,Better Opportunity,8.3,2,5182
+EMP2476,Sales,Account Manager,East,Female,33,Full-Time,2025-12-09,2026-02-22,Exited,Better Opportunity,2.5,4,4589
+EMP2477,Engineering,Software Engineer,North,Female,21,Full-Time,2025-10-09,,Active,N/A,10.3,4,7165
+EMP2478,HR,HR Executive,East,Female,23,Full-Time,2023-11-21,,Active,N/A,32.9,3,4038
+EMP2479,Engineering,QA Engineer,South,Female,34,Contract,2024-09-17,,Active,N/A,23.0,3,7692
+EMP2480,Finance,Auditor,North,Male,42,Contract,2024-08-12,,Active,N/A,24.2,2,4679
+EMP2481,Marketing,Content Strategist,South,Female,21,Full-Time,2023-03-19,,Active,N/A,41.0,1,4173
+EMP2482,Engineering,DevOps Engineer,South,Female,35,Full-Time,2024-07-29,,Active,N/A,24.7,3,4905
+EMP2483,Sales,Sales Manager,South,Male,42,Full-Time,2023-10-23,,Active,N/A,33.9,1,3232
+EMP2484,Engineering,Senior Engineer,Central,Female,21,Contract,2024-10-30,,Active,N/A,21.6,5,7969
+EMP2485,HR,HR Executive,West,Female,27,Full-Time,2025-08-16,,Active,N/A,12.1,2,3361
+EMP2486,Engineering,DevOps Engineer,Central,Male,30,Full-Time,2024-04-15,,Active,N/A,28.1,3,5546
+EMP2487,Marketing,SEO Specialist,Central,Female,27,Full-Time,2025-02-14,,Active,N/A,18.1,3,5506
+EMP2488,Sales,Sales Manager,Central,Male,21,Contract,2023-03-08,,Active,N/A,41.4,2,4194
+EMP2489,Sales,Sales Executive,South,Male,22,Full-Time,2022-06-10,,Active,N/A,50.3,4,6261
+EMP2490,Operations,Logistics Coordinator,South,Male,34,Contract,2025-01-29,,Active,N/A,18.6,5,3545
+EMP2491,Operations,Logistics Coordinator,East,Female,27,Full-Time,2023-12-15,2025-04-13,Exited,Termination,15.9,4,4186
+EMP2492,HR,Recruiter,Central,Male,21,Full-Time,2024-11-04,,Active,N/A,21.5,3,4143
+EMP2493,Finance,Auditor,West,Male,37,Full-Time,2024-08-14,,Active,N/A,24.1,2,6987
+EMP2494,Operations,Logistics Coordinator,West,Male,32,Full-Time,2024-10-28,,Active,N/A,21.7,4,3662
+EMP2495,Engineering,Software Engineer,East,Female,37,Full-Time,2025-05-31,,Active,N/A,14.6,3,4984
+EMP2496,Sales,Sales Executive,East,Female,27,Full-Time,2024-02-20,2024-04-29,Exited,Termination,2.3,3,4079
+EMP2497,Engineering,QA Engineer,South,Female,21,Full-Time,2026-04-27,,Active,N/A,3.7,2,5566
+EMP2498,Engineering,QA Engineer,South,Female,29,Contract,2025-01-30,,Active,N/A,18.6,2,7942
+EMP2499,Sales,Sales Manager,North,Female,31,Full-Time,2024-11-06,,Active,N/A,21.4,2,3727
+EMP2500,Engineering,DevOps Engineer,West,Female,34,Full-Time,2023-09-03,2026-08-17,Exited,Relocation,35.4,2,5194
+EMP2501,Engineering,Senior Engineer,West,Male,28,Full-Time,2025-04-14,,Active,N/A,16.2,3,7137
+EMP2502,Engineering,Senior Engineer,Central,Female,31,Full-Time,2025-08-09,,Active,N/A,12.3,3,6519
+EMP2503,Sales,Business Development,East,Female,27,Full-Time,2024-01-22,2026-04-19,Exited,Relocation,26.9,2,3132
+EMP2504,Operations,Logistics Coordinator,South,Male,40,Contract,2023-06-05,2024-04-14,Exited,Termination,10.3,2,4893
+EMP2505,Engineering,Senior Engineer,East,Female,27,Full-Time,2025-04-03,,Active,N/A,16.5,4,5229
+EMP2506,Sales,Sales Manager,East,Male,48,Full-Time,2025-06-07,,Active,N/A,14.4,3,4149
+EMP2507,Operations,Operations Manager,Central,Male,27,Full-Time,2024-07-19,,Active,N/A,25.0,4,4179
+EMP2508,Engineering,Software Engineer,South,Male,23,Contract,2024-10-08,,Active,N/A,22.3,2,7049
+EMP2509,Sales,Business Development,West,Male,28,Full-Time,2025-07-07,,Active,N/A,13.4,4,4287
+EMP2510,Finance,Accountant,West,Male,21,Full-Time,2024-05-11,,Active,N/A,27.3,4,6196
+EMP2511,Marketing,SEO Specialist,North,Male,38,Full-Time,2024-05-06,2026-05-11,Exited,Retirement,24.1,1,4566
+EMP2512,Marketing,Marketing Executive,South,Male,35,Contract,2024-04-19,,Active,N/A,28.0,2,4348
+EMP2513,Sales,Account Manager,South,Male,42,Full-Time,2024-11-13,,Active,N/A,21.2,2,6416
+EMP2514,Operations,Logistics Coordinator,Central,Male,31,Full-Time,2022-11-21,,Active,N/A,44.9,4,4311
+EMP2515,Engineering,DevOps Engineer,South,Other,32,Full-Time,2025-04-02,,Active,N/A,16.6,3,5707
+EMP2516,Operations,Operations Manager,North,Male,30,Contract,2024-10-01,,Active,N/A,22.6,2,4134
+EMP2517,Engineering,Senior Engineer,East,Male,31,Full-Time,2025-02-28,,Active,N/A,17.6,2,7514
+EMP2518,Finance,Finance Manager,Central,Male,31,Full-Time,2025-02-23,,Active,N/A,17.8,4,3830
+EMP2519,Marketing,Content Strategist,North,Other,35,Full-Time,2023-06-21,,Active,N/A,37.9,3,4632
+EMP2520,Sales,Account Manager,Central,Male,26,Full-Time,2023-11-09,,Active,N/A,33.3,2,6020
+EMP2521,Engineering,DevOps Engineer,Central,Male,37,Full-Time,2025-05-01,,Active,N/A,15.6,2,7136
+EMP2522,Sales,Business Development,East,Female,38,Full-Time,2023-04-08,2024-04-30,Exited,Resignation,12.7,4,4220
+EMP2523,Operations,Operations Executive,Central,Female,29,Full-Time,2023-07-03,,Active,N/A,37.5,3,4657
+EMP2524,Engineering,Senior Engineer,Central,Male,21,Full-Time,2026-01-29,2026-04-09,Exited,Resignation,2.3,4,6030
+EMP2525,Finance,Finance Manager,North,Female,35,Full-Time,2025-03-05,,Active,N/A,17.5,4,6510
+EMP2526,Marketing,Marketing Manager,West,Other,41,Full-Time,2026-05-12,,Active,N/A,3.3,4,5364
+EMP2527,Finance,Financial Analyst,North,Male,46,Full-Time,2025-09-03,,Active,N/A,11.5,1,7081
+EMP2528,Marketing,Content Strategist,East,Male,21,Full-Time,2022-10-14,2026-06-13,Exited,Retirement,44.0,4,5122
+EMP2529,Engineering,DevOps Engineer,West,Male,42,Full-Time,2023-08-17,,Active,N/A,36.1,4,4971
+EMP2530,Engineering,Software Engineer,North,Male,27,Full-Time,2025-04-11,2026-04-19,Exited,Better Opportunity,12.3,4,7397
+EMP2531,Engineering,DevOps Engineer,West,Male,29,Full-Time,2024-03-30,,Active,N/A,28.6,4,4107
+EMP2532,Finance,Auditor,South,Male,25,Full-Time,2026-01-06,,Active,N/A,7.4,4,5080
+EMP2533,Finance,Financial Analyst,Central,Male,21,Full-Time,2025-08-29,,Active,N/A,11.7,3,5426
+EMP2534,Sales,Business Development,South,Male,30,Full-Time,2024-04-11,,Active,N/A,28.3,4,4857
+EMP2535,Marketing,Content Strategist,West,Male,27,Full-Time,2024-11-21,2026-06-19,Exited,Resignation,18.9,4,4637
+EMP2536,Marketing,Marketing Executive,Central,Female,30,Full-Time,2025-04-06,,Active,N/A,16.4,4,5266
+EMP2537,Marketing,Marketing Manager,East,Male,21,Full-Time,2023-02-18,2025-04-30,Exited,Better Opportunity,26.3,3,5997
+EMP2538,Sales,Account Manager,East,Female,21,Full-Time,2025-05-28,2025-07-11,Exited,Relocation,1.4,2,5394
+EMP2539,HR,HR Manager,South,Female,40,Full-Time,2024-12-25,,Active,N/A,19.8,4,4696
+EMP2540,Finance,Financial Analyst,South,Female,29,Full-Time,2025-01-27,,Active,N/A,18.7,2,4887
+EMP2541,Sales,Sales Manager,East,Female,21,Full-Time,2024-11-16,2026-06-23,Exited,Resignation,19.2,3,4619
+EMP2542,HR,L&D Specialist,North,Male,37,Full-Time,2024-08-25,,Active,N/A,23.8,2,5107
+EMP2543,Sales,Sales Executive,West,Female,30,Full-Time,2025-01-19,2025-10-01,Exited,Resignation,8.4,5,3980
+EMP2544,Engineering,QA Engineer,Central,Male,21,Full-Time,2022-12-01,,Active,N/A,44.6,3,6130
+EMP2545,Engineering,QA Engineer,Central,Male,22,Contract,2025-10-19,,Active,N/A,10.0,4,4435
+EMP2546,Sales,Account Manager,East,Female,29,Full-Time,2024-06-24,,Active,N/A,25.8,2,4695
+EMP2547,Operations,Operations Manager,West,Female,21,Contract,2025-05-19,,Active,N/A,15.0,2,4829
+EMP2548,Sales,Sales Manager,South,Female,27,Contract,2025-05-27,,Active,N/A,14.8,2,5055
+EMP2549,Engineering,DevOps Engineer,North,Male,28,Full-Time,2022-09-11,,Active,N/A,47.2,1,7508
+EMP2550,Operations,Logistics Coordinator,Central,Female,21,Full-Time,2024-11-18,,Active,N/A,21.0,3,4985
+EMP2551,Engineering,Software Engineer,South,Male,36,Full-Time,2026-02-12,2026-05-13,Exited,Better Opportunity,3.0,1,5883
+EMP2552,Engineering,Senior Engineer,Central,Male,34,Full-Time,2023-10-19,,Active,N/A,34.0,2,7518
+EMP2553,Sales,Account Manager,South,Male,21,Full-Time,2024-11-06,2026-08-10,Exited,Relocation,21.1,3,4796
+EMP2554,Sales,Business Development,East,Male,34,Full-Time,2024-11-19,,Active,N/A,21.0,4,4076
+EMP2555,Finance,Financial Analyst,Central,Female,36,Full-Time,2023-10-25,,Active,N/A,33.8,4,5103
+EMP2556,Sales,Sales Executive,South,Female,21,Full-Time,2025-06-26,2026-04-28,Exited,Resignation,10.1,2,4306
+EMP2557,Sales,Account Manager,South,Female,22,Full-Time,2023-01-26,,Active,N/A,42.7,5,5888
+EMP2558,Sales,Business Development,North,Male,30,Full-Time,2025-10-20,,Active,N/A,10.0,2,4413
+EMP2559,Operations,Operations Executive,South,Female,39,Full-Time,2025-07-29,2026-06-05,Exited,Better Opportunity,10.2,1,4908
+EMP2560,Engineering,Senior Engineer,South,Male,24,Full-Time,2024-03-01,,Active,N/A,29.6,3,5913
+EMP2561,Engineering,Senior Engineer,South,Male,32,Full-Time,2024-11-29,,Active,N/A,20.6,3,4313
+EMP2562,Sales,Sales Manager,Central,Male,45,Full-Time,2024-10-06,2026-03-12,Exited,Resignation,17.1,3,4606
+EMP2563,Operations,Logistics Coordinator,West,Male,45,Full-Time,2025-11-18,,Active,N/A,9.0,3,4448
+EMP2564,Sales,Business Development,South,Female,30,Full-Time,2025-02-09,2026-04-05,Exited,Resignation,13.8,3,4628
+EMP2565,Engineering,Software Engineer,East,Female,31,Full-Time,2024-01-29,,Active,N/A,30.7,4,6513
+EMP2566,HR,HR Manager,West,Male,41,Full-Time,2024-04-12,,Active,N/A,28.2,5,4087
+EMP2567,Sales,Business Development,North,Male,43,Full-Time,2024-07-27,2025-03-08,Exited,Resignation,7.4,3,3817
+EMP2568,Sales,Sales Manager,West,Male,21,Full-Time,2024-12-16,,Active,N/A,20.1,3,6726
+EMP2569,Engineering,QA Engineer,West,Male,22,Full-Time,2023-06-05,,Active,N/A,38.5,3,6400
+EMP2570,Marketing,Marketing Manager,North,Other,35,Full-Time,2024-07-17,,Active,N/A,25.1,3,5360
+EMP2571,Finance,Accountant,South,Female,33,Contract,2025-08-25,,Active,N/A,11.8,3,5207
+EMP2572,Engineering,QA Engineer,Central,Female,32,Full-Time,2024-02-22,,Active,N/A,29.9,4,5834
+EMP2573,Engineering,Software Engineer,West,Female,29,Full-Time,2023-10-17,,Active,N/A,34.1,3,6905
+EMP2574,Marketing,Marketing Executive,East,Female,26,Full-Time,2022-04-22,,Active,N/A,51.9,1,3766
+EMP2575,Engineering,Senior Engineer,East,Female,39,Contract,2025-05-28,2025-10-31,Exited,Retirement,5.1,4,6924
+EMP2576,Operations,Operations Manager,South,Male,43,Full-Time,2024-09-01,,Active,N/A,23.6,2,5699
+EMP2577,Operations,Logistics Coordinator,West,Female,31,Contract,2025-04-28,2025-09-01,Exited,Better Opportunity,4.1,2,4408
+EMP2578,Operations,Operations Executive,West,Male,40,Full-Time,2026-01-27,,Active,N/A,6.7,3,3756
+EMP2579,Engineering,DevOps Engineer,Central,Male,34,Full-Time,2025-12-09,,Active,N/A,8.3,1,6421
+EMP2580,Marketing,Marketing Executive,North,Female,25,Full-Time,2024-01-26,,Active,N/A,30.7,4,4669
+EMP2581,Sales,Account Manager,East,Female,29,Contract,2023-05-28,,Active,N/A,38.7,4,4526
+EMP2582,HR,HR Manager,North,Other,36,Full-Time,2024-06-06,2024-09-15,Exited,Better Opportunity,3.3,5,4307
+EMP2583,Sales,Business Development,Central,Male,38,Full-Time,2025-05-13,,Active,N/A,15.2,4,5176
+EMP2584,Sales,Account Manager,East,Male,30,Full-Time,2024-09-09,,Active,N/A,23.3,2,3910
+EMP2585,Engineering,Engineering Manager,North,Male,21,Full-Time,2024-03-18,,Active,N/A,29.0,4,5579
+EMP2586,Engineering,Software Engineer,South,Female,38,Full-Time,2023-08-26,,Active,N/A,35.8,2,6567
+EMP2587,Sales,Business Development,West,Female,44,Full-Time,2025-03-11,,Active,N/A,17.3,3,3861
+EMP2588,Engineering,Senior Engineer,North,Male,24,Full-Time,2024-02-27,,Active,N/A,29.7,3,4425
+EMP2589,HR,HR Manager,North,Female,41,Full-Time,2024-04-29,,Active,N/A,27.7,2,4564
+EMP2590,Engineering,Software Engineer,North,Male,21,Full-Time,2023-02-18,2026-06-24,Exited,Better Opportunity,40.1,3,6139
+EMP2591,HR,HR Executive,North,Male,35,Full-Time,2025-08-25,,Active,N/A,11.8,4,3439
+EMP2592,Sales,Sales Manager,West,Male,27,Full-Time,2024-12-20,,Active,N/A,19.9,5,5542
+EMP2593,Operations,Logistics Coordinator,East,Other,29,Full-Time,2024-10-27,,Active,N/A,21.7,2,4177
+EMP2594,HR,L&D Specialist,West,Female,39,Contract,2023-06-30,,Active,N/A,37.6,4,3742
+EMP2595,Engineering,Software Engineer,North,Male,21,Full-Time,2024-05-16,,Active,N/A,27.1,2,5405
+EMP2596,Marketing,Content Strategist,North,Female,40,Contract,2023-04-08,,Active,N/A,40.4,2,5688
+EMP2597,Marketing,Content Strategist,East,Male,24,Full-Time,2025-11-04,,Active,N/A,9.5,4,3969
+EMP2598,Engineering,Engineering Manager,West,Female,44,Full-Time,2026-01-27,,Active,N/A,6.7,2,6872
+EMP2599,Sales,Sales Manager,North,Female,35,Contract,2025-07-05,,Active,N/A,13.5,4,5771
+EMP2600,Sales,Sales Manager,West,Male,27,Full-Time,2023-11-05,,Active,N/A,33.4,3,4623
+EMP2601,Sales,Sales Executive,East,Male,44,Contract,2024-12-13,,Active,N/A,20.2,2,4902
+EMP2602,Engineering,Software Engineer,West,Male,35,Full-Time,2026-07-16,,Active,N/A,1.1,3,6622
+EMP2603,Marketing,Marketing Executive,South,Male,36,Full-Time,2023-10-20,,Active,N/A,34.0,3,4604
+EMP2604,Finance,Auditor,South,Female,33,Contract,2025-04-28,,Active,N/A,15.7,4,5480
+EMP2605,Sales,Account Manager,South,Male,26,Full-Time,2024-11-06,,Active,N/A,21.4,2,5538
+EMP2606,Finance,Financial Analyst,North,Male,31,Full-Time,2025-01-21,,Active,N/A,18.9,2,5883
+EMP2607,Engineering,QA Engineer,West,Female,36,Full-Time,2024-07-26,,Active,N/A,24.8,2,5897
+EMP2608,Engineering,DevOps Engineer,North,Female,35,Contract,2024-03-13,,Active,N/A,29.2,1,7356
+EMP2609,Marketing,Marketing Manager,North,Female,29,Full-Time,2024-12-21,,Active,N/A,19.9,1,5400
+EMP2610,Sales,Sales Executive,East,Male,24,Full-Time,2022-05-12,,Active,N/A,51.2,3,4412
+EMP2611,Sales,Business Development,Central,Female,34,Full-Time,2024-03-14,2025-01-03,Exited,Resignation,9.7,1,4358
+EMP2612,Engineering,Software Engineer,North,Male,22,Full-Time,2024-12-06,,Active,N/A,20.4,3,4916
+EMP2613,Engineering,Software Engineer,Central,Male,39,Contract,2023-05-02,,Active,N/A,39.6,4,5525
+EMP2614,Marketing,Marketing Executive,East,Male,30,Full-Time,2024-01-24,,Active,N/A,30.8,4,6857
+EMP2615,Operations,Logistics Coordinator,East,Female,46,Full-Time,2024-07-17,,Active,N/A,25.1,4,4651
+EMP2616,Sales,Account Manager,Central,Female,27,Full-Time,2025-09-03,2025-10-07,Exited,Termination,1.1,2,4910
+EMP2617,HR,L&D Specialist,East,Male,23,Contract,2024-03-08,,Active,N/A,29.4,2,3742
+EMP2618,Engineering,DevOps Engineer,West,Male,36,Full-Time,2025-05-23,,Active,N/A,14.9,2,4986
+EMP2619,Sales,Sales Executive,Central,Male,24,Full-Time,2024-04-06,,Active,N/A,28.4,4,6034
+EMP2620,Engineering,QA Engineer,Central,Male,24,Full-Time,2023-09-29,,Active,N/A,34.7,3,6832
+EMP2621,Sales,Business Development,North,Other,33,Full-Time,2024-05-06,,Active,N/A,27.4,4,4517
+EMP2622,Finance,Accountant,South,Female,43,Full-Time,2026-02-19,,Active,N/A,5.9,1,5575
+EMP2623,Sales,Account Manager,West,Female,35,Full-Time,2023-10-29,,Active,N/A,33.7,3,4199
+EMP2624,Engineering,Senior Engineer,North,Female,28,Full-Time,2024-03-01,,Active,N/A,29.6,4,6682
+EMP2625,Operations,Logistics Coordinator,West,Male,31,Full-Time,2022-11-02,,Active,N/A,45.5,1,3504
+EMP2626,Marketing,Content Strategist,Central,Male,27,Full-Time,2024-09-24,,Active,N/A,22.8,1,4703
+EMP2627,Operations,Operations Manager,North,Female,31,Full-Time,2025-06-10,,Active,N/A,14.3,2,4637
+EMP2628,Sales,Account Manager,Central,Male,31,Full-Time,2024-09-24,2025-03-21,Exited,Resignation,5.8,3,4050
+EMP2629,Engineering,Senior Engineer,North,Male,32,Contract,2024-12-04,2025-06-03,Exited,Resignation,5.9,2,6453
+EMP2630,Marketing,Marketing Manager,South,Female,27,Full-Time,2023-09-29,,Active,N/A,34.7,5,4654
+EMP2631,Marketing,Content Strategist,North,Male,21,Full-Time,2025-02-18,,Active,N/A,18.0,2,4961
+EMP2632,Engineering,DevOps Engineer,South,Female,34,Full-Time,2024-09-20,2025-06-23,Exited,Resignation,9.1,4,5871
+EMP2633,Sales,Sales Manager,Central,Female,45,Full-Time,2025-07-13,,Active,N/A,13.2,2,4643
+EMP2634,Engineering,Software Engineer,West,Female,27,Full-Time,2024-05-11,,Active,N/A,27.3,3,4262
+EMP2635,Sales,Business Development,East,Male,30,Full-Time,2026-02-19,2026-07-29,Exited,Resignation,5.3,2,5129
+EMP2636,Marketing,Marketing Manager,East,Female,40,Full-Time,2025-09-01,,Active,N/A,11.6,3,4122
+EMP2637,HR,L&D Specialist,West,Other,39,Full-Time,2023-01-29,,Active,N/A,42.6,3,4555
+EMP2638,Sales,Account Manager,North,Male,44,Full-Time,2024-05-04,,Active,N/A,27.5,4,4765
+EMP2639,Sales,Account Manager,West,Female,28,Full-Time,2023-04-14,,Active,N/A,40.2,4,3529
+EMP2640,HR,L&D Specialist,North,Male,23,Full-Time,2025-06-16,,Active,N/A,14.1,3,3214
+EMP2641,Engineering,Software Engineer,South,Female,27,Contract,2024-07-22,,Active,N/A,24.9,3,7352
+EMP2642,Sales,Account Manager,North,Female,26,Full-Time,2023-06-08,2024-03-27,Exited,Termination,9.6,2,5603
+EMP2643,Engineering,Senior Engineer,North,Female,30,Contract,2024-05-07,2024-10-11,Exited,Termination,5.2,1,5723
+EMP2644,Engineering,QA Engineer,Central,Male,21,Contract,2025-07-11,,Active,N/A,13.3,4,6875
+EMP2645,Finance,Accountant,East,Male,21,Contract,2025-06-11,,Active,N/A,14.3,3,4572
+EMP2646,Operations,Logistics Coordinator,Central,Male,36,Full-Time,2023-04-19,,Active,N/A,40.0,3,4272
+EMP2647,HR,HR Manager,Central,Female,29,Full-Time,2023-01-27,2023-05-28,Exited,Resignation,4.0,2,5273
+EMP2648,Sales,Account Manager,South,Male,26,Full-Time,2024-04-21,,Active,N/A,27.9,4,4758
+EMP2649,Engineering,Engineering Manager,Central,Male,23,Full-Time,2025-05-06,2026-04-19,Exited,Resignation,11.4,3,6536
+EMP2650,Engineering,Engineering Manager,East,Male,25,Full-Time,2023-10-16,,Active,N/A,34.1,3,6204
+EMP2651,Sales,Business Development,North,Female,21,Full-Time,2023-06-17,,Active,N/A,38.1,3,5618
+EMP2652,Finance,Accountant,Central,Male,23,Full-Time,2024-12-02,,Active,N/A,20.5,2,5736
+EMP2653,Engineering,Senior Engineer,East,Female,27,Full-Time,2023-11-26,,Active,N/A,32.8,2,8801
+EMP2654,Operations,Operations Executive,West,Female,36,Full-Time,2023-10-10,,Active,N/A,34.3,4,4474
+EMP2655,Marketing,Marketing Manager,North,Female,24,Full-Time,2022-10-18,,Active,N/A,46.0,2,5611
+EMP2656,Engineering,Engineering Manager,North,Female,25,Full-Time,2023-11-17,,Active,N/A,33.0,4,6910
+EMP2657,Sales,Sales Executive,East,Female,24,Full-Time,2023-08-09,2024-12-13,Exited,Resignation,16.2,4,5570
+EMP2658,Operations,Operations Executive,West,Female,21,Full-Time,2023-01-19,,Active,N/A,43.0,1,4222
+EMP2659,Sales,Sales Executive,South,Female,32,Contract,2024-09-10,,Active,N/A,23.3,4,3897
+EMP2660,Sales,Business Development,North,Female,23,Full-Time,2025-09-10,,Active,N/A,11.3,3,4915
+EMP2661,Sales,Sales Manager,Central,Male,29,Full-Time,2024-12-24,,Active,N/A,19.8,4,5105
+EMP2662,Marketing,Marketing Manager,South,Male,25,Full-Time,2025-08-14,,Active,N/A,12.2,2,5313
+EMP2663,HR,L&D Specialist,West,Female,26,Full-Time,2023-09-01,,Active,N/A,35.6,4,4330
+EMP2664,Sales,Account Manager,South,Male,30,Full-Time,2024-12-26,2026-02-08,Exited,Better Opportunity,13.4,3,4383
+EMP2665,Engineering,Senior Engineer,Central,Male,30,Full-Time,2024-10-31,,Active,N/A,21.6,2,5592
+EMP2666,Engineering,QA Engineer,West,Male,24,Full-Time,2025-05-26,,Active,N/A,14.8,3,7695
+EMP2667,HR,Recruiter,East,Female,26,Full-Time,2026-03-16,,Active,N/A,5.1,3,4008
+EMP2668,Engineering,QA Engineer,North,Female,34,Full-Time,2023-06-04,,Active,N/A,38.5,3,5690
+EMP2669,Sales,Sales Executive,South,Female,35,Full-Time,2025-02-12,2026-07-31,Exited,Better Opportunity,17.5,4,5292
+EMP2670,Engineering,Software Engineer,West,Female,21,Contract,2022-09-23,2025-08-07,Exited,Termination,34.5,3,7047
+EMP2671,Engineering,Engineering Manager,North,Male,38,Full-Time,2024-03-22,,Active,N/A,28.9,3,5535
+EMP2672,Sales,Sales Executive,West,Female,28,Full-Time,2025-07-08,2026-07-11,Exited,Relocation,12.1,2,3979
+EMP2673,Engineering,Engineering Manager,Central,Male,36,Full-Time,2023-07-16,,Active,N/A,37.1,3,6018
+EMP2674,Marketing,Content Strategist,South,Male,33,Full-Time,2025-07-01,,Active,N/A,13.6,2,5687
+EMP2675,Engineering,Software Engineer,West,Male,40,Full-Time,2024-09-25,,Active,N/A,22.8,3,6404
+EMP2676,Sales,Sales Manager,South,Female,31,Contract,2025-02-22,,Active,N/A,17.8,2,3472
+EMP2677,HR,HR Manager,East,Male,31,Full-Time,2025-07-08,2026-06-26,Exited,Termination,11.6,4,4070
+EMP2678,Engineering,Senior Engineer,East,Female,31,Contract,2024-11-19,,Active,N/A,21.0,5,6737
+EMP2679,Operations,Operations Executive,West,Female,23,Full-Time,2026-01-07,2026-02-07,Exited,Retirement,1.0,5,3772
+EMP2680,Engineering,QA Engineer,East,Male,35,Full-Time,2025-04-18,,Active,N/A,16.0,4,6525
+EMP2681,HR,Recruiter,West,Male,23,Full-Time,2025-09-02,,Active,N/A,11.5,3,4859
+EMP2682,Operations,Operations Executive,Central,Male,25,Full-Time,2025-05-07,2026-02-10,Exited,Resignation,9.2,2,5615
+EMP2683,Sales,Sales Manager,South,Male,40,Full-Time,2025-06-23,,Active,N/A,13.9,2,3877
+EMP2684,Sales,Account Manager,Central,Female,35,Full-Time,2025-07-29,,Active,N/A,12.7,5,3398
+EMP2685,Finance,Auditor,South,Male,24,Full-Time,2025-11-18,2026-08-01,Exited,Better Opportunity,8.4,4,5180
+EMP2686,HR,Recruiter,North,Male,34,Full-Time,2025-08-16,,Active,N/A,12.1,4,3671
+EMP2687,Engineering,QA Engineer,North,Male,38,Full-Time,2024-06-06,,Active,N/A,26.4,3,6351
+EMP2688,Marketing,SEO Specialist,North,Male,49,Full-Time,2026-04-01,,Active,N/A,4.6,3,4370
+EMP2689,Finance,Accountant,East,Female,25,Full-Time,2025-01-01,,Active,N/A,19.5,3,4665
+EMP2690,Finance,Auditor,South,Male,27,Full-Time,2024-11-23,2025-05-31,Exited,Resignation,6.2,2,5156
+EMP2691,Operations,Operations Executive,South,Male,27,Full-Time,2024-11-18,,Active,N/A,21.0,2,3645
+EMP2692,Marketing,Marketing Executive,West,Male,26,Full-Time,2023-03-13,2025-09-06,Exited,Resignation,29.8,3,4430
+EMP2693,HR,Recruiter,Central,Male,21,Full-Time,2025-01-06,2025-11-01,Exited,Relocation,9.8,4,4708
+EMP2694,Engineering,Senior Engineer,West,Male,29,Full-Time,2025-04-16,,Active,N/A,16.1,3,6391
+EMP2695,Engineering,Engineering Manager,Central,Male,38,Contract,2023-03-02,,Active,N/A,41.6,2,6811
+EMP2696,HR,Recruiter,South,Male,36,Full-Time,2023-04-09,,Active,N/A,40.3,4,5090
+EMP2697,Finance,Accountant,South,Male,23,Full-Time,2024-12-30,2025-03-22,Exited,Resignation,2.7,3,5259
+EMP2698,Finance,Finance Manager,South,Male,36,Full-Time,2022-01-23,2024-07-15,Exited,Retirement,29.7,3,5197
+EMP2699,Engineering,QA Engineer,North,Male,24,Full-Time,2026-01-21,,Active,N/A,6.9,5,5991
+EMP2700,Engineering,DevOps Engineer,South,Male,28,Full-Time,2024-08-22,2024-11-13,Exited,Retirement,2.7,3,5879
+EMP2701,Marketing,SEO Specialist,South,Male,35,Full-Time,2023-03-20,,Active,N/A,41.0,5,4361
+EMP2702,Sales,Business Development,South,Male,28,Full-Time,2025-04-20,,Active,N/A,16.0,3,4955
+EMP2703,Operations,Operations Executive,North,Female,22,Full-Time,2024-01-08,,Active,N/A,31.3,4,3412
+EMP2704,Sales,Account Manager,East,Male,24,Full-Time,2024-08-29,,Active,N/A,23.7,5,4684
+EMP2705,Sales,Sales Manager,South,Female,26,Full-Time,2024-05-15,,Active,N/A,27.1,2,5174
+EMP2706,HR,HR Executive,South,Female,36,Full-Time,2023-12-10,2026-07-31,Exited,Better Opportunity,31.7,4,5569
+EMP2707,Sales,Account Manager,South,Female,27,Contract,2025-01-06,2026-08-18,Exited,Retirement,19.3,5,4176
+EMP2708,HR,HR Manager,West,Other,33,Full-Time,2023-06-24,,Active,N/A,37.8,2,4178
+EMP2709,Sales,Sales Executive,South,Male,21,Full-Time,2025-02-11,2026-03-03,Exited,Better Opportunity,12.6,4,4985
+EMP2710,Finance,Auditor,North,Female,29,Full-Time,2024-12-30,,Active,N/A,19.6,2,4593
+EMP2711,Engineering,Engineering Manager,North,Male,29,Full-Time,2024-04-15,,Active,N/A,28.1,4,7497
+EMP2712,Engineering,QA Engineer,North,Female,30,Full-Time,2025-10-04,,Active,N/A,10.5,2,5794
+EMP2713,Sales,Account Manager,West,Male,24,Full-Time,2025-02-15,,Active,N/A,18.1,2,5348
+EMP2714,Engineering,Software Engineer,South,Male,30,Full-Time,2025-03-21,,Active,N/A,17.0,4,6984
+EMP2715,Operations,Logistics Coordinator,West,Female,33,Full-Time,2024-04-24,2025-12-30,Exited,Resignation,20.2,3,3955
+EMP2716,Engineering,Software Engineer,Central,Male,31,Full-Time,2023-12-19,,Active,N/A,32.0,3,5821
+EMP2717,Engineering,QA Engineer,South,Male,33,Full-Time,2025-04-15,2025-09-06,Exited,Resignation,4.7,4,5071
+EMP2718,Operations,Operations Executive,East,Male,40,Full-Time,2024-03-01,,Active,N/A,29.6,2,4255
+EMP2719,Operations,Operations Executive,East,Female,28,Full-Time,2024-12-30,,Active,N/A,19.6,2,4546
+EMP2720,Engineering,Senior Engineer,Central,Male,40,Full-Time,2022-02-14,,Active,N/A,54.1,3,7525
+EMP2721,Operations,Logistics Coordinator,East,Male,35,Full-Time,2024-10-08,,Active,N/A,22.3,1,5101
+EMP2722,Marketing,Content Strategist,West,Female,29,Full-Time,2024-04-04,,Active,N/A,28.5,2,5155
+EMP2723,Engineering,Software Engineer,East,Male,40,Contract,2025-06-24,,Active,N/A,13.8,4,7164
+EMP2724,Operations,Operations Executive,Central,Female,31,Contract,2025-08-12,,Active,N/A,12.2,2,4777
+EMP2725,Operations,Operations Manager,North,Female,24,Full-Time,2024-08-31,,Active,N/A,23.6,2,5011
+EMP2726,Marketing,SEO Specialist,Central,Female,45,Full-Time,2024-10-29,,Active,N/A,21.6,3,4557
+EMP2727,HR,HR Manager,South,Female,41,Full-Time,2023-11-29,,Active,N/A,32.7,2,3969
+EMP2728,Sales,Account Manager,West,Male,27,Full-Time,2025-09-22,,Active,N/A,10.9,3,5362
+EMP2729,Marketing,Marketing Manager,North,Male,24,Full-Time,2023-08-24,,Active,N/A,35.8,4,4891
+EMP2730,Operations,Operations Executive,South,Female,33,Contract,2024-05-01,2025-03-15,Exited,Resignation,10.4,2,4618
+EMP2731,Engineering,Senior Engineer,South,Female,21,Full-Time,2023-08-23,,Active,N/A,35.9,3,6181
+EMP2732,Engineering,Senior Engineer,North,Male,44,Full-Time,2023-08-30,,Active,N/A,35.6,3,5461
+EMP2733,Engineering,DevOps Engineer,North,Female,34,Full-Time,2025-05-26,,Active,N/A,14.8,3,7383
+EMP2734,Marketing,Marketing Executive,Central,Male,30,Full-Time,2025-04-24,2025-05-30,Exited,Better Opportunity,1.2,2,6435
+EMP2735,Engineering,Software Engineer,South,Male,37,Full-Time,2024-12-25,2025-02-06,Exited,Better Opportunity,1.4,5,6219
+EMP2736,Operations,Operations Executive,North,Female,27,Full-Time,2024-07-12,,Active,N/A,25.2,4,4523
+EMP2737,Finance,Financial Analyst,South,Male,39,Full-Time,2024-07-05,,Active,N/A,25.5,3,5182
+EMP2738,Engineering,Senior Engineer,East,Male,34,Full-Time,2022-12-04,2024-07-03,Exited,Retirement,19.0,3,7510
+EMP2739,Engineering,Software Engineer,North,Female,33,Full-Time,2025-09-08,,Active,N/A,11.3,3,8238
+EMP2740,Sales,Business Development,South,Male,37,Full-Time,2024-07-05,2025-09-02,Exited,Resignation,13.9,1,3929
+EMP2741,Sales,Sales Manager,South,Female,39,Full-Time,2023-07-02,,Active,N/A,37.6,1,3466
+EMP2742,Engineering,Software Engineer,West,Male,31,Full-Time,2023-01-08,2024-09-06,Exited,Resignation,19.9,3,7658
+EMP2743,Marketing,SEO Specialist,North,Male,37,Contract,2024-10-01,2024-12-14,Exited,Retirement,2.4,4,3707
+EMP2744,Marketing,Content Strategist,West,Female,21,Full-Time,2024-10-27,,Active,N/A,21.7,3,4700
+EMP2745,Marketing,Content Strategist,East,Female,29,Full-Time,2026-01-06,,Active,N/A,7.4,3,5524
+EMP2746,Engineering,QA Engineer,West,Female,36,Contract,2023-12-10,,Active,N/A,32.3,2,6328
+EMP2747,Sales,Sales Executive,North,Female,24,Contract,2023-10-26,,Active,N/A,33.8,2,4213
+EMP2748,Engineering,Senior Engineer,East,Male,34,Full-Time,2025-03-07,,Active,N/A,17.4,3,5320
+EMP2749,Operations,Logistics Coordinator,North,Male,34,Full-Time,2024-04-01,,Active,N/A,28.6,4,3615
+EMP2750,HR,Recruiter,North,Male,31,Full-Time,2025-06-01,,Active,N/A,14.6,3,4097
+EMP2751,HR,HR Manager,East,Male,26,Full-Time,2024-01-20,,Active,N/A,30.9,3,3000
+EMP2752,Finance,Finance Manager,South,Female,32,Full-Time,2024-10-04,,Active,N/A,22.5,3,6500
+EMP2753,Finance,Auditor,Central,Male,37,Full-Time,2024-02-07,,Active,N/A,30.4,2,4231
+EMP2754,Sales,Account Manager,West,Male,32,Full-Time,2024-04-06,,Active,N/A,28.4,3,4225
+EMP2755,Operations,Operations Manager,South,Female,35,Full-Time,2022-06-08,2022-08-12,Exited,Resignation,2.1,3,4192
+EMP2756,Finance,Auditor,South,Female,49,Full-Time,2023-03-01,,Active,N/A,41.6,4,6361
+EMP2757,HR,Recruiter,East,Male,30,Full-Time,2024-07-12,,Active,N/A,25.2,2,4020
+EMP2758,Sales,Business Development,South,Male,21,Full-Time,2024-08-20,,Active,N/A,23.9,3,5146
+EMP2759,Marketing,Marketing Executive,South,Male,27,Full-Time,2024-08-18,,Active,N/A,24.0,4,3559
+EMP2760,Operations,Logistics Coordinator,North,Female,22,Full-Time,2025-09-03,2026-08-03,Exited,Better Opportunity,11.0,2,4066
+EMP2761,Marketing,Marketing Executive,South,Male,31,Full-Time,2022-05-05,2025-08-12,Exited,Better Opportunity,39.3,2,5660
+EMP2762,Sales,Business Development,South,Female,22,Full-Time,2026-04-16,2026-07-22,Exited,Retirement,3.2,3,5191
+EMP2763,Engineering,QA Engineer,West,Male,29,Full-Time,2026-07-11,,Active,N/A,1.3,3,7074
+EMP2764,Operations,Operations Manager,North,Male,24,Full-Time,2023-12-12,,Active,N/A,32.2,3,4532
+EMP2765,Operations,Operations Executive,Central,Female,31,Full-Time,2024-12-04,2026-03-12,Exited,Retirement,15.2,3,3210
+EMP2766,HR,L&D Specialist,Central,Female,30,Full-Time,2023-10-02,,Active,N/A,34.6,1,4558
+EMP2767,Operations,Logistics Coordinator,South,Male,27,Full-Time,2023-12-08,,Active,N/A,32.4,2,4844
+EMP2768,HR,L&D Specialist,South,Female,30,Full-Time,2025-01-20,2026-03-27,Exited,Resignation,14.2,3,3970
+EMP2769,Engineering,Engineering Manager,Central,Female,26,Full-Time,2024-08-03,,Active,N/A,24.5,4,7118
+EMP2770,Engineering,QA Engineer,West,Female,28,Full-Time,2025-01-06,,Active,N/A,19.4,3,5535
+EMP2771,Operations,Operations Manager,West,Male,27,Full-Time,2026-01-03,2026-07-06,Exited,Better Opportunity,6.0,1,3061
+EMP2772,Marketing,SEO Specialist,North,Male,51,Full-Time,2025-04-30,2025-09-15,Exited,Termination,4.5,2,4750
+EMP2773,Finance,Finance Manager,South,Female,25,Full-Time,2025-03-11,2025-08-25,Exited,Resignation,5.5,3,5034
+EMP2774,Marketing,Marketing Executive,Central,Other,38,Full-Time,2025-02-14,2025-06-19,Exited,Relocation,4.1,4,4650
+EMP2775,Sales,Sales Executive,East,Female,31,Contract,2024-10-25,,Active,N/A,21.8,3,4620
+EMP2776,Finance,Finance Manager,West,Female,21,Contract,2025-07-15,,Active,N/A,13.1,4,6185
+EMP2777,Engineering,Software Engineer,East,Male,28,Full-Time,2026-04-08,2026-08-19,Exited,Better Opportunity,4.4,3,6350
+EMP2778,Marketing,Marketing Executive,Central,Female,37,Full-Time,2024-12-17,,Active,N/A,20.0,5,4891
+EMP2779,Sales,Sales Executive,East,Male,21,Full-Time,2024-02-13,2025-12-14,Exited,Resignation,22.0,3,4309
+EMP2780,Operations,Operations Manager,South,Female,27,Full-Time,2023-07-28,,Active,N/A,36.7,3,3192
+EMP2781,Marketing,Content Strategist,Central,Male,33,Full-Time,2025-07-23,,Active,N/A,12.9,2,4262
+EMP2782,Operations,Logistics Coordinator,West,Female,24,Full-Time,2025-08-30,,Active,N/A,11.6,2,4316
+EMP2783,Sales,Business Development,North,Female,21,Full-Time,2024-09-07,,Active,N/A,23.4,3,3447
+EMP2784,Finance,Accountant,Central,Female,37,Contract,2025-09-15,,Active,N/A,11.1,4,5026
+EMP2785,Engineering,DevOps Engineer,North,Female,29,Full-Time,2023-02-26,,Active,N/A,41.7,3,5844
+EMP2786,Operations,Operations Manager,North,Male,46,Full-Time,2024-06-01,2025-04-29,Exited,Resignation,10.9,3,3011
+EMP2787,Sales,Sales Manager,Central,Male,40,Full-Time,2025-06-30,2026-03-22,Exited,Resignation,8.7,2,5211
+EMP2788,Sales,Business Development,East,Female,24,Full-Time,2025-04-20,,Active,N/A,16.0,3,4576
+EMP2789,HR,HR Executive,Central,Male,21,Full-Time,2024-06-10,,Active,N/A,26.3,3,4346
+EMP2790,Sales,Business Development,Central,Female,28,Full-Time,2024-11-27,,Active,N/A,20.7,3,3857
+EMP2791,Sales,Sales Manager,East,Male,39,Full-Time,2024-11-26,,Active,N/A,20.7,2,5354
+EMP2792,Finance,Financial Analyst,Central,Female,32,Full-Time,2023-06-17,,Active,N/A,38.1,2,6812
+EMP2793,Engineering,Engineering Manager,North,Male,30,Full-Time,2024-05-23,,Active,N/A,26.9,2,7034
+EMP2794,Finance,Auditor,North,Male,23,Contract,2023-12-26,,Active,N/A,31.8,2,6276
+EMP2795,Engineering,QA Engineer,West,Male,33,Full-Time,2023-08-21,,Active,N/A,35.9,2,8556
+EMP2796,Engineering,Software Engineer,North,Male,36,Full-Time,2022-10-02,,Active,N/A,46.6,2,7314
+EMP2797,Finance,Auditor,West,Male,21,Full-Time,2024-11-14,,Active,N/A,21.1,1,4600
+EMP2798,Engineering,Engineering Manager,West,Male,37,Full-Time,2024-12-28,2026-05-07,Exited,Resignation,16.3,2,4462
+EMP2799,Marketing,Content Strategist,West,Male,47,Full-Time,2024-12-16,,Active,N/A,20.1,3,5473
+EMP2800,Marketing,Marketing Manager,North,Female,38,Full-Time,2025-04-21,,Active,N/A,15.9,3,5582
